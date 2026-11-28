@@ -206,6 +206,48 @@
    ],
    "teamId": 8,
    "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-11-28T14:21:37.748000+00:00",
+   "id": "6b85018d-f8d3-4b77-aeaa-4bb2cd18ce0a",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4047650,
+     "to": 0,
+     "type": "LINEUP"
+    },
+    {
+     "from": 0,
+     "playerId": 4242335,
+     "to": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "teamId": 1,
+   "type": "FUTURE_ROSTER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-11-28T14:23:10.308000+00:00",
+   "id": "7384adc9-f49f-43b9-bc75-4cb5aa33474b",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16019,
+     "to": 0,
+     "type": "LINEUP"
+    },
+    {
+     "from": 0,
+     "playerId": -16002,
+     "to": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "teamId": 1,
+   "type": "FUTURE_ROSTER"
   }
  ],
  "week": 12
