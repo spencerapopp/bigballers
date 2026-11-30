@@ -181,7 +181,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16005,
-      "points": 12.0,
+      "points": 13.0,
       "pos": "D/ST",
       "proj": 10.63,
       "slot": "D/ST"
@@ -230,8 +230,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 103.4,
-    "projected": 102.96708958,
+    "pointsLive": 104.4,
+    "projected": 104.4,
     "teamId": 9
    },
    "home": {
@@ -427,7 +427,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4837248,
-      "points": 7.8,
+      "points": 11.7,
       "pos": "QB",
       "proj": 17.39,
       "slot": "BE"
@@ -921,7 +921,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4890973,
-      "points": 6.4,
+      "points": 12.3,
       "pos": "RB",
       "proj": 13.82,
       "slot": "RB"
@@ -1138,8 +1138,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 78.85,
-    "projected": 83.21461084,
+    "pointsLive": 84.75,
+    "projected": 84.75,
     "teamId": 2
    },
    "home": {
@@ -1357,7 +1357,7 @@
     ],
     "points": 0.0,
     "pointsLive": 92.25,
-    "projected": 95.47997311,
+    "projected": 92.25,
     "teamId": 6
    },
    "week": 12,
@@ -1551,7 +1551,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,
@@ -1635,7 +1635,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685702,
-      "points": 7.3,
+      "points": 7.6,
       "pos": "RB",
       "proj": 15.22,
       "slot": "RB"
@@ -1719,7 +1719,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4686658,
-      "points": 2.1,
+      "points": 1.9,
       "pos": "RB",
       "proj": 7.3,
       "slot": "BE"
@@ -1810,8 +1810,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 129.55,
-    "projected": 142.40401672,
+    "pointsLive": 129.85,
+    "projected": 137.89492257,
     "teamId": 7
    },
    "week": 12,
@@ -2117,7 +2117,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 5083076,
-      "points": 3.6,
+      "points": 7.9,
       "pos": "TE",
       "proj": 9.34,
       "slot": "TE"
@@ -2159,7 +2159,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4428718,
-      "points": 0.0,
+      "points": 2.9,
       "pos": "WR",
       "proj": 6.91,
       "slot": "FLEX"
@@ -2264,8 +2264,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 73.5,
-    "projected": 98.45701348,
+    "pointsLive": 80.7,
+    "projected": 100.52125214,
     "teamId": 5
    },
    "week": 12,
@@ -2705,13 +2705,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Deshaun Watson",
       "nfl": "CLE",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3122840,
-      "points": 16.95,
+      "points": 19.6,
       "pos": "QB",
       "proj": 21.35,
       "slot": "BE"
