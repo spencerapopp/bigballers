@@ -959,7 +959,7 @@
      "injuryStatus": "ACTIVE",
      "name": "DJ Moore",
      "nfl": "BUF",
-     "pctOwned": 94.1,
+     "pctOwned": 94.0,
      "pctStarted": 63.8,
      "playerId": 3915416,
      "pos": "WR",
@@ -1069,7 +1069,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Tyler Shough",
      "nfl": "NO",
-     "pctOwned": 59.9,
+     "pctOwned": 59.8,
      "pctStarted": 17.8,
      "playerId": 4360689,
      "pos": "QB",
@@ -1635,8 +1635,8 @@
    "roster": [
     {
      "acquisitionType": "ADD",
-     "injured": true,
-     "injuryStatus": "OUT",
+     "injured": false,
+     "injuryStatus": "ACTIVE",
      "name": "Emanuel Wilson",
      "nfl": "SEA",
      "pctOwned": 14.1,
@@ -1858,7 +1858,7 @@
      "name": "Baker Mayfield",
      "nfl": "TB",
      "pctOwned": 20.8,
-     "pctStarted": 6.4,
+     "pctStarted": 6.5,
      "playerId": 3052587,
      "pos": "QB",
      "slot": "BE"
