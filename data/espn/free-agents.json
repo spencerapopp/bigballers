@@ -163,7 +163,7 @@
    "name": "Germie Bernard",
    "nfl": "PIT",
    "pctOwned": 37.7,
-   "pctStarted": 3.9,
+   "pctStarted": 3.8,
    "playerId": 4685261,
    "pos": "WR",
    "slot": null
@@ -306,7 +306,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Matt Gay",
    "nfl": "LV",
-   "pctOwned": 31.7,
+   "pctOwned": 31.6,
    "pctStarted": 24.9,
    "playerId": 4249087,
    "pos": "K",
@@ -354,7 +354,7 @@
    "injuryStatus": "OUT",
    "name": "Malik Washington",
    "nfl": "MIA",
-   "pctOwned": 29.8,
+   "pctOwned": 29.7,
    "pctStarted": 7.0,
    "playerId": 4569603,
    "pos": "WR",
@@ -530,18 +530,6 @@
   },
   {
    "acquisitionType": null,
-   "injured": false,
-   "injuryStatus": "ACTIVE",
-   "name": "Brandon Aiyuk",
-   "nfl": "FA",
-   "pctOwned": 20.2,
-   "pctStarted": 0.1,
-   "playerId": 4360438,
-   "pos": "WR",
-   "slot": null
-  },
-  {
-   "acquisitionType": null,
    "injured": true,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jaxson Dart",
@@ -570,7 +558,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Aaron Rodgers",
    "nfl": "FA",
-   "pctOwned": 18.6,
+   "pctOwned": 18.5,
    "pctStarted": 2.0,
    "playerId": 8439,
    "pos": "QB",
@@ -718,6 +706,18 @@
    "pctStarted": 0.7,
    "playerId": 4241474,
    "pos": "RB",
+   "slot": null
+  },
+  {
+   "acquisitionType": null,
+   "injured": false,
+   "injuryStatus": "ACTIVE",
+   "name": "Wil Lutz",
+   "nfl": "DEN",
+   "pctOwned": 14.1,
+   "pctStarted": 11.7,
+   "playerId": 2985659,
+   "pos": "K",
    "slot": null
   }
  ],
