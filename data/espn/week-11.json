@@ -20,8 +20,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Brock Bowers",
       "nfl": "LV",
       "pctOwned": 0,
@@ -175,7 +175,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Antonio Williams",
       "nfl": "WSH",
       "pctOwned": 0,
@@ -1096,8 +1096,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Denzel Boston",
       "nfl": "CLE",
       "pctOwned": 0,
