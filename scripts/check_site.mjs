@@ -5,7 +5,10 @@
 // 3. If data/espn/ exists, team scores must match ESPN's official totals.
 // 4. Injury rows, needs, daily notes and preview lineups only reference teams
 //    and sources that exist.
-// 5. The page is rendered in headless Chromium (Playwright) and every tab is
+// 5. DATA.playoffs: schedule and live block are consistent, odds add up, the
+//    IN/OUT math agrees with the simulation, and the hand-written playoff copy
+//    was written for the current inputs.
+// 6. The page is rendered in headless Chromium (Playwright) and every tab is
 //    opened; any "couldn't be drawn" section or page error fails the audit.
 // Exits non-zero on any failure, so a broken page never gets pushed.
 import { readFileSync, existsSync } from "node:fs";
@@ -91,6 +94,47 @@ if (DATA) {
         }
     }
   } else warn.push("data/espn/team-map.json missing, skipped ESPN score cross-check");
+}
+
+// Playoff race: schedule/live block sanity, engine totals, clinch math vs simulation, copy freshness.
+if (DATA?.playoffs) {
+  const P = DATA.playoffs, ids = Object.keys(DATA.teams), done = Object.keys(DATA.weeks).map(Number);
+  for (const [w, gs] of Object.entries(P.schedule || {})) {
+    const seen = gs.flat();
+    if (seen.length !== ids.length || new Set(seen).size !== ids.length || !ids.every(id => seen.includes(id)))
+      errors.push(`playoffs.schedule week ${w}: games don't cover each team exactly once`);
+    if (done.includes(Number(w))) {
+      const real = DATA.weeks[w].games.map(g => g.join("|")).sort().join(), sch = gs.map(g => g.join("|")).sort().join();
+      if (real !== sch) errors.push(`playoffs.schedule week ${w} doesn't match DATA.weeks[${w}].games`);
+    }
+  }
+  if (P.live) {
+    if (done.includes(P.live.week)) errors.push(`playoffs.live is week ${P.live.week}, which is already in DATA.weeks: delete DATA.playoffs.live`);
+    const sch = (P.schedule[P.live.week] || []).map(g => g.join("|")).sort().join(), lv = P.live.games.map(g => g.g.join("|")).sort().join();
+    if (sch !== lv) errors.push(`playoffs.live games don't match playoffs.schedule[${P.live.week}]`);
+  }
+  try {
+    const eng = scripts.find(s => /function playoffOdds\(/.test(s));
+    const ectx = vm.createContext({ console, module: { exports: {} }, DATA });
+    for (const s of scripts) if (s === eng || (/function standings\(/.test(s) && !/document\./.test(s))) vm.runInContext(s, ectx);
+    const E = ectx.module.exports, O = E.playoffOdds(), tm = Object.values(O.teams);
+    const sIn = tm.reduce((a, t) => a + t.pIn, 0), sBy = tm.reduce((a, t) => a + t.pBye, 0);
+    if (Math.abs(sIn - DATA.league.playoffTeams) > 1e-6) errors.push(`playoffs: odds add to ${sIn.toFixed(4)} playoff spots, expected ${DATA.league.playoffTeams}`);
+    if (Math.abs(sBy - P.byes) > 1e-6) errors.push(`playoffs: bye odds add to ${sBy.toFixed(4)}, expected ${P.byes}`);
+    tm.forEach(t => {
+      if (Math.abs(t.seeds.reduce((a, b) => a + b, 0) - 1) > 1e-6) errors.push(`playoffs ${t.id}: seed odds don't add to 100%`);
+      if (t.clinched && t.pIn < 1) errors.push(`playoffs ${t.id}: math says clinched, simulation says ${t.pIn}`);
+      if (t.eliminated && t.pIn > 0) errors.push(`playoffs ${t.id}: math says eliminated, simulation says ${t.pIn}`);
+      t.byWins.forEach(b => {
+        if (b.n && b.lock && b.p < 1) errors.push(`playoffs ${t.id} at ${b.W}-${b.L}: math says IN, simulation says ${b.p}`);
+        if (b.n && b.dead && b.p > 0) errors.push(`playoffs ${t.id} at ${b.W}-${b.L}: math says OUT, simulation says ${b.p}`);
+      });
+    });
+    if (P.copy) {
+      if (P.copy.for !== E.playoffKey()) errors.push(`playoffs.copy was written for "${P.copy.for}" but the inputs are now "${E.playoffKey()}": rewrite DATA.playoffs.copy from the new odds (the page hides stale copy)`);
+      Object.keys(P.copy.teams || {}).forEach(id => { if (!ids.includes(id)) errors.push(`playoffs.copy.teams: unknown team ${id}`); });
+    }
+  } catch (e) { errors.push(`playoffs engine failed: ${e.message}`); }
 }
 
 // Render test: open every tab in headless Chromium.

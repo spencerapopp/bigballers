@@ -570,6 +570,31 @@ table.matrix td.mx{text-align:center;font-variant-numeric:tabular-nums;border-ra
 table.matrix td.mx.self{color:var(--muted,#8a94a6)}
 table.matrix td.mx.own{outline:2px solid var(--brand-700,#2F6BCB);outline-offset:-2px;font-weight:700}
 table.matrix td .nm{white-space:nowrap}
+/* ---------- Playoff race ---------- */
+.pcell{display:grid;grid-template-columns:minmax(70px,1fr) 52px;gap:8px;align-items:center;min-width:130px}.pcell b{text-align:right;font-variant-numeric:tabular-nums}
+.sdbar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line-2)}.sdbar i{display:block;height:100%}
+.sdkey{display:inline-block;width:11px;height:11px;border-radius:3px;margin:0 3px 0 6px;vertical-align:-1px}
+.pst{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:4px;padding:3px 7px;white-space:nowrap;background:var(--line-2);color:var(--ink-2)}
+.pst.lock{background:var(--brand);color:#0A1629}.pst.ctrl{background:var(--brand-100);color:var(--ink)}.pst.help{background:rgba(255,155,85,.18);color:var(--accent)}.pst.dead{background:transparent;color:var(--faint);border:1px solid var(--line)}
+table.need td.nc{text-align:center;min-width:74px;border-left:1px solid var(--bg)}
+table.need td.nc .rec{display:block;font-size:11.5px;color:var(--ink-2)}table.need td.nc b{font-variant-numeric:tabular-nums}
+table.need td.nc.lock b,table.need td.nc.lock .rec{color:#0A1629}table.need td.nc.dead b{color:var(--faint)}
+.stks{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.stk{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}
+.stk-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px}.stk-h span{color:var(--muted);font-size:13px}
+.stk .sub{font-size:13.5px;margin:8px 0 0}.stk table{margin-top:10px}.stk .rip{margin-top:10px}
+.rootg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.rootc{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:6px;padding:14px 16px}
+.rootc h4{margin:0 0 6px;font-size:16px;display:flex;align-items:center;gap:8px}.rootc h4 .sub{margin-left:auto;font-size:14px}
+.rootc p{margin:0 0 8px;font-size:14.5px;color:var(--ink-2)}.rootc ul{margin:0;padding-left:18px;font-size:14px}.rootc li{margin:3px 0}
+.potease{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.potease .ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:8px}
+.potease h2{font-size:22px;margin:0}.potease a{color:var(--brand-700);font-weight:700;font-size:14px}
+.potease ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px}
+.potease li{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:4px 0;border-top:1px solid var(--line-2)}.potease li b{font-variant-numeric:tabular-nums}
+.potease li.cut{border-top:2px solid var(--accent)}
+.swg{color:var(--brand-700);font-weight:700}
+.pvstake{font-size:13.5px;color:var(--ink-2);margin:8px 0 0}.pvstake b{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -588,6 +613,7 @@ table.matrix td .nm{white-space:nowrap}
 <nav class="tabbar" aria-label="Dashboard sections">
 <div class="wrap"><div class="tabs" role="tablist">
 <button class="tab" role="tab" data-tab="overview">Week in Review</button>
+<button class="tab" role="tab" data-tab="playoffs">Playoff Race</button>
 <button class="tab" role="tab" data-tab="scores">Scores</button>
 <button class="tab" role="tab" data-tab="storylines">Storylines</button>
 <button class="tab" role="tab" data-tab="teams">Team Reports</button>
@@ -600,6 +626,7 @@ table.matrix td .nm{white-space:nowrap}
 </nav>
 <main class="wrap">
 <section class="panel" id="overview" role="tabpanel"></section>
+<section class="panel" id="playoffs" role="tabpanel"></section>
 <section class="panel" id="scores" role="tabpanel"></section>
 <section class="panel" id="storylines" role="tabpanel"></section>
 <section class="panel" id="teams" role="tabpanel"></section>
@@ -3627,6 +3654,52 @@ items: [
 };
 
 
+DATA.playoffs = {
+/* Playoff format: top 6 by record (ties: total points for). Seeds 1-2 skip Week 15; playoffs Weeks 15-17. */
+byes: 2,
+weeks: [15, 16, 17],
+/* Remaining regular-season pairings [away, home] from data/espn/league.json. Weeks already in DATA.weeks are ignored. */
+schedule: {
+12: [["ISA", "CHQ"], ["KRAM", "BMD"], ["PNB", "QSG"], ["DB", "V3K"], ["DDT", "MAGA"], ["LHC", "SAP"]],
+13: [["CHQ", "BMD"], ["QSG", "ISA"], ["V3K", "KRAM"], ["MAGA", "PNB"], ["SAP", "DB"], ["LHC", "DDT"]],
+14: [["QSG", "CHQ"], ["BMD", "V3K"], ["ISA", "MAGA"], ["KRAM", "SAP"], ["PNB", "LHC"], ["DB", "DDT"]]
+},
+/* In-progress week; delete it once the week is in DATA.weeks. pts = starters' points so far; left = starters still to play [name, NFL, pos, ESPN proj]. A game with nobody left is final. */
+live: { week: 12, asOf: "Monday 11:25 AM CT, before Panthers at Buccaneers", games: [
+{"g": ["ISA", "CHQ"], "pts": [104.4, 99.65], "left": [[], []]},
+{"g": ["KRAM", "BMD"], "pts": [123.8, 90.95], "left": [[], [["Emeka Egbuka", "TB", "WR", 8.62], ["Chuba Hubbard", "CAR", "RB", 16.27], ["Panthers D/ST", "CAR", "D/ST", 7.92]]]},
+{"g": ["PNB", "QSG"], "pts": [84.75, 92.25], "left": [[], []]},
+{"g": ["DB", "V3K"], "pts": [128.15, 129.85], "left": [[["Tetairoa McMillan", "CAR", "WR", 10.97]], [["Kenny Gainwell", "TB", "RB", 8.04]]]},
+{"g": ["DDT", "MAGA"], "pts": [93.65, 80.7], "left": [[], [["Bucky Irving", "TB", "RB", 19.82]]]},
+{"g": ["LHC", "SAP"], "pts": [165.0, 112.55], "left": [[], [["Chase McLaughlin", "TB", "K", 9.25]]]}
+] },
+/* Optional: ESPN projected lineup totals for the next unplayed week, frozen by the Tuesday update so later lineup tweaks don't move the odds:
+proj: { week: 13, teams: { SAP: 112.3, ... } } (copy from DATA.preview.games[].proj). */
+/* Simulation: seeded runs. Expected score = league average + weight x (team average - league average); for proj.week it's averaged 50/50 with ESPN's projected total. Spread = this season's week-to-week SD. Players still to play: ESPN projection, SD liveSD x projection. */
+/* Hand-written playoff copy. Every number must match what the Playoff Race tab shows for this DATA; rewrite it whenever DATA.playoffs.live or DATA.weeks changes. */
+copy: {
+for: "W11+L12@Monday 11:25 AM CT, before Panthers at Buccaneers",
+kicker: "Two weeks and one Monday night left",
+headline: "Four Spots Left, Nine Teams Still Breathing",
+deck: "David and Kyle are as good as in. Phil is dead in every way but the math. Everybody else sits somewhere between Rohan's 92% and Bonifield's 1%, and three Monday-night games are about to rearrange all of it. Sean, your answer is below: losing tonight drops you to 29%, not zero.",
+teaser: "Kramer's game tonight is worth 42 points of playoff odds: 71% with a win, 29% with a loss. Scenarios, Monday stakes and who to root for are on the Playoff Race tab.",
+teams: {
+BMD: "8-3, 88% to grab a bye, and in no matter what Egbuka and Hubbard do tonight. David's remaining job is spoiler: a win over Rodrick in Week 13 adds 11 points to Spencer's odds, 10 to Darren's and 8 to Garrett's.",
+LHC: "Kyle is in barring a points-for apocalypse and 77% to skip Week 15. His Week 13 trip to Darren is the biggest spoiler game on the board: a Kyle win adds 12 points to Rodrick's odds and 9 to Spencer's.",
+DB: "The league's best scorer through Week 11 is 6-5, the most Rohan thing possible. Beat Verber tonight and he's at 99%; lose and he's 84%, carried by a points-for cushion nobody else on the bubble has.",
+V3K: "The two-time defending champ gets Rohan, Kramer and David to finish. Win tonight and it's 93%; lose and it's 65% with only 1,228.35 points to lean on in a tie.",
+SAP: "Kyle's out-of-reach Week 12 win drops Spencer to 6-6 and 55%. Beat Rohan (a 41% shot) and Kramer and 8-6 is in. Split them and 7-7 gets in 71% of the time; only Rohan, Kramer and Verber like their 7-7 odds more.",
+CHQ: "Rodrick lost to a 3-8 team called I Suck Again. Let that marinate. He's 6-6 and 55% with a trip to David's 8-3 team next: win it and he's 81%, lose it and he's 32%.",
+KRAM: "Sean says a loss tonight means next week doesn't matter. Wrong. He's 71% with a win and 29% with a loss, and even after a loss, beating Verber and Spencer gets him to 7-7, which is good for 92%. Egbuka, Hubbard and the Panthers D/ST need 32.85 to beat him; ESPN projects 32.81. A Panthers defense is deciding his season.",
+DDT: "Darren is 6-5 with the fewest points of any team above .500, and every tie goes to points. Hold off Bucky Irving tonight (Garrett needs 12.95 from him, ESPN says 19.82) and he's 75%; blow it and he's 29%. His 7-7 odds are 24%, the worst of any 6-5 team.",
+MAGA: "Garrett needs 12.95 from Bucky Irving tonight. Get it and he's 34%; don't and he's at 3% and browsing mock drafts. Even 8-6 isn't a lock (99%).",
+QSG: "Bagwell beat Phil and is technically alive at 2%. The path: beat Bonifield, beat Rodrick, finish 7-7 and win the tiebreak lottery, which happens 9% of the time. His Week 14 game against Rodrick matters more to everyone else: a Bagwell win is worth 11 points to Darren and 10 each to Spencer and Garrett.",
+ISA: "Bonifield beat Rodrick, the most damage I Suck Again has done all year. 4-8 with the third-most points on this table; his schedule should be tried at The Hague. 6-8 is the ceiling and it gets in 4% of the time. Week 14 against Garrett is worth 9 points to Rodrick.",
+PNB: "Phil is alive only because the math hasn't filed the paperwork: 6-8 is his ceiling and it gets in less than 0.1% of the time. A Week 13 win over Garrett is worth 8 points to Rodrick and 7 to Darren. Be useful."
+}
+},
+model: { sims: 20000, seed: 432801, weight: 0.4, liveSD: 0.7 }
+};
 </script>
 <script>
 /* ============================================================
@@ -3904,6 +3977,147 @@ pos: Object.values(pos).filter(r => tm[r.id].weeks).sort((a, b) => b.total - a.t
 };
 }
 if (typeof module !== "undefined") Object.assign(module.exports, { seasonInsights });
+/* ---------- Playoff race: odds, clinch math, stakes ----------
+Inputs: DATA.weeks (final weeks), DATA.playoffs.live (week in progress), DATA.playoffs.schedule (pairings left),
+DATA.preview (ESPN projected totals for the next unplayed week). Seeded, so the same DATA always gives the same numbers. */
+function mulberry32(a) {
+return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+function playoffInputs() {
+const P = DATA.playoffs, ids = Object.keys(DATA.teams), st = standings(), done = new Set(weekNums());
+const base = {}; st.forEach(t => base[t.id] = { W: t.W, L: t.L, PF: t.PF });
+const live = P.live && !done.has(P.live.week) ? P.live : null;
+const pending = [], decided = [];
+if (live) live.games.forEach(g => {
+const [a, h] = g.g, left = g.left || [[], []];
+const projLeft = left.map(s => s.reduce((x, p) => x + p[3], 0));
+const lead = g.pts[0] - g.pts[1];
+/* Final when nobody is left; out of reach when the trailing side needs more than 3x its remaining projection + 15. */
+const over = !left[0].length && !left[1].length;
+const reach = lead > 0 ? lead > 3 * projLeft[1] + 15 : -lead > 3 * projLeft[0] + 15;
+if (over || reach) {
+const win = lead > 0 ? a : h, lose = win === a ? h : a;
+base[win].W++; base[lose].L++;
+base[a].PF = r2(base[a].PF + g.pts[0]); base[h].PF = r2(base[h].PF + g.pts[1]);
+decided.push({ week: live.week, a, h, win, final: over, pts: g.pts });
+} else pending.push({ week: live.week, a, h, live: true, pts: g.pts, left, need: Math.abs(r2(lead)), trail: lead > 0 ? h : a, projLeft });
+});
+Object.keys(P.schedule).map(Number).sort((x, y) => x - y).forEach(w => {
+if (done.has(w) || (live && w === live.week)) return;
+P.schedule[w].forEach(([a, h]) => pending.push({ week: w, a, h }));
+});
+const all = []; weekNums().forEach(w => ids.forEach(id => all.push(DATA.weeks[w].teams[id].score)));
+const lgMean = all.reduce((s, x) => s + x, 0) / all.length;
+let ss = 0, n = 0; st.forEach(t => t.scores.forEach(s => { ss += (s - t.ppg) ** 2; n++; }));
+const sd = Math.sqrt(ss / (n - ids.length));
+const mean = {}; st.forEach(t => mean[t.id] = lgMean + P.model.weight * (t.ppg - lgMean));
+const firstOpen = pending.filter(g => !g.live).map(g => g.week)[0];
+const projWeek = P.proj && P.proj.week === firstOpen ? P.proj.week : null, proj = projWeek ? P.proj.teams : {};
+pending.forEach(g => { if (!g.live) g.mu = [g.a, g.h].map(id => g.week === projWeek && proj[id] != null ? (mean[id] + proj[id]) / 2 : mean[id]); });
+const weeksLeft = [...new Set(pending.map(g => g.week))];
+return { ids, base, pending, decided, live, lgMean: r2(lgMean), sd: r2(sd), mean, projWeek, weeksLeft, slots: DATA.league.playoffTeams, byes: P.byes };
+}
+/* Identifies the inputs the hand-written DATA.playoffs.copy was written against. */
+function playoffKey() {
+const w = weekNums(), lv = DATA.playoffs.live, pj = DATA.playoffs.proj;
+return `W${w[w.length - 1]}` + (lv && !w.includes(lv.week) ? `+L${lv.week}@${lv.asOf}` : '') + (pj ? `+P${pj.week}` : '');
+}
+function playoffOdds() {
+if (playoffOdds.memo) return playoffOdds.memo;
+const I = playoffInputs(), P = DATA.playoffs, N = P.model.sims, rnd = mulberry32(P.model.seed);
+const ids = I.ids, k = ids.length, ix = {}; ids.forEach((id, i) => ix[id] = i);
+const G = I.pending, nG = G.length, S = I.slots, B = I.byes;
+let spare = null;
+const gauss = () => { if (spare !== null) { const v = spare; spare = null; return v; } let u = 0; while (!u) u = rnd(); const r = Math.sqrt(-2 * Math.log(u)), th = 2 * Math.PI * rnd(); spare = r * Math.sin(th); return r * Math.cos(th); };
+const W0 = ids.map(id => I.base[id].W), PF0 = ids.map(id => I.base[id].PF), liveSD = P.model.liveSD, sd = I.sd;
+const seed = ids.map(() => new Array(S + 1).fill(0));
+const maxOwn = Math.max(0, ...ids.map(id => G.filter(g => g.a === id || g.h === id).length));
+const ownN = ids.map(() => new Float64Array(maxOwn + 1)), ownIn = ids.map(() => new Float64Array(maxOwn + 1)), ownBy = ids.map(() => new Float64Array(maxOwn + 1));
+const cond = G.map(() => ({ aW: 0, inA: new Array(k).fill(0), inH: new Array(k).fill(0), byA: new Array(k).fill(0), byH: new Array(k).fill(0) }));
+const gi = G.map(g => [ix[g.a], ix[g.h]]);
+const W = new Array(k), PF = new Array(k), ow = new Array(k), res = new Array(nG), order = ids.map((_, i) => i), rank = new Array(k);
+for (let s = 0; s < N; s++) {
+for (let i = 0; i < k; i++) { W[i] = W0[i]; PF[i] = PF0[i]; ow[i] = 0; }
+for (let g = 0; g < nG; g++) {
+const m = G[g], [ai, hi] = gi[g];
+let sa, sh;
+if (m.live) {
+sa = m.pts[0]; for (const p of m.left[0]) sa += Math.max(-2, p[3] + liveSD * p[3] * gauss());
+sh = m.pts[1]; for (const p of m.left[1]) sh += Math.max(-2, p[3] + liveSD * p[3] * gauss());
+} else { sa = m.mu[0] + sd * gauss(); sh = m.mu[1] + sd * gauss(); }
+if (sa > sh) { W[ai]++; ow[ai]++; res[g] = 1; } else { W[hi]++; ow[hi]++; res[g] = 0; }
+PF[ai] += sa; PF[hi] += sh;
+}
+order.sort((x, y) => W[y] - W[x] || PF[y] - PF[x]);
+for (let r = 0; r < k; r++) rank[order[r]] = r;
+for (let i = 0; i < k; i++) {
+seed[i][rank[i] < S ? rank[i] : S]++;
+ownN[i][ow[i]]++; if (rank[i] < S) ownIn[i][ow[i]]++; if (rank[i] < B) ownBy[i][ow[i]]++;
+}
+for (let g = 0; g < nG; g++) {
+const c = cond[g];
+if (res[g]) { c.aW++; for (let i = 0; i < k; i++) { if (rank[i] < S) c.inA[i]++; if (rank[i] < B) c.byA[i]++; } }
+else for (let i = 0; i < k; i++) { if (rank[i] < S) c.inH[i]++; if (rank[i] < B) c.byH[i]++; }
+}
+}
+const math = playoffMath(I);
+const teams = {};
+ids.forEach((id, i) => {
+const inN = seed[i].slice(0, S).reduce((a, b) => a + b, 0), byN = seed[i].slice(0, B).reduce((a, b) => a + b, 0);
+const games = G.filter(g => g.a === id || g.h === id).length;
+const byWins = [];
+for (let w = 0; w <= games; w++) {
+const o = { n: ownN[i][w], in: ownIn[i][w], bye: ownBy[i][w] }, m = math ? math.teams[id].byWins[w] : null;
+byWins.push({ wins: w, W: I.base[id].W + w, L: I.base[id].L + games - w, n: o.n, p: o.n ? o.in / o.n : null, bye: o.n ? o.bye / o.n : null,
+lock: m ? m.lock : false, dead: m ? m.dead : false, byeLock: m ? m.byeLock : false, byeDead: m ? m.byeDead : false });
+}
+const mt = math ? math.teams[id] : {};
+teams[id] = { id, W: I.base[id].W, L: I.base[id].L, PF: I.base[id].PF, games, pIn: inN / N, pBye: byN / N,
+seeds: seed[i].map(c => c / N), byWins, clinched: !!mt.clinched, eliminated: !!mt.eliminated, byeClinched: !!mt.byeClinched, byeEliminated: !!mt.byeEliminated };
+});
+const games = G.map((g, j) => {
+const c = cond[j], aW = c.aW, hW = N - aW;
+const swing = {};
+ids.forEach((id, i) => swing[id] = {
+ifA: aW ? c.inA[i] / aW : null, ifH: hW ? c.inH[i] / hW : null,
+byeIfA: aW ? c.byA[i] / aW : null, byeIfH: hW ? c.byH[i] / hW : null });
+return { ...g, pA: aW / N, swing };
+});
+return (playoffOdds.memo = { I, N, teams, games, math });
+}
+/* Exact clinch/elimination by wins alone: every win/loss combination of the games left. Points-for ties count as "maybe". */
+function playoffMath(I) {
+I = I || playoffInputs();
+const ids = I.ids, k = ids.length, G = I.pending, n = G.length, S = I.slots, B = I.byes;
+if (n > 20) return null;
+if (!n) { /* season over: the order is final, points-for included */
+const ord = [...ids].sort((x, y) => I.base[y].W - I.base[x].W || I.base[y].PF - I.base[x].PF), teams = {};
+ord.forEach((id, r) => teams[id] = { clinched: r < S, eliminated: r >= S, byeClinched: r < B, byeEliminated: r >= B, byWins: { 0: { lock: r < S, dead: r >= S, byeLock: r < B, byeDead: r >= B } } });
+return { combos: 1, teams };
+}
+const ix = {}; ids.forEach((id, i) => ix[id] = i);
+const W0 = ids.map(id => I.base[id].W), gi = G.map(g => [ix[g.a], ix[g.h]]);
+const T = ids.map(() => ({ allIn: true, allOut: true, allBye: true, noBye: true, by: {} }));
+const W = new Array(k), ow = new Array(k);
+for (let mask = 0; mask < (1 << n); mask++) {
+for (let i = 0; i < k; i++) { W[i] = W0[i]; ow[i] = 0; }
+for (let g = 0; g < n; g++) { const w = (mask >> g) & 1 ? gi[g][0] : gi[g][1]; W[w]++; ow[w]++; }
+for (let i = 0; i < k; i++) {
+let ge = 0, gt = 0;
+for (let j = 0; j < k; j++) if (j !== i) { if (W[j] >= W[i]) ge++; if (W[j] > W[i]) gt++; }
+const inS = ge < S, outS = gt >= S, byS = ge < B, nbS = gt >= B, t = T[i];
+const b = t.by[ow[i]] || (t.by[ow[i]] = { lock: true, dead: true, byeLock: true, byeDead: true });
+if (!inS) { t.allIn = false; b.lock = false; }
+if (!outS) { t.allOut = false; b.dead = false; }
+if (!byS) { t.allBye = false; b.byeLock = false; }
+if (!nbS) { t.noBye = false; b.byeDead = false; }
+}
+}
+const teams = {};
+ids.forEach((id, i) => teams[id] = { clinched: T[i].allIn, eliminated: T[i].allOut, byeClinched: T[i].allBye, byeEliminated: T[i].noBye, byWins: T[i].by });
+return { combos: 1 << n, teams };
+}
+if (typeof module !== "undefined") Object.assign(module.exports, { mulberry32, playoffInputs, playoffOdds, playoffMath, playoffKey });
 </script>
 <script>
 /* ============================================================
@@ -4215,6 +4429,7 @@ DATA.preview.games.forEach(g => [g.away, g.home].forEach(id => g.lineups[id].fil
 const byTeam = {}; starting.forEach(([n, id, tg]) => (byTeam[id] = byTeam[id] || []).push([n, tg]));
 const posOrder = ['QB', 'RB', 'WR', 'TE'];
 $('overview').innerHTML = `
+${DATA.playoffs ? (() => { try { return poTeaser(); } catch (e) { console.error(e); return ''; } })() : ''}
 ${DATA.daily && DATA.daily.items.length ? `<section class="daily" id="daily" aria-label="Daily note">
 <div class="dh"><h2>Daily Note</h2><span class="dd">${esc(DATA.daily.date)}${DATA.daily.asOf ? ' · ' + esc(DATA.daily.asOf) : ''}</span></div>
 <ul>${DATA.daily.items.map(([lv, id, tx]) => `<li><span class="lv ${esc(lv)}">${esc(lv)}</span><span>${id ? `<span class="tm">${esc(T(id).name)}:</span> ` : ''}${esc(tx)}</span></li>`).join('')}</ul>
@@ -4338,19 +4553,21 @@ if (f) el.innerHTML = flowSVG(f, el.clientWidth || 480, { mini: true });
 /* ---------- Standings ---------- */
 function renderStandings() {
 const rows = standings();
+let PO = null; try { PO = DATA.playoffs ? playoffOdds() : null; } catch (e) { console.error(e); }
 $('standings').innerHTML = `
 <h2>Standings</h2>
 <p class="lede">After Week ${CUR} of ${L.regularSeasonWeeks}. The top ${L.playoffTeams} make the playoffs; ties are broken by total points for.</p>
 <div class="scroll"><table>
-<thead><tr><th class="num">#</th><th>Team</th><th class="num">W-L</th><th>Results</th><th class="num">Points For</th><th class="num">Points Against</th><th class="num">Per Game</th><th class="num">All-Play</th><th class="num">Luck</th></tr></thead>
-<tbody>${rows.map((t, i) => (i === L.playoffTeams ? `<tr class="playoffline"><td colspan="9"><span>Playoff line</span></td></tr>` : '') + `
+<thead><tr><th class="num">#</th><th>Team</th><th class="num">W-L</th><th>Results</th><th class="num">Points For</th><th class="num">Points Against</th><th class="num">Per Game</th><th class="num">All-Play</th><th class="num">Luck</th><th class="num">Playoff Odds</th></tr></thead>
+<tbody>${rows.map((t, i) => (i === L.playoffTeams ? `<tr class="playoffline"><td colspan="10"><span>Playoff line</span></td></tr>` : '') + `
 <tr><td class="num">${t.rank}</td><td>${teamCell(t.id)}</td><td class="num"><b>${t.W}-${t.L}</b></td>
 <td>${t.results.map(r => `<span class="chip ${r}">${r}</span>`).join('')}</td>
 <td class="num">${t.PF.toFixed(2)}</td><td class="num">${t.PA.toFixed(2)}</td><td class="num">${t.ppg.toFixed(2)}</td>
 <td class="num">${t.apW}-${t.apL}</td>
-<td class="num ${t.luck > 0.001 ? 'pos' : t.luck < -0.001 ? 'neg' : ''}">${t.luck > 0 ? '+' : t.luck < 0 ? '−' : ''}${Math.abs(t.luck).toFixed(2)}</td></tr>`).join('')}
+<td class="num ${t.luck > 0.001 ? 'pos' : t.luck < -0.001 ? 'neg' : ''}">${t.luck > 0 ? '+' : t.luck < 0 ? '−' : ''}${Math.abs(t.luck).toFixed(2)}</td>
+<td class="num">${(() => { const o = PO && PO.teams[t.id]; return o ? `<b>${o.clinched ? 'IN' : o.eliminated ? 'OUT' : podds(o.pIn)}</b>` : '—'; })()}</td></tr>`).join('')}
 </tbody></table></div>
-<p class="note"><b>All-play</b> is the record a team would have if it played all 11 other teams every week. <b>Luck</b> is actual wins minus the wins that all-play rate predicts. Positive means the schedule has helped; negative means it has hurt.</p>
+<p class="note">${PO ? `<b>Playoff odds</b> include games after Week ${CUR}; the Playoff Race tab has the details. ` : ''}<b>All-play</b> is the record a team would have if it played all 11 other teams every week. <b>Luck</b> is actual wins minus the wins that all-play rate predicts. Positive means the schedule has helped; negative means it has hurt.</p>
 ${matrixSection(rows)}`;
 }
 function matrixTable(rows, M, opts) {
@@ -4564,6 +4781,7 @@ return `<article class="pv">
 <div class="wp" role="img" aria-label="Win chance ${g.win[0]}% to ${g.win[1]}%"><i style="width:${g.win[0]}%"></i><i style="width:${g.win[1]}%"></i></div>
 <div class="wpl"><span>${g.win[0]}%</span><span>${g.win[1]}%</span></div>
 <p class="w">${esc(DATA.copy.preview[i] || '')}</p>
+${DATA.playoffs ? poStakeLine(NEXT, a, h) : ''}
 <details><summary>Lineups</summary><div class="lu">
 <div><h4>${esc(T(a).name)}</h4>${luTable(g.lineups[a])}${bn(a)}</div>
 <div><h4>${esc(T(h).name)}</h4>${luTable(g.lineups[h])}${bn(h)}</div>
@@ -4624,8 +4842,139 @@ function renderFooter() {
 $('foot').innerHTML = `<p><b style="color:var(--ink)">Big Ballers Fantasy Football League</b>, est. ${L.founded}. ${esc(L.scoring)}, ${L.playoffTeams}-team playoff. Trade deadline ${esc(L.tradeDeadline)}.</p>
 <p>Updated ${esc(L.updated)}.</p>`;
 }
+/* ---------- Playoff Race ---------- */
+function poTeaser() {
+const O = playoffOdds(), C = DATA.playoffs.copy && DATA.playoffs.copy.for === playoffKey() ? DATA.playoffs.copy : {}, S = O.I.slots;
+const rows = Object.values(O.teams).sort((a, b) => b.pIn - a.pIn || b.pBye - a.pBye || b.W - a.W || b.PF - a.PF);
+return `<section class="potease" aria-label="Playoff odds">
+<div class="ph"><h2>Playoff Odds</h2><a href="#playoffs">Scenarios, stakes and who to root for →</a></div>
+${C.teaser ? `<p class="sub" style="margin:0 0 8px">${esc(C.teaser)}</p>` : ''}
+<ol>${rows.map((t, i) => `<li class="${i === S ? 'cut' : ''}"><span>${av(t.id, 's')} ${esc(T(t.id).manager.split(' ')[0])} <span class="sub">${t.W}-${t.L}</span></span><b>${t.clinched ? 'IN' : t.eliminated ? 'OUT' : podds(t.pIn)}</b></li>`).join('')}</ol>
+</section>`;
+}
+function poStakeLine(week, a, h) {
+let g; try { g = playoffOdds().games.find(x => x.week === week && x.a === a && x.h === h); } catch (e) { return ''; }
+if (!g) return '';
+const one = (id, w, l) => Math.abs(w - l) < 0.005 ? `${esc(T(id).name)} ${podds(w)} either way` : `${esc(T(id).name)} <b>${podds(w)}</b> with a win, <b>${podds(l)}</b> with a loss`;
+return `<p class="pvstake">Playoff stakes: ${one(a, g.swing[a].ifA, g.swing[a].ifH)}; ${one(h, g.swing[h].ifH, g.swing[h].ifA)}.</p>`;
+}
+
+function podds(p) {
+if (p === null || p === undefined) return '—';
+if (p >= 0.9995) return '>99.9%';
+if (p >= 0.995) return (100 * p).toFixed(1) + '%';
+if (p >= 0.01) return Math.round(100 * p) + '%';
+if (p >= 0.0005) return (100 * p).toFixed(1) + '%';
+return '<0.1%';
+}
+function poCell(b) {
+if (b.lock) return { t: 'IN', c: 'lock' };
+if (b.dead) return { t: 'OUT', c: 'dead' };
+return { t: podds(b.p), c: '' };
+}
+function poStatus(t) {
+const top = t.byWins[t.byWins.length - 1];
+if (t.clinched) return ['lock', t.byeClinched ? 'Clinched a bye' : 'Clinched'];
+if (t.eliminated) return ['dead', 'Eliminated'];
+if (t.pIn >= 0.995) return ['lock', 'Basically in'];
+if (t.pIn < 0.01) return ['dead', 'Needs a miracle'];
+if (top.lock) return ['ctrl', 'Win out and in'];
+if (top.p >= 0.95) return ['ctrl', 'Win out, nearly in'];
+return ['help', 'Needs help'];
+}
+const poShade = p => p === null ? 'transparent' : `rgba(95,147,219,${(0.08 + 0.72 * p).toFixed(2)})`;
+const poSeedColors = ['#B9D3F5', '#8DB6EC', '#5F93DB', '#4A7FCB', '#3268B4', '#24508F'];
+function seedBar(t) {
+const S = t.seeds.length - 1;
+return `<div class="sdbar" role="img" aria-label="${t.seeds.slice(0, S).map((p, i) => `Seed ${i + 1} ${podds(p)}`).join(', ')}, out ${podds(t.seeds[S])}">${t.seeds.slice(0, S).map((p, i) => p > 0 ? `<i style="width:${(100 * p).toFixed(2)}%;background:${poSeedColors[i]}" title="Seed ${i + 1}: ${podds(p)}"></i>` : '').join('')}</div>`;
+}
+function renderPlayoffs() {
+const O = playoffOdds(), I = O.I, P = DATA.playoffs, C = P.copy && P.copy.for === playoffKey() ? P.copy : {}, S = I.slots;
+const rows = Object.values(O.teams).sort((a, b) => b.pIn - a.pIn || b.pBye - a.pBye || b.W - a.W || b.PF - a.PF);
+const nm = id => esc(T(id).name), mg = id => esc(T(id).manager.split(' ')[0]);
+const liveP = O.games.filter(g => g.live), maxG = Math.max(...rows.map(t => t.games));
+const wkLabel = I.weeksLeft.map(w => (I.live && w === I.live.week) ? `the rest of Week ${w}` : `Week ${w}`);
+const locks = rows.filter(t => t.clinched || t.pIn >= 0.995), dead = rows.filter(t => t.eliminated || t.pIn < 0.01);
+const bubble = rows.filter(t => !locks.includes(t) && !dead.includes(t));
+const recDone = I.decided.length ? ` Records include ${I.decided.length} Week ${I.live.week} game${I.decided.length > 1 ? 's' : ''} that ${I.decided.length > 1 ? 'are' : 'is'} over${I.decided.some(d => !d.final) ? ' or out of reach' : ''}: ${I.decided.map(d => `${nm(d.win)} over ${nm(d.win === d.a ? d.h : d.a)}${d.final ? '' : ' (out of reach)'}`).join(', ')}.` : '';
+const stakeRow = (id, ifW, ifL) => `<tr><td>${av(id, 's')} ${nm(id)}</td><td class="num"><b>${podds(ifW)}</b></td><td class="num">${podds(ifL)}</td><td class="num ${ifW - ifL > 0.0005 ? 'swg' : ''}">${ifW - ifL >= 0.0005 ? '+' + Math.round(100 * (ifW - ifL)) : '0'}</td></tr>`;
+const ripple = (g, skip) => Object.entries(g.swing).filter(([id]) => !skip.includes(id)).map(([id, s]) => [id, s.ifA - s.ifH]).filter(x => Math.abs(x[1]) >= 0.02).sort((x, y) => Math.abs(y[1]) - Math.abs(x[1])).slice(0, 4);
+const rootFor = id => O.games.filter(g => g.a !== id && g.h !== id).map(g => { const s = g.swing[id], d = s.ifA - s.ifH; return { g, d: Math.abs(d), want: d > 0 ? g.a : g.h, over: d > 0 ? g.h : g.a }; }).filter(x => x.d >= 0.02).sort((x, y) => y.d - x.d).slice(0, 3);
+const swingCard = g => {
+const sa = g.swing[g.a], sh = g.swing[g.h];
+const rp = ripple(g, [g.a, g.h]);
+return `<div class="stk">
+<div class="stk-h"><b>${av(g.a, 's')} ${nm(g.a)}</b><span>at</span><b>${nm(g.h)} ${av(g.h, 's')}</b></div>
+${g.live ? `<p class="sub">${g.trail === g.a ? nm(g.a) : nm(g.h)} trails by ${g.need.toFixed(2)} with ${g.left[g.trail === g.a ? 0 : 1].map(p => p[2] === 'D/ST' ? esc(p[0]) : `${esc(p[0])} (${esc(p[2])})`).join(', ')} left, projected for ${g.projLeft[g.trail === g.a ? 0 : 1].toFixed(2)} by ESPN.${g.left[g.trail === g.a ? 1 : 0].length ? ` ${g.trail === g.a ? nm(g.h) : nm(g.a)} still has ${g.left[g.trail === g.a ? 1 : 0].map(p => `${esc(p[0])} (${esc(p[2])}, ${p[3].toFixed(2)})`).join(', ')}.` : ''}</p>` : ''}
+<div class="wp" role="img" aria-label="Win chance ${Math.round(100 * g.pA)}% to ${100 - Math.round(100 * g.pA)}%"><i style="width:${(100 * g.pA).toFixed(1)}%"></i><i style="width:${(100 - 100 * g.pA).toFixed(1)}%"></i></div>
+<div class="wpl"><span>${Math.round(100 * g.pA)}% to win</span><span>${100 - Math.round(100 * g.pA)}%</span></div>
+<table class="mini"><thead><tr><th>Playoff odds</th><th class="num">Win</th><th class="num">Lose</th><th class="num">Swing</th></tr></thead><tbody>
+${stakeRow(g.a, sa.ifA, sa.ifH)}${stakeRow(g.h, sh.ifH, sh.ifA)}</tbody></table>
+${rp.length ? `<p class="sub rip">Also riding on it: ${rp.map(([id, d]) => `${nm(id)} +${Math.round(100 * Math.abs(d))} if ${nm(d > 0 ? g.a : g.h)} wins`).join('; ')}.</p>` : ''}
+</div>`;
+};
+const nextWeek = O.games.filter(g => !g.live).map(g => g.week)[0];
+const nextGames = O.games.filter(g => g.week === nextWeek).map(g => ({ g, lev: Math.abs(g.swing[g.a].ifA - g.swing[g.a].ifH) + Math.abs(g.swing[g.h].ifH - g.swing[g.h].ifA) })).sort((x, y) => y.lev - x.lev);
+$('playoffs').innerHTML = `
+<section class="wir">
+${C.kicker ? `<div class="kicker">${esc(C.kicker)}</div>` : ''}
+<h1>${esc(C.headline || 'The Playoff Race')}</h1>
+${C.deck ? `<p class="deck">${esc(C.deck)}</p>` : ''}
+<div class="tiles">
+<div class="tile"><div class="v">${O.games.length}</div><div class="k">Games Left</div><div class="d">${wkLabel.join(', ')}</div></div>
+<div class="tile"><div class="v">${locks.length}</div><div class="k">${locks.some(t => !t.clinched) ? 'In or Basically In' : 'Clinched'}</div><div class="d">${locks.length ? locks.map(t => nm(t.id)).join(', ') : 'Nobody yet'}</div></div>
+<div class="tile"><div class="v">${bubble.length}</div><div class="k">Fighting for ${S - locks.length} Spot${S - locks.length === 1 ? '' : 's'}</div><div class="d">${bubble.length} teams between 1% and 99%</div></div>
+<div class="tile"><div class="v">${dead.length}</div><div class="k">Dead or Dying</div><div class="d">${dead.length ? dead.map(t => `${nm(t.id)}${t.eliminated ? ' (eliminated)' : ''}`).join(', ') : 'Everybody alive'}</div></div>
+</div>
+</section>
+<div class="section">
+<h2>Playoff Odds</h2>
+<p class="lede">Top ${S} make it. Seeds 1 and 2 skip Week ${P.weeks[0]}; the playoffs run Weeks ${P.weeks[0]}–${P.weeks[P.weeks.length - 1]}. Ties go to total points for.${recDone} Odds are from ${O.N.toLocaleString()} simulations of every game left; "IN" and "OUT" are math, not simulation.</p>
+<div class="scroll"><table class="podds">
+<thead><tr><th class="num">#</th><th>Team</th><th class="num">W-L</th><th>Playoffs</th><th class="num">Bye</th><th>Status</th><th>Seed Odds</th><th class="num">Points For</th></tr></thead>
+<tbody>${rows.map((t, i) => { const [sc, sl] = poStatus(t); return (i === S ? `<tr class="playoffline"><td colspan="8"><span>Projected cut line</span></td></tr>` : '') + `
+<tr><td class="num">${i + 1}</td><td>${teamCell(t.id)}</td><td class="num"><b>${t.W}-${t.L}</b></td>
+<td><div class="pcell"><div class="pbar"><i style="width:${(100 * t.pIn).toFixed(1)}%"></i></div><b>${t.clinched ? 'IN' : t.eliminated ? 'OUT' : podds(t.pIn)}</b></div></td>
+<td class="num">${t.byeClinched ? 'IN' : t.byeEliminated ? '—' : podds(t.pBye)}</td>
+<td><span class="pst ${sc}">${sl}</span></td>
+<td style="min-width:150px">${seedBar(t)}</td>
+<td class="num">${t.PF.toFixed(2)}</td></tr>`; }).join('')}
+</tbody></table></div>
+<p class="note">Seed odds, 1 through 6: ${poSeedColors.map((c, i) => `<span class="sdkey" style="background:${c}"></span>${i + 1}`).join(' ')}. Empty bar is the chance of missing.</p>
+</div>
+<div class="section">
+<h2>What You Need</h2>
+<p class="lede">CFP-style: each team's playoff odds by how many of its remaining games it wins, with everything else left to chance. "IN" means that record gets you in no matter what anyone else does. "OUT" means it can't. Anything else depends on other results or the points-for tiebreaker.</p>
+<div class="scroll"><table class="need">
+<thead><tr><th>Team</th><th class="num">Left</th>${Array.from({ length: maxG + 1 }, (_, k) => `<th class="num">${k === 0 ? 'Win Out' : `Drop ${k}`}</th>`).join('')}</tr></thead>
+<tbody>${rows.map(t => `<tr><td>${teamCell(t.id)}</td><td class="num">${t.games}</td>${Array.from({ length: maxG + 1 }, (_, k) => {
+const b = t.byWins[t.games - k]; if (!b) return '<td></td>';
+const c = poCell(b);
+return `<td class="nc ${c.c}" style="background:${c.c === 'lock' ? 'var(--brand)' : c.c === 'dead' ? 'transparent' : poShade(b.p)}"><span class="rec">${b.W}-${b.L}</span><b>${c.t}</b></td>`;
+}).join('')}</tr>`).join('')}
+</tbody></table></div>
+</div>
+${liveP.length ? `<div class="section">
+<h2>Monday Night Stakes</h2>
+<p class="lede">Week ${I.live.week} games still open as of ${esc(I.live.asOf)}. Win chances come from the players each side has left.</p>
+<div class="stks">${liveP.map(swingCard).join('')}</div>
+</div>` : ''}
+${nextGames.length ? `<div class="section">
+<h2>Week ${nextWeek}: Where the Leverage Is</h2>
+<p class="lede">Every Week ${nextWeek} game, most playoff odds on the line first. Win chances use each team's season scoring${I.projWeek === nextWeek ? " blended with ESPN's projection" : ''}.</p>
+<div class="stks">${nextGames.map(x => swingCard(x.g)).join('')}</div>
+</div>` : ''}
+<div class="section">
+<h2>Who to Root For</h2>
+<p class="lede">For every team still alive, the games it isn't playing in that move its odds the most, and which way to cheer.</p>
+<div class="rootg">${bubble.map(t => { const rf = rootFor(t.id); return `<div class="rootc"><h4>${av(t.id, 's')} ${nm(t.id)} <span class="sub">${podds(t.pIn)}</span></h4>${C.teams && C.teams[t.id] ? `<p>${esc(C.teams[t.id])}</p>` : ''}
+${rf.length ? `<ul>${rf.map(x => `<li><b>${nm(x.want)}</b> over ${nm(x.over)} <span class="sub">Week ${x.g.week}${x.g.live ? ', tonight' : ''}, ${Math.round(100 * x.d)}-point swing</span></li>`).join('')}</ul>` : '<p class="sub">No outside game moves it more than 2 points. Just win.</p>'}</div>`; }).join('')}</div>
+${C.teams ? `<div class="rootg" style="margin-top:14px">${rows.filter(t => !bubble.includes(t) && C.teams[t.id]).map(t => `<div class="rootc"><h4>${av(t.id, 's')} ${nm(t.id)} <span class="sub">${t.clinched ? 'IN' : t.eliminated ? 'OUT' : podds(t.pIn)}</span></h4><p>${esc(C.teams[t.id])}</p></div>`).join('')}</div>` : ''}
+</div>
+<p class="note">How the odds work: each remaining game is simulated ${O.N.toLocaleString()} times (fixed seed, so the numbers don't change on refresh). A team's expected score is the league average (${I.lgMean.toFixed(2)}) plus ${Math.round(100 * P.model.weight)}% of the gap between its season average and that average, because eleven-odd weeks of fantasy scores are mostly noise.${I.projWeek ? ` For Week ${I.projWeek}, half of that is replaced by ESPN's projected lineup total.` : ''} Every score gets this season's real week-to-week spread (${I.sd.toFixed(2)} points). Games in progress use the points already scored plus each unplayed starter's ESPN projection, give or take ${Math.round(100 * P.model.liveSD)}%. Final standings sort by wins, then total points for, the league's tiebreaker. The IN/OUT calls check all ${O.math ? O.math.combos.toLocaleString() : ''} win-loss combinations of the games left and treat a points-for tie as a loss, so they hold whatever happens${O.I.decided.some(d => !d.final) ? ' (the Week ' + O.I.live.week + ' game marked out of reach is counted as decided)' : ''}.</p>`;
+}
 /* ---------- Tabs & routing ---------- */
-const TABS = ['overview', 'scores', 'storylines', 'teams', 'standings', 'power', 'insights', 'preview', 'history'];
+const TABS = ['overview', 'playoffs', 'scores', 'storylines', 'teams', 'standings', 'power', 'insights', 'preview', 'history'];
 function show(tab, push) {
 if (!TABS.includes(tab)) tab = 'overview';
 document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
@@ -4658,7 +5007,7 @@ $('previewTab').textContent = `Week ${NEXT}`;
 let startTab = 'overview';
 try { startTab = location.hash.slice(1) || 'overview'; } catch (e) {}
 show(startTab);
-[['overview', renderOverview], ['scores', renderScores], ['storylines', renderStorylines], ['teams', renderTeams], ['standings', renderStandings], ['power', renderPower],
+[['overview', renderOverview], ['playoffs', renderPlayoffs], ['scores', renderScores], ['storylines', renderStorylines], ['teams', renderTeams], ['standings', renderStandings], ['power', renderPower],
 ['insights', renderInsights], ['preview', renderPreview], ['history', renderHistory], ['foot', renderFooter]].forEach(([id, fn]) => safe(fn, id));
 show(startTab);
 </script>
