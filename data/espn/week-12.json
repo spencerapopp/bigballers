@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "games": [
   {
    "away": {
@@ -167,7 +167,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685720,
-      "points": 0.0,
+      "points": 24.2,
       "pos": "QB",
       "proj": 16.69,
       "slot": "BE"
@@ -229,9 +229,9 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 104.4,
-    "projected": 104.4,
+    "points": 104.4,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 9
    },
    "home": {
@@ -461,13 +461,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 99.65,
-    "projected": 99.65,
+    "points": 99.65,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 3
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -683,9 +683,9 @@
       "slot": "QB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 123.8,
-    "projected": 123.8,
+    "points": 123.8,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 4
    },
    "home": {
@@ -741,7 +741,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4567750,
-      "points": 0.0,
+      "points": 16.9,
       "pos": "WR",
       "proj": 8.62,
       "slot": "WR"
@@ -783,7 +783,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4241416,
-      "points": 0.0,
+      "points": 43.0,
       "pos": "RB",
       "proj": 16.27,
       "slot": "FLEX"
@@ -881,7 +881,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16029,
-      "points": 0.0,
+      "points": 14.0,
       "pos": "D/ST",
       "proj": 7.92,
       "slot": "D/ST"
@@ -915,13 +915,13 @@
       "slot": "QB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 90.95,
-    "projected": 123.76077822,
+    "points": 164.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 8
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -1151,9 +1151,9 @@
       "slot": "WR"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 84.75,
-    "projected": 84.75,
+    "points": 84.75,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 2
    },
    "home": {
@@ -1251,7 +1251,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3052587,
-      "points": 0.0,
+      "points": 16.65,
       "pos": "QB",
       "proj": 16.26,
       "slot": "BE"
@@ -1265,7 +1265,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4695883,
-      "points": 0.0,
+      "points": 25.2,
       "pos": "WR",
       "proj": 7.4,
       "slot": "BE"
@@ -1279,7 +1279,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4372780,
-      "points": 0.0,
+      "points": 1.0,
       "pos": "TE",
       "proj": 4.53,
       "slot": "BE"
@@ -1369,13 +1369,13 @@
       "slot": "TE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 92.25,
-    "projected": 92.25,
+    "points": 92.25,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 6
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -1431,7 +1431,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685472,
-      "points": 0.0,
+      "points": 9.7,
       "pos": "WR",
       "proj": 10.97,
       "slot": "WR"
@@ -1585,15 +1585,15 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16027,
-      "points": 0.0,
+      "points": -2.0,
       "pos": "D/ST",
       "proj": 9.44,
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 128.15,
-    "projected": 139.12194618,
+    "points": 137.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 11
    },
    "home": {
@@ -1797,13 +1797,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Kenny Gainwell",
       "nfl": "TB",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4371733,
-      "points": 0.0,
+      "points": 4.3,
       "pos": "RB",
       "proj": 8.04,
       "slot": "RB"
@@ -1823,13 +1823,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 129.85,
-    "projected": 137.89492257,
+    "points": 134.15,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 7
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -2045,9 +2045,9 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 93.65,
-    "projected": 93.65,
+    "points": 93.65,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 10
    },
    "home": {
@@ -2089,7 +2089,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4596448,
-      "points": 0.0,
+      "points": 33.7,
       "pos": "RB",
       "proj": 19.82,
       "slot": "RB"
@@ -2277,13 +2277,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 80.7,
-    "projected": 100.52125214,
+    "points": 114.4,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 5
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -2499,9 +2499,9 @@
       "slot": "D/ST"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 165.0,
-    "projected": 165.0,
+    "points": 165.0,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 13
    },
    "home": {
@@ -2731,13 +2731,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 112.55,
-    "projected": 121.80297421,
+    "points": 112.55,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 1
    },
    "week": 12,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   }
  ],
  "week": 12
