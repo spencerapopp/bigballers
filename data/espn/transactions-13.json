@@ -266,6 +266,42 @@
    ],
    "teamId": 8,
    "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-02T22:03:25.414000+00:00",
+   "id": "b1c522dd-8209-4e2a-80fd-7727926ab8d1",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4360698,
+     "to": 1,
+     "type": "ADD"
+    },
+    {
+     "from": 1,
+     "playerId": -16019,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 1,
+   "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-02T22:39:29.079000+00:00",
+   "id": "7d1e7d66-9907-41c7-8160-9e5208bd2cb3",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4685504,
+     "to": 3,
+     "type": "ADD"
+    }
+   ],
+   "teamId": 3,
+   "type": "FREEAGENT"
   }
  ],
  "week": 13
