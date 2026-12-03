@@ -1288,20 +1288,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Pat Freiermuth",
-      "nfl": "PIT",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4361411,
-      "points": 0.0,
-      "pos": "TE",
-      "proj": 4.8,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Aaron Jones Sr.",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -1367,6 +1353,20 @@
       "pos": "D/ST",
       "proj": 11.41,
       "slot": "D/ST"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Tucker Kraft",
+      "nfl": "GB",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4572680,
+      "points": 0.0,
+      "pos": "TE",
+      "proj": 7.47,
+      "slot": "BE"
      }
     ],
     "points": 0.0,
