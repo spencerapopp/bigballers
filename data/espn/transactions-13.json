@@ -323,6 +323,14 @@
    ],
    "teamId": 4,
    "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-03T16:53:34.724000+00:00",
+   "id": "4e551282-392e-4769-96e0-8eb58106edf7",
+   "items": [],
+   "teamId": 2,
+   "type": "TRADE_DECLINE"
   }
  ],
  "week": 13

@@ -498,7 +498,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 0.0,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -582,12 +582,12 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 9.49,
-      "slot": "BE"
+      "slot": "WR"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Tommy Tremble",
       "nfl": "CAR",
       "pctOwned": 0,
@@ -624,7 +624,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 8.33,
-      "slot": "FLEX"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -638,7 +638,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 8.47,
-      "slot": "WR"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -685,7 +685,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 87.24686434,
+    "projected": 96.73611979,
     "teamId": 6
    },
    "home": {
@@ -744,7 +744,7 @@
       "points": 0.0,
       "pos": "TE",
       "proj": 0.0,
-      "slot": "TE"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -912,12 +912,12 @@
       "points": 0.0,
       "pos": "TE",
       "proj": 7.93,
-      "slot": "BE"
+      "slot": "TE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.75761709,
+    "projected": 118.68483639,
     "teamId": 9
    },
    "week": 13,
@@ -1708,7 +1708,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 17.91,
-      "slot": "QB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1834,12 +1834,12 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 21.65,
-      "slot": "BE"
+      "slot": "QB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 77.54381123,
+    "projected": 81.28465074,
     "teamId": 2
    },
    "week": 13,
@@ -2019,7 +2019,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "DK Metcalf",
       "nfl": "PIT",
       "pctOwned": 0,
@@ -2305,7 +2305,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "James Cook III",
       "nfl": "BUF",
       "pctOwned": 0,
@@ -2579,7 +2579,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Joe Burrow",
       "nfl": "CIN",
       "pctOwned": 0,
