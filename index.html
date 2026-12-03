@@ -658,7 +658,7 @@ regularSeasonWeeks: 14,
 tiebreaker: "Total points for",
 tradeDeadline: "Dec 4",
 currentWeek: 12,
-updated: "Wednesday, Dec 2, 2026"
+updated: "Thursday, Dec 3, 2026"
 },
 teams: {
 SAP:  { name: "Saquon my Dak",              manager: "Spencer Popp", abbr: "SAP", color: "#2F6BCB",     note: "League manager" },
@@ -3425,20 +3425,21 @@ bench: [
 /* Week 13: lineups and ESPN player projections from data/espn/week-13.json (ESPN refresh Tue 12/1, 6:50 AM CT); team totals = sum of starter projections.
 Win chances are an estimate from those projections (normal model, SD 21.61 per team from Weeks 1-12 actual minus projected); ESPN's own win odds aren't in the data feed.
 Lineups can change before kickoff. [slot, name, team, pos, status, kickoff, ESPN proj]
-Quick update Wed 12/2 evening: lineups, projections, win chances, bench notes and best available re-pulled from the 5:46 PM CT ESPN refresh. Claim order unchanged. */
+Quick update Wed 12/2 evening: lineups, projections, win chances, bench notes and best available re-pulled from the 5:46 PM CT ESPN refresh. Claim order unchanged.
+Quick update Thu 12/3 morning (7:21 AM CT ESPN refresh): Kramer claimed Tucker Kraft for Pat Freiermuth overnight; claim order, best available and the Kramer note updated. No projection or injury-tag changes. */
 preview: {
 week: 13,
-/* Waiver claim order (ESPN waiverRank, Wed morning, after the Wednesday waiver run). Rolling order; no FAAB. */
+/* Waiver claim order (ESPN waiverRank, Thu morning, after Kramer's overnight claim). Rolling order; no FAAB. */
 availableBy: "owned",
-waiverOrder: ["CHQ", "MAGA", "QSG", "DB", "DDT", "V3K", "ISA", "SAP", "PNB", "BMD", "KRAM", "LHC"],
+waiverOrder: ["CHQ", "MAGA", "QSG", "DB", "DDT", "V3K", "ISA", "SAP", "PNB", "BMD", "LHC", "KRAM"],
 /* Best available by ESPN ownership (data/espn/free-agents.json; projections for free agents aren't in the feed; IR and out players and Week 13 byes left out): [name, NFL team, pos, % rostered in ESPN leagues, tag] */
 available: [
-["Tucker Kraft", "GB", "TE", 87.6, ""],["Kyle Pitts Sr.", "ATL", "TE", 74.8, ""],["Chiefs D/ST", "KC", "D/ST", 62.2, ""],["Courtland Sutton", "DEN", "WR", 60.0, ""],["Cameron Dicker", "LAC", "K", 56.6, ""],["Jason Myers", "SEA", "K", 52.5, ""],["Marvin Harrison Jr.", "HOU", "WR", 48.8, "Q"],["Hunter Henry", "NE", "TE", 46.8, ""],["Makai Lemon", "PHI", "WR", 45.7, ""],["Dominic Zvada", "NYG", "K", 40.8, ""]
+["Kyle Pitts Sr.", "ATL", "TE", 75.1, ""],["Chiefs D/ST", "KC", "D/ST", 61.5, ""],["Courtland Sutton", "DEN", "WR", 59.5, ""],["Cameron Dicker", "LAC", "K", 56.1, ""],["Jason Myers", "SEA", "K", 52.7, ""],["Marvin Harrison Jr.", "HOU", "WR", 48.9, "Q"],["Hunter Henry", "NE", "TE", 47.0, ""],["Makai Lemon", "PHI", "WR", 46.2, ""],["Dominic Zvada", "NYG", "K", 41.8, ""],["Pat Freiermuth", "PIT", "TE", 40.9, ""]
 ],
 /* NFL bye weeks ahead (ESPN pro schedule) */
 byes: { 13: ["BAL", "IND", "LV", "NYJ"], 14: ["ARI", "DAL"] },
 
-asOf: "ESPN, Wed 12/2, 5:46 PM",
+asOf: "ESPN, Thu 12/3, 7:21 AM",
 winNote: "Win chances are this page's estimate from those projections, using how far team scores have landed from their ESPN projections this season (standard deviation 21.61 points); ESPN's own odds aren't in the data feed.",
 games: [
 { away: "CHQ", home: "BMD", proj: [88.4, 129.7], win: [3, 97],
@@ -3665,7 +3666,7 @@ PNB: "84.75, low score, 0-11, DeVonta Smith's 37.5 on the bench. Under 0.1%."
 preview: [
 "Rodrick is at 78.53. Colston Loveland (O, knee, week-to-week per Ben Johnson, Shaw Local) is at tight end and Antonio Williams (D, meniscus surgery coming, ESPN) is at flex, both projected 0.00. Brock Bowers (O) is his other tight end; the Raiders are on bye. Jacory Croskey-Merritt (11.80), now on Rodrick's roster in place of Jordan Love, is on the bench. Caleb Williams (Q, rib bruise) is expected to play (StatChasers). Rodrick claims first Wednesday, and Kyle Pitts Sr. (73.0% rostered) and Hunter Henry (45.0%) are the free-agent tight ends. David is at 98.44 with Mac Jones projected 0.00: ESPN's projection has Brock Purdy (IR slot, 24.60) back, and Schefter says Purdy isn't guaranteed to play (NBC Sports). Kenneth Walker III (16.86) is on the bench behind Zach Charbonnet (15.32). Estimate: 74% David as it stands. Croskey-Merritt in for Rodrick, 90.33; Purdy and Walker in for David, 124.58: 87% David. Wednesday: Rodrick started Tuten (Q), Croskey-Merritt and the Bears D/ST, benched Loveland and Antonio Williams, and left tight end empty with Kraft and Pitts on the wire: 99.47. David put Purdy (Q, 24.55) back at quarterback, Walker in for Charbonnet and the Packers D/ST, claimed for the Panthers', in: 129.69. Estimate: 92% David. Wed night: Rodrick dropped Antonio Williams and started Sam Roush (4.88) at tight end; Tuten (Q) now projects 0.00 after Coen said he'll do little in practice (NBC Sports). David dropped Mac Jones for RJ Harvey (IR) and added Jordan Addison (Q). 88.40 to 129.70. Estimate: 97% David.",
 "Bagwell is at 86.84 with Derrick Henry on bye and no healthy running back on the bench (Seth McGowan is out). He claims third. Cam Skattebo (Q, calf) called his injury minor (StatChasers). Josh Allen (23.49) starts over Baker Mayfield (18.10) after 3.35 last week. Bonifield is at 94.20 with Breece Hall and Tyler Warren on bye. Rhamondre Stevenson (13.05), fresh off 40.0 on the bench, is still on the bench, and Bryce Young (16.71) outprojects Matthew Stafford (14.75). Warren is his only tight end (Terrance Ferguson is on IR). Fixed, 109.21 without a tight end. Estimate: 60% Bonifield as it stands, 77% with Stevenson and Young in. Wednesday: Bagwell claimed nothing and Henry (bye) still starts: 86.71. Bonifield started Young, Stevenson and the Lions D/ST and claimed AJ Barner (7.93) for Terrance Ferguson, then left Warren (bye) at tight end: 110.77. Estimate: 87% Bonifield. Wed night: Mike Evans and Matthew Golden picked up questionable tags. 87.26 to 110.75. Estimate: 86% Bonifield.",
-"Verber is at 114.19. Kenny Gainwell (Q, 8.73) left Monday night with a shoulder injury and no diagnosis yet (PFF); Corey Kiner (4.10) and Alvin Kamara (3.27) are the other backs. Luther Burden III (9.77) is on the bench. Kramer is at 105.69 with Spencer Shrader on bye and no other kicker. Jordan Love (20.17), acquired from Rodrick, is on the bench behind J.J. McCarthy (17.84). Kyren Williams (Q) is playing through turf toe with Blake Corum taking the volume (NBC Sports), and Brenton Strange (Q) has to clear the concussion protocol (WRUF). Love in, 108.02 before a kicker. Estimate: 61% Verber as it stands, 58% with Love. Kramer claims sixth. This game swings Verber from 98% to 41% and Kramer from 55% to 4%. Wednesday: Kramer claimed Drew Stevens (10.43) for McCarthy and the Eagles D/ST (11.94) for Shrader, and Love starts: 121.28 to Verber's 113.15. Estimate: 65% Kramer. Wed night: Gainwell went on IR (NBC Sports) and still starts at 0.00; Nabers (Q, heel) didn't practice but is probably good (NBC Sports). 105.70 to 120.79. Estimate: 76% Kramer.",
+"Verber is at 114.19. Kenny Gainwell (Q, 8.73) left Monday night with a shoulder injury and no diagnosis yet (PFF); Corey Kiner (4.10) and Alvin Kamara (3.27) are the other backs. Luther Burden III (9.77) is on the bench. Kramer is at 105.69 with Spencer Shrader on bye and no other kicker. Jordan Love (20.17), acquired from Rodrick, is on the bench behind J.J. McCarthy (17.84). Kyren Williams (Q) is playing through turf toe with Blake Corum taking the volume (NBC Sports), and Brenton Strange (Q) has to clear the concussion protocol (WRUF). Love in, 108.02 before a kicker. Estimate: 61% Verber as it stands, 58% with Love. Kramer claims sixth. This game swings Verber from 98% to 41% and Kramer from 55% to 4%. Wednesday: Kramer claimed Drew Stevens (10.43) for McCarthy and the Eagles D/ST (11.94) for Shrader, and Love starts: 121.28 to Verber's 113.15. Estimate: 65% Kramer. Wed night: Gainwell went on IR (NBC Sports) and still starts at 0.00; Nabers (Q, heel) didn't practice but is probably good (NBC Sports). 105.70 to 120.79. Estimate: 76% Kramer. Thu: Kramer claimed Tucker Kraft (7.47, bench), the tight end Kyle cut Wednesday, for Pat Freiermuth. Strange (Q, 6.88) still starts. Kyren Williams was limited all week with the toe and has no game status (Chiefs.com). 105.70 to 120.79. Estimate: 76% Kramer.",
 "Garrett is at 85.78 with Kimani Vidal (D, 0.00) at running back and Tre Tucker on bye at flex. Vidal is expected to miss multiple weeks (NBC Sports). Josh Jacobs (Q, 12.24) is on the bench; LaFleur says it depends on Thursday's padded practice (FantasyPros). Jayden Daniels (26.76) is on the bench behind Patrick Mahomes (17.56). Garrett claims second, and the flex still needs a body. Phil is at 69.13 with Ashton Jeanty on bye, Emmett Johnson (5.81) at flex and Harrison Butker projected 0.00 with no injury tag. DeVonta Smith (Q, 13.61, tailbone, Sirianni uncertain per Forbes) and Tee Higgins (Q, 11.27, not expected to practice Wednesday per RotoWire) are on the bench. Fixed, Garrett 107.22 with the flex still empty, Phil 89.43. Estimate: 71% Garrett as it stands, 72% fixed. Wednesday: Garrett claimed nothing and Vidal (D) and Tucker (bye) still start: 85.57. Phil benched Jeanty (bye), started DeVonta Smith (Q) and Higgins (Q), and claimed Sam Darnold (21.64) for Omar Cooper Jr. to sit behind Nix (17.91); Butker still projects 0.00: 88.56. Estimate: 56% Phil. Wed night: Higgins (Q) didn't practice (PFT) and projects 0.00 at flex; Garrett's Meyers, Tate and Fannin are all questionable. 85.41 to 77.55. Estimate: 64% Garrett.",
 "Spencer is at 107.95. Jonathan Taylor is on bye. Saquon Barkley (Q, 12.54) left Thanksgiving with his second stinger of the season and his Week 13 status is unclear (Forbes). Chris Rodriguez Jr. (5.96) is at flex with DK Metcalf (8.74) on the bench; Rodriguez scored three touchdowns last week. Deshaun Watson is out for the season and still on the roster. Rohan is at 122.96 with Deebo Samuel Sr. (Q, shoulder, 10.54) at receiver and Tetairoa McMillan (11.09) on the bench; Kirk Cousins (18.64) is behind Jared Goff (22.83) and this page has stopped commenting. Fixed, Spencer 110.73, Rohan 123.51. Estimate: 69% Rohan as it stands, 66% fixed. A win puts Spencer at 90%; a loss, 43%. Wednesday: Spencer claimed Tyler Allgeier for Deshaun Watson and put him on the bench at 12.05, behind Rodriguez (5.94) at flex: 107.10. Rohan 122.73. Estimate: 77% Rohan. Wed night: Spencer added Joe Milton III for the Giants D/ST and benched Barkley (Q, limited, expected to play per NBC Sports) for Allgeier (12.06); Rodriguez is up to 12.42 with Tuten iffy. 113.12 to 123.64. Estimate: 69% Rohan.",
 "Kyle is at 105.88 with Zay Flowers on bye at receiver and Jaylen Waddle (7.58) and Brian Thomas Jr. (6.61) on the bench. Christian Watson (Q) is in the concussion protocol and LaFleur didn't guarantee he's cleared (Forbes). Darren is at 101.82 with Garrett Wilson on bye and Khalil Shakir (8.52) on the bench. Joe Burrow (Q, 24.84) hurt his ankle but Zac Taylor isn't worried about him playing (Forbes); C.J. Stroud (19.22) is the backup. Jeremiyah Love (IR) is set to practice Thursday, but Rotoworld doubts he plays (NBC Sports). Fixed, Kyle 113.46, Darren 110.34. Estimate: 55% Kyle as it stands, 54% fixed. Darren is 61% to make the playoffs with a win and 14% with a loss. Wednesday: Kyle cut Tucker Kraft for Malachi Fields (8.43, starting for Flowers) and Brian Thomas Jr. for Konata Mumpfield, then the Chiefs D/ST for Dylan Sampson: 114.08. Darren still starts Garrett Wilson (bye) with Shakir (8.51) on the bench: 101.41. Estimate: 72% Kyle. Wed night: Darren's Montgomery and Gordon are questionable. 114.38 to 101.24. Estimate: 73% Kyle."
@@ -3740,7 +3741,7 @@ call: "29% (estimate) vs Garrett as it stands. Jeanty is on bye, Johnson (5.81) 
 },
 /* Updated Wednesday morning, after the waiver run: who has a Week 13 hole the bench can't fill [team, need, detail] */
 needs: [
-["CHQ", "Running back", "Tuten (Q) projects 0.00 and Coen says he'll do little in practice; Woody Marks (6.16) is the bench option. Sam Roush, added Wednesday, fills tight end at 4.88 with Kraft and Pitts still on the wire."],
+["CHQ", "Running back", "Tuten (Q) projects 0.00 and Coen says he'll do little in practice; Woody Marks (6.16) is the bench option. Sam Roush, added Wednesday, fills tight end at 4.88. Kramer claimed Kraft Thursday; Pitts (75.1% rostered) is still on the wire."],
 ["V3K", "Running back", "Gainwell is on IR and still starting at 0.00. Kiner (4.09) and Kamara (3.20) are on the bench."],
 ["QSG", "Running back", "Henry (bye) is still in the lineup and McGowan (O) is the only other back. Third in the claim order, claimed nothing."],
 ["MAGA", "Flex", "Vidal (D) and Tucker (bye) both start. Jacobs (Q) can cover one spot; Emanuel Wilson and Nate Carter project 0.00. Second in the claim order, claimed nothing."]
@@ -3770,7 +3771,7 @@ game: { week: 12, index: 1 }
 /* ---------- Injury news, Tuesday Dec 1 (paraphrased from reports; see sources) ----------
 [player, NFL team, pos, fantasy owner, ESPN tag, Week 13 role, note, source #] */
 DATA.news = {
-asOf: "Wednesday, Dec 2, 5:50 PM CT",
+asOf: "Thursday, Dec 3, 7:50 AM CT",
 sources: [
 ["Colston Loveland", "https://www.shawlocal.com/bears/2026/11/30/what-chicago-bears-ben-johnson-said-monday-after-beating-the-lions-on-thanksgiving/"],
 ["Brock Bowers", "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/bowers-ankle-was-close-to-playing-vs-browns"],
@@ -3835,7 +3836,7 @@ injuries: [
 ["Seth McGowan", "IND", "RB", "QSG", "O", "Bench", "Hamstring; inactive in Week 12 (NBC Sports). Indianapolis is on bye in Week 13.", 8],
 ["Drake Maye", "NE", "QB", "V3K", "O", "Bench", "Fractured fibula, no surgery, not on IR. Rapoport expects at least six weeks; Vrabel hasn't ruled out a return this season (Yardbarker). Tommy DeVito starts.", 9],
 ["Kenny Gainwell", "TB", "RB", "V3K", "IR", "Starting", "Shoulder. Tampa Bay put him on IR Wednesday; out at least four games (NBC Sports). Still in Verber's lineup at 0.00 with Corey Kiner (4.09) and Alvin Kamara (3.20) on the bench.", 10],
-["Brenton Strange", "JAX", "TE", "KRAM", "Q", "Starting", "Concussion in the fourth quarter against Tennessee. Jacksonville doesn't expect a long absence, but he has to clear the protocol before Chicago (WRUF).", 11],
+["Brenton Strange", "JAX", "TE", "KRAM", "Q", "Starting", "Concussion in the fourth quarter against Tennessee. Jacksonville doesn't expect a long absence, but he has to clear the protocol before Chicago (WRUF). Kramer claimed Tucker Kraft (7.47) Thursday for Pat Freiermuth; Kraft sits on the bench behind him.", 11],
 ["Malik Nabers", "NYG", "WR", "KRAM", "Q", "Starting", "Heel. Didn't practice Wednesday; the Giants called him probably good for Week 13 (NBC Sports).", 12],
 ["Kimani Vidal", "LAC", "RB", "MAGA", "D", "Starting", "Sprained MCL against New England. Expected to miss multiple weeks; the Chargers claimed Jaleel McLaughlin (NBC Sports). Still in Garrett's lineup at 0.00.", 13],
 ["Josh Jacobs", "GB", "RB", "MAGA", "Q", "Bench", "Broken ring finger; missed Week 12. LaFleur says Thursday's padded practice decides it, and he has to show he can protect the ball (FantasyPros).", 14],
@@ -3860,15 +3861,15 @@ alsoTagged: [
 /* Daily note: the critical flags of the day, top of the overview. Quick updates rewrite this.
    items: [level ("out" | "watch" | "info"), team key or null, text] */
 DATA.daily = {
-date: "Wednesday, Dec 2",
-asOf: "ESPN 5:46 PM CT",
+date: "Thursday, Dec 3",
+asOf: "ESPN 7:21 AM CT",
 items: [
-["out", "V3K", "Tampa Bay put Kenny Gainwell on IR Wednesday, out at least four games (NBC Sports). He's still in Verber's lineup at 0.00; Corey Kiner (4.09) and Alvin Kamara (3.20) are the bench backs. Kramer now projects 120.79 to 105.70."],
+["out", "V3K", "Kenny Gainwell (IR) still starts for Verber at 0.00. Corey Kiner (4.09) and Alvin Kamara (3.20) are on the bench. Kramer projects 120.79 to 105.70."],
 ["out", "QSG", "Derrick Henry is on bye and still in Bagwell's lineup; Seth McGowan (O) is the only other back."],
-["out", "MAGA", "Kimani Vidal (D) and Tre Tucker (bye) still start for Garrett at 0.00. Josh Jacobs (Q, 12.26) is on the bench."],
-["watch", "CHQ", "Bhayshul Tuten (Q) projects 0.00; Coen says he'll do little in practice, decision by Friday (NBC Sports). Woody Marks (6.16) is on the bench. Rodrick dropped Antonio Williams (O) and started Sam Roush (4.88) at tight end, so the slot isn't empty anymore."],
-["watch", "PNB", "Tee Higgins (Q) didn't practice Wednesday (PFT) and projects 0.00 in Phil's flex."],
-["info", null, "Wednesday afternoon adds: Spencer took Joe Milton III (17.76, the Eagles' starter with Hurts on IR, Northeast Times) for the Giants D/ST and benched Saquon Barkley (Q, limited Wednesday) for Tyler Allgeier. David took RJ Harvey (IR) for Mac Jones, plus Jordan Addison (Q). Goedert (David's bench) is reportedly out (NBC Sports Philadelphia)."]
+["out", "MAGA", "Kimani Vidal (D) and Tre Tucker (bye) still start for Garrett at 0.00. Josh Jacobs (Q, 12.26) is on the bench; Thursday's padded practice decides his status (FantasyPros)."],
+["watch", "CHQ", "Bhayshul Tuten (Q) projects 0.00 in Rodrick's lineup; Jacksonville decides by Friday (NBC Sports). Woody Marks (6.16) is on the bench."],
+["watch", "KRAM", "Overnight claim: Kramer took Tucker Kraft (7.47) for Pat Freiermuth and benched him behind Brenton Strange (Q, 6.88, concussion protocol). Kyren Williams (toe) was limited all week and has no game status for tonight's Chiefs at Rams, 7:15 PM (Chiefs.com). Kramer drops to last in the claim order."],
+["watch", "PNB", "Tee Higgins (Q) didn't practice Wednesday (PFT) and projects 0.00 in Phil's flex."]
 ]
 };
 
