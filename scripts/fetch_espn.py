@@ -262,7 +262,11 @@ def weekly_points(p):
 
 
 def fetch_draft(cur_period):
-    d = get(LEAGUE, ["mDraftDetail", "mSettings"], name="draft")
+    try:
+        d = get(LEAGUE, ["mDraftDetail", "mSettings"], name="draft")
+    except urllib.error.HTTPError as e:
+        print(f"::warning title=Draft fetch skipped::mDraftDetail HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}")
+        return
     dd = d.get("draftDetail") or {}
     ds = (d.get("settings") or {}).get("draftSettings") or {}
     picks = [{
@@ -294,19 +298,43 @@ def fetch_draft(cur_period):
                 "weeks": weekly_points(p),
             }
 
+    def soft(label, fn):
+        try:
+            return fn()
+        except urllib.error.HTTPError as e:
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "replace")[:300]
+            except Exception:
+                pass
+            print(f"::warning title=Draft fetch step failed::{label}: HTTP {e.code} {body}")
+        except Exception as e:
+            print(f"::warning title=Draft fetch step failed::{label}: {type(e).__name__}: {e}")
+        return None
+
     ids = [p["playerId"] for p in picks if p["playerId"]]
-    for i in range(0, len(ids), 100):
-        chunk = ids[i:i + 100]
-        add(get(LEAGUE, ["kona_playercard"], params={"scoringPeriodId": cur_period},
-                xfilter={"players": {"filterIds": {"value": chunk}, "limit": len(chunk),
-                                     "filterStatsForTopScoringPeriodIds": stat_filter}},
-                name=f"draft-players-{i // 100}"))
-    pool = get(LEAGUE, ["kona_player_info"], params={"scoringPeriodId": cur_period},
-               xfilter={"players": {"limit": 500, "filterSlotIds": {"value": [0, 2, 4, 6, 16, 17]},
-                                    "sortAppliedStatTotal": {"sortAsc": False, "sortPriority": 1, "value": f"00{SEASON}"},
-                                    "filterStatsForTopScoringPeriodIds": stat_filter}},
-               name="player-pool")
-    add(pool)
+    for i in range(0, len(ids), 50):
+        chunk = ids[i:i + 50]
+        for view, extra in (("kona_playercard", {}), ("kona_player_info", {"limit": len(chunk)})):
+            resp = soft(f"{view} ids {i}", lambda: get(LEAGUE, [view], xfilter={"players": dict(
+                {"filterIds": {"value": chunk}, "filterStatsForTopScoringPeriodIds": stat_filter}, **extra)},
+                name=f"draft-players-{i // 50}"))
+            if resp:
+                add(resp)
+                break
+    base = {"limit": 500, "filterSlotIds": {"value": [0, 2, 4, 6, 16, 17]},
+            "filterStatsForTopScoringPeriodIds": stat_filter}
+    for label, sort in (("pool by points", {"sortAppliedStatTotal": {"sortAsc": False, "sortPriority": 1, "value": f"00{SEASON}"}}),
+                        ("pool by ownership", {"sortPercOwned": {"sortPriority": 1, "sortAsc": False}})):
+        resp = soft(label, lambda: get(LEAGUE, ["kona_player_info"], params={"scoringPeriodId": cur_period},
+                                       xfilter={"players": dict(base, **sort)}, name="player-pool"))
+        if resp:
+            add(resp)
+            print(f"draft: {label} ok")
+            break
+    missing = [i for i in ids if str(i) not in players]
+    if missing:
+        print(f"::warning title=Draft players missing::{len(missing)} drafted players have no stats")
 
     write("draft.json", {
         "season": SEASON, "type": ds.get("type"), "date": ds.get("date"),
