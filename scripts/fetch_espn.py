@@ -237,7 +237,81 @@ def main():
                         key=lambda g: g["week"]),
     } for t in teams_sched if t.get("id")]})
 
+    # Draft results + weekly points for every drafted player and a deep pool of
+    # top scorers (for positional finish ranks). Never allowed to break the run.
+    try:
+        fetch_draft(cur_period)
+    except SystemExit:
+        raise
+    except Exception as e:
+        print(f"::warning title=Draft fetch skipped::{type(e).__name__}: {e}")
+
     print(f"fetched league {LEAGUE_ID}: scoring period {cur_period}, matchup period {cur_matchup}")
+
+
+def weekly_points(p):
+    """Actual fantasy points per NFL week (league scoring), from a kona player entry."""
+    out = {}
+    for s in p.get("stats") or []:
+        if s.get("statSourceId") != 0 or s.get("statSplitTypeId") != 1 or not s.get("scoringPeriodId"):
+            continue
+        if s.get("seasonId") not in (None, SEASON):
+            continue
+        out[str(s["scoringPeriodId"])] = round(s.get("appliedTotal") or 0, 2)
+    return dict(sorted(out.items(), key=lambda kv: int(kv[0])))
+
+
+def fetch_draft(cur_period):
+    d = get(LEAGUE, ["mDraftDetail", "mSettings"], name="draft")
+    dd = d.get("draftDetail") or {}
+    ds = (d.get("settings") or {}).get("draftSettings") or {}
+    picks = [{
+        "overall": p.get("overallPickNumber"), "round": p.get("roundId"), "pick": p.get("roundPickNumber"),
+        "teamId": p.get("teamId"), "playerId": p.get("playerId"), "keeper": bool(p.get("keeper")),
+        "bid": p.get("bidAmount"),
+    } for p in dd.get("picks") or []]
+    picks.sort(key=lambda p: p["overall"] or 0)
+    if not picks:
+        print("::warning title=Draft fetch skipped::ESPN returned no draft picks")
+        return
+
+    stat_filter = {"value": 18, "additionalValue": [f"00{SEASON}"]}
+    players = {}
+
+    def add(resp):
+        for e in resp.get("players") or []:
+            p = e.get("player") or {}
+            pid = p.get("id") or e.get("id")
+            if pid is None:
+                continue
+            players[str(pid)] = {
+                "name": p.get("fullName"),
+                "pos": POS.get(p.get("defaultPositionId"), p.get("defaultPositionId")),
+                "nfl": PRO.get(p.get("proTeamId"), p.get("proTeamId")),
+                "onTeamId": e.get("onTeamId"),
+                "injuryStatus": p.get("injuryStatus"),
+                "adp": round(((p.get("ownership") or {}).get("averageDraftPosition") or 0), 1),
+                "weeks": weekly_points(p),
+            }
+
+    ids = [p["playerId"] for p in picks if p["playerId"]]
+    for i in range(0, len(ids), 100):
+        chunk = ids[i:i + 100]
+        add(get(LEAGUE, ["kona_playercard"], params={"scoringPeriodId": cur_period},
+                xfilter={"players": {"filterIds": {"value": chunk}, "limit": len(chunk),
+                                     "filterStatsForTopScoringPeriodIds": stat_filter}},
+                name=f"draft-players-{i // 100}"))
+    pool = get(LEAGUE, ["kona_player_info"], params={"scoringPeriodId": cur_period},
+               xfilter={"players": {"limit": 500, "filterSlotIds": {"value": [0, 2, 4, 6, 16, 17]},
+                                    "sortAppliedStatTotal": {"sortAsc": False, "sortPriority": 1, "value": f"00{SEASON}"},
+                                    "filterStatsForTopScoringPeriodIds": stat_filter}},
+               name="player-pool")
+    add(pool)
+
+    write("draft.json", {
+        "season": SEASON, "type": ds.get("type"), "date": ds.get("date"),
+        "drafted": bool(dd.get("drafted")), "picks": picks, "players": players,
+    })
 
 
 if __name__ == "__main__":
