@@ -20,6 +20,7 @@ Instructions for the scheduled Claude runs that keep https://spencerapopp.github
 - `transactions-NN.json`: executed adds, drops, waiver claims and trades in week NN (lineup shuffles excluded).
 - `free-agents.json`: top 60 available players by ownership, with injury tags.
 - `nfl-schedule.json`: every NFL team's bye and kickoff times.
+- `draft.json`: every draft pick plus per-week points (league scoring) for each drafted player and the top 500 scorers. Feeds the Draft tab.
 - `team-map.json`: ESPN teamId → dashboard key (`SAP`, `LHC`, ...). If a team renames, update `DATA.teams` but never re-key.
 
 Player rows in `DATA.weeks[w].teams[key].starters/bench` are `[slot, name, NFL team, pos, ESPN projection, actual points]`. Build them from `week-NN.json` with a script, never by hand-copying numbers.
@@ -44,7 +45,8 @@ The week just finished is W = `league.json` → the last matchup period whose ga
 7. History/record book: update any season or all-time records broken this week.
 8. Rewrite `DATA.daily` for Tuesday: open lineup holes for W+1, waiver order highlights, anything critical before Wednesday's waiver run.
 9. Playoff race (Weeks 12-14 and the final standings): follow "Playoff race" below.
-10. Audit (below), commit `Week W full update`, push, archive to Drive as `2026 Dashboard/Week W/index.html` (create the folder).
+10. Draft tab: follow "Draft tab" below.
+11. Audit (below), commit `Week W full update`, push, archive to Drive as `2026 Dashboard/Week W/index.html` (create the folder).
 
 The overview is a league-wide week in review. Matchups, comebacks and storylines get their own sections. Every team gets a real paragraph of analysis. Include the true win/loss matrix (each team vs. every other team's score each week) and keep it consistent with the scores.
 
@@ -90,6 +92,18 @@ Monday quick update (morning run, before Monday Night Football, only if Monday h
 - Optionally refresh the live block: `python3 scripts/playoff_live.py W "Monday 7:45 AM CT, before <MNF game>"` and paste it over `DATA.playoffs.live`, then rewrite `DATA.playoffs.copy` from the report. Never run it while games are in progress. A game whose trailing side needs more than 3x its remaining projection + 15 is shown as out of reach and counted as decided.
 
 The copy is tied to its inputs: if `copy.for` doesn't match the current inputs, the page hides the hand-written copy and the checker fails. If you can't rewrite it in a run, don't touch `DATA.playoffs` at all.
+
+## Draft tab
+
+Steals, busts, team draft grades, the draft board and the best undrafted players. All numbers are generated; only `DATA.draftCopy` is hand-written.
+
+Tuesday weekly update, after `league.currentWeek` is bumped:
+
+1. `python3 scripts/build_draft.py` rewrites the `DATA.draft` block between the `DRAFT-DATA` markers (season totals through `currentWeek`, so a live week never counts) and prints the report. Never hand-edit that block.
+2. Rewrite `DATA.draftCopy` from the report only: `for` = the new week, `headline`, `deck`, a line for each player in the top-10 steals and busts (`picks`, keyed by exact player name) and a line for every team (`teams`). Same voice. Injury reasons need a source in the line, like the rest of the page.
+3. The checker fails if `DATA.draft.thru` or `draftCopy.for` doesn't match `currentWeek`, and recomputes every pick's value and started/benched points from `DATA.weeks`.
+
+Value = points minus what the Nth-best finisher at the position scored (N = the pick's order among players drafted at that position), both sides floored at replacement level (13th-best QB/TE/K/D/ST, 31st-best RB/WR). Quick updates leave the Draft tab alone. If `draft.json` is missing or stale, dispatch the ESPN data workflow; the draft pull is fail-soft and shows up as a "Draft fetch" warning annotation on the run.
 
 ## Voice
 

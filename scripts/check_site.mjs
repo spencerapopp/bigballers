@@ -137,6 +137,46 @@ if (DATA?.playoffs) {
   } catch (e) { errors.push(`playoffs engine failed: ${e.message}`); }
 }
 
+// Draft tab: generated data is current, every pick's numbers recompute from DATA.weeks, copy is fresh.
+if (DATA?.draft) {
+  const D = DATA.draft, ids = Object.keys(DATA.teams);
+  if (D.thru !== DATA.league.currentWeek)
+    errors.push(`draft: DATA.draft runs through Week ${D.thru} but league.currentWeek is ${DATA.league.currentWeek}: run python3 scripts/build_draft.py`);
+  const wks = Object.keys(DATA.weeks).map(Number).filter(w => w <= D.thru);
+  const agg = {};
+  D.picks.forEach(p => {
+    if (!ids.includes(p.team)) errors.push(`draft: ${p.name} has unknown team ${p.team}`);
+    if (p.now && !ids.includes(p.now)) errors.push(`draft: ${p.name} has unknown current team ${p.now}`);
+    const exp = D.finish[p.pos]?.[p.slot - 1], rp = D.repl[p.pos];
+    if (exp !== p.exp) errors.push(`draft: ${p.name} expectation ${p.exp} != ${p.pos}${p.slot} finisher ${exp}`);
+    const v = r2(Math.max(p.pts, rp) - Math.max(p.exp, rp));
+    if (Math.abs(v - p.val) > 0.011) errors.push(`draft: ${p.name} value ${p.val}, recomputed ${v}`);
+    let st = 0, be = 0;
+    for (const w of wks) {
+      const t = DATA.weeks[w].teams[p.team];
+      (t?.starters || []).forEach(r => { if (r[1] === p.name) st += Number(r[5]) || 0; });
+      (t?.bench || []).forEach(r => { if (r[1] === p.name) be += Number(r[5]) || 0; });
+    }
+    if (Math.abs(r2(st) - p.started) > 0.011 || Math.abs(r2(be) - p.benched) > 0.011)
+      errors.push(`draft: ${p.name} (${p.team}) started/benched ${p.started}/${p.benched}, DATA.weeks says ${r2(st)}/${r2(be)}`);
+    const a = agg[p.team] = agg[p.team] || { val: 0, started: 0, kept: 0 };
+    a.val += p.val; a.started += p.started; a.kept += p.now === p.team ? 1 : 0;
+  });
+  for (const [id, t] of Object.entries(D.teams)) {
+    const a = agg[id] || {}, pf = r2(wks.reduce((s, w) => s + (DATA.weeks[w].teams[id]?.score || 0), 0));
+    if (Math.abs(r2(a.val) - t.val) > 0.011 || Math.abs(r2(a.started) - t.started) > 0.011 || a.kept !== t.kept)
+      errors.push(`draft: team ${id} totals don't add up from its picks`);
+    if (Math.abs(pf - t.pf) > 0.011) errors.push(`draft: team ${id} PF ${t.pf}, DATA.weeks says ${pf}`);
+  }
+  const C = DATA.draftCopy;
+  if (C) {
+    if (C.for !== D.thru) errors.push(`draftCopy was written for Week ${C.for} but DATA.draft runs through Week ${D.thru}: rewrite it from scripts/build_draft.py's report (the page hides stale copy)`);
+    const names = new Set(D.picks.map(p => p.name));
+    Object.keys(C.picks || {}).forEach(n => { if (!names.has(n)) errors.push(`draftCopy.picks: ${n} is not a drafted player`); });
+    Object.keys(C.teams || {}).forEach(id => { if (!ids.includes(id)) errors.push(`draftCopy.teams: unknown team ${id}`); });
+  }
+}
+
 // Render test: open every tab in headless Chromium.
 async function loadPlaywright() {
   try { return await import("playwright"); } catch {}
