@@ -434,8 +434,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "INJURY_RESERVE",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "RJ Harvey",
       "nfl": "DEN",
       "pctOwned": 0,
@@ -2362,20 +2362,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "QUESTIONABLE",
-      "name": "Jadarian Price",
-      "nfl": "SEA",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4685512,
-      "points": 0.0,
-      "pos": "RB",
-      "proj": 9.38,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
       "name": "Christian Watson",
       "nfl": "GB",
       "pctOwned": 0,
@@ -2510,6 +2496,20 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 7.54,
+      "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Devin Singletary",
+      "nfl": "NYG",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4040761,
+      "points": 0.0,
+      "pos": "RB",
+      "proj": 11.63,
       "slot": "BE"
      }
     ],

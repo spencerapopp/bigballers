@@ -2346,8 +2346,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Jadarian Price",
       "nfl": "SEA",
       "pctOwned": 0,

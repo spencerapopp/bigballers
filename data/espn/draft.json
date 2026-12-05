@@ -1667,7 +1667,7 @@
    }
   },
   "-16003": {
-   "adp": 164.3,
+   "adp": 164.4,
    "injuryStatus": null,
    "name": "Bears D/ST",
    "nfl": "CHI",
@@ -1709,7 +1709,7 @@
    }
   },
   "-16005": {
-   "adp": 162.1,
+   "adp": 162.2,
    "injuryStatus": null,
    "name": "Browns D/ST",
    "nfl": "CLE",
@@ -1752,7 +1752,7 @@
    }
   },
   "-16007": {
-   "adp": 104.5,
+   "adp": 104.2,
    "injuryStatus": null,
    "name": "Broncos D/ST",
    "nfl": "DEN",
@@ -1773,7 +1773,7 @@
    }
   },
   "-16008": {
-   "adp": 160.9,
+   "adp": 161.0,
    "injuryStatus": null,
    "name": "Lions D/ST",
    "nfl": "DET",
@@ -1880,7 +1880,7 @@
    }
   },
   "-16013": {
-   "adp": 169.3,
+   "adp": 169.2,
    "injuryStatus": null,
    "name": "Raiders D/ST",
    "nfl": "LV",
@@ -1902,7 +1902,7 @@
    }
   },
   "-16014": {
-   "adp": 128.7,
+   "adp": 128.8,
    "injuryStatus": null,
    "name": "Rams D/ST",
    "nfl": "LAR",
@@ -1945,7 +1945,7 @@
    }
   },
   "-16016": {
-   "adp": 94.0,
+   "adp": 94.3,
    "injuryStatus": null,
    "name": "Vikings D/ST",
    "nfl": "MIN",
@@ -2029,7 +2029,7 @@
    }
   },
   "-16020": {
-   "adp": 169.6,
+   "adp": 169.5,
    "injuryStatus": null,
    "name": "Jets D/ST",
    "nfl": "NYJ",
@@ -2051,7 +2051,7 @@
    }
   },
   "-16021": {
-   "adp": 157.6,
+   "adp": 157.7,
    "injuryStatus": null,
    "name": "Eagles D/ST",
    "nfl": "PHI",
@@ -2094,7 +2094,7 @@
    }
   },
   "-16023": {
-   "adp": 93.9,
+   "adp": 93.8,
    "injuryStatus": null,
    "name": "Steelers D/ST",
    "nfl": "PIT",
@@ -2136,7 +2136,7 @@
    }
   },
   "-16025": {
-   "adp": 123.7,
+   "adp": 124.0,
    "injuryStatus": null,
    "name": "49ers D/ST",
    "nfl": "SF",
@@ -2178,7 +2178,7 @@
    }
   },
   "-16027": {
-   "adp": 151.8,
+   "adp": 151.9,
    "injuryStatus": null,
    "name": "Buccaneers D/ST",
    "nfl": "TB",
@@ -2241,7 +2241,7 @@
    }
   },
   "-16030": {
-   "adp": 157.3,
+   "adp": 157.4,
    "injuryStatus": null,
    "name": "Jaguars D/ST",
    "nfl": "JAX",
@@ -2262,7 +2262,7 @@
    }
   },
   "-16033": {
-   "adp": 157.1,
+   "adp": 157.2,
    "injuryStatus": null,
    "name": "Ravens D/ST",
    "nfl": "BAL",
@@ -2284,7 +2284,7 @@
    }
   },
   "-16034": {
-   "adp": 103.9,
+   "adp": 103.6,
    "injuryStatus": null,
    "name": "Texans D/ST",
    "nfl": "HOU",
@@ -2344,7 +2344,7 @@
    }
   },
   "12483": {
-   "adp": 140.6,
+   "adp": 140.7,
    "injuryStatus": "QUESTIONABLE",
    "name": "Matthew Stafford",
    "nfl": "LAR",
@@ -2409,7 +2409,7 @@
    }
   },
   "15683": {
-   "adp": 166.5,
+   "adp": 166.4,
    "injuryStatus": "ACTIVE",
    "name": "Justin Tucker",
    "nfl": "KC",
@@ -2429,7 +2429,7 @@
    }
   },
   "15818": {
-   "adp": 165.4,
+   "adp": 165.5,
    "injuryStatus": "ACTIVE",
    "name": "Keenan Allen",
    "nfl": "SF",
@@ -2451,7 +2451,7 @@
    }
   },
   "15847": {
-   "adp": 81.1,
+   "adp": 81.4,
    "injuryStatus": "ACTIVE",
    "name": "Travis Kelce",
    "nfl": "KC",
@@ -2516,7 +2516,7 @@
    }
   },
   "16339": {
-   "adp": 167.4,
+   "adp": 167.5,
    "injuryStatus": "ACTIVE",
    "name": "Brandon McManus",
    "nfl": "LAR",
@@ -2548,7 +2548,7 @@
    }
   },
   "16737": {
-   "adp": 89.1,
+   "adp": 89.6,
    "injuryStatus": "QUESTIONABLE",
    "name": "Mike Evans",
    "nfl": "SF",
@@ -2569,7 +2569,7 @@
    }
   },
   "16800": {
-   "adp": 96.2,
+   "adp": 96.0,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Davante Adams",
    "nfl": "LAR",
@@ -2591,7 +2591,7 @@
    }
   },
   "17372": {
-   "adp": 160.4,
+   "adp": 160.5,
    "injuryStatus": "ACTIVE",
    "name": "Chris Boswell",
    "nfl": "PIT",
@@ -2633,7 +2633,7 @@
    }
   },
   "2473037": {
-   "adp": 133.8,
+   "adp": 133.5,
    "injuryStatus": "ACTIVE",
    "name": "Jason Myers",
    "nfl": "SEA",
@@ -2778,7 +2778,7 @@
    }
   },
   "2577417": {
-   "adp": 59.5,
+   "adp": 59.8,
    "injuryStatus": "ACTIVE",
    "name": "Dak Prescott",
    "nfl": "DAL",
@@ -2842,7 +2842,7 @@
    }
   },
   "2971573": {
-   "adp": 116.9,
+   "adp": 117.0,
    "injuryStatus": "ACTIVE",
    "name": "Ka'imi Fairbairn",
    "nfl": "HOU",
@@ -2863,7 +2863,7 @@
    }
   },
   "2973405": {
-   "adp": 169.6,
+   "adp": 169.5,
    "injuryStatus": "ACTIVE",
    "name": "Kalif Raymond",
    "nfl": "CHI",
@@ -2905,7 +2905,7 @@
    }
   },
   "2976212": {
-   "adp": 116.5,
+   "adp": 116.8,
    "injuryStatus": "ACTIVE",
    "name": "Stefon Diggs",
    "nfl": "WSH",
@@ -2947,7 +2947,7 @@
   },
   "2977187": {
    "adp": 167.5,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Cooper Kupp",
    "nfl": "SEA",
    "onTeamId": 0,
@@ -3031,7 +3031,7 @@
    }
   },
   "3040151": {
-   "adp": 45.9,
+   "adp": 46.1,
    "injuryStatus": "ACTIVE",
    "name": "George Kittle",
    "nfl": "SF",
@@ -3052,7 +3052,7 @@
    }
   },
   "3042519": {
-   "adp": 138.9,
+   "adp": 139.2,
    "injuryStatus": "ACTIVE",
    "name": "Aaron Jones Sr.",
    "nfl": "MIN",
@@ -3073,7 +3073,7 @@
    }
   },
   "3043078": {
-   "adp": 31.4,
+   "adp": 31.5,
    "injuryStatus": "ACTIVE",
    "name": "Derrick Henry",
    "nfl": "BAL",
@@ -3173,7 +3173,7 @@
    }
   },
   "3046439": {
-   "adp": 165.2,
+   "adp": 165.3,
    "injuryStatus": "ACTIVE",
    "name": "Hunter Henry",
    "nfl": "NE",
@@ -3194,7 +3194,7 @@
    }
   },
   "3046779": {
-   "adp": 121.5,
+   "adp": 121.8,
    "injuryStatus": "ACTIVE",
    "name": "Jared Goff",
    "nfl": "DET",
@@ -3399,7 +3399,7 @@
    }
   },
   "3055899": {
-   "adp": 161.8,
+   "adp": 161.9,
    "injuryStatus": "OUT",
    "name": "Harrison Butker",
    "nfl": "KC",
@@ -3439,7 +3439,7 @@
    }
   },
   "3116164": {
-   "adp": 167.2,
+   "adp": 167.3,
    "injuryStatus": "ACTIVE",
    "name": "Mike Gesicki",
    "nfl": "CIN",
@@ -3460,7 +3460,7 @@
    }
   },
   "3116165": {
-   "adp": 150.4,
+   "adp": 150.6,
    "injuryStatus": "ACTIVE",
    "name": "Chris Godwin Jr.",
    "nfl": "TB",
@@ -3481,7 +3481,7 @@
    }
   },
   "3116365": {
-   "adp": 155.3,
+   "adp": 155.4,
    "injuryStatus": "ACTIVE",
    "name": "Mark Andrews",
    "nfl": "BAL",
@@ -3587,7 +3587,7 @@
    }
   },
   "3121023": {
-   "adp": 147.2,
+   "adp": 147.4,
    "injuryStatus": "OUT",
    "name": "Dallas Goedert",
    "nfl": "PHI",
@@ -3608,7 +3608,7 @@
    }
   },
   "3121422": {
-   "adp": 117.4,
+   "adp": 117.6,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Terry McLaurin",
    "nfl": "WSH",
@@ -3736,7 +3736,7 @@
    }
   },
   "3126486": {
-   "adp": 141.6,
+   "adp": 141.9,
    "injuryStatus": "OUT",
    "name": "Deebo Samuel Sr.",
    "nfl": "SF",
@@ -3778,7 +3778,7 @@
    }
   },
   "3128429": {
-   "adp": 134.4,
+   "adp": 134.7,
    "injuryStatus": "ACTIVE",
    "name": "Courtland Sutton",
    "nfl": "DEN",
@@ -3821,7 +3821,7 @@
    }
   },
   "3139477": {
-   "adp": 80.1,
+   "adp": 80.4,
    "injuryStatus": "ACTIVE",
    "name": "Patrick Mahomes",
    "nfl": "KC",
@@ -3928,7 +3928,7 @@
    }
   },
   "3886598": {
-   "adp": 169.4,
+   "adp": 169.5,
    "injuryStatus": "ACTIVE",
    "name": "Jauan Jennings",
    "nfl": "MIN",
@@ -3991,7 +3991,7 @@
    }
   },
   "3915411": {
-   "adp": 169.3,
+   "adp": 169.2,
    "injuryStatus": "ACTIVE",
    "name": "Ty Johnson",
    "nfl": "BUF",
@@ -4012,7 +4012,7 @@
    }
   },
   "3915416": {
-   "adp": 85.4,
+   "adp": 85.6,
    "injuryStatus": "ACTIVE",
    "name": "DJ Moore",
    "nfl": "BUF",
@@ -4033,7 +4033,7 @@
    }
   },
   "3915511": {
-   "adp": 30.3,
+   "adp": 30.4,
    "injuryStatus": "QUESTIONABLE",
    "name": "Joe Burrow",
    "nfl": "CIN",
@@ -4054,7 +4054,7 @@
    }
   },
   "3916148": {
-   "adp": 80.5,
+   "adp": 80.9,
    "injuryStatus": "ACTIVE",
    "name": "Tony Pollard",
    "nfl": "TEN",
@@ -4075,7 +4075,7 @@
    }
   },
   "3916387": {
-   "adp": 84.8,
+   "adp": 84.7,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Lamar Jackson",
    "nfl": "BAL",
@@ -4097,7 +4097,7 @@
    }
   },
   "3916433": {
-   "adp": 140.9,
+   "adp": 141.2,
    "injuryStatus": "ACTIVE",
    "name": "Jakobi Meyers",
    "nfl": "JAX",
@@ -4118,7 +4118,7 @@
    }
   },
   "3917232": {
-   "adp": 126.7,
+   "adp": 126.9,
    "injuryStatus": "ACTIVE",
    "name": "Tyler Bass",
    "nfl": "BUF",
@@ -4139,7 +4139,7 @@
    }
   },
   "3917315": {
-   "adp": 159.7,
+   "adp": 159.8,
    "injuryStatus": "ACTIVE",
    "name": "Kyler Murray",
    "nfl": "MIN",
@@ -4345,7 +4345,7 @@
    }
   },
   "3953687": {
-   "adp": 83.9,
+   "adp": 83.8,
    "injuryStatus": "ACTIVE",
    "name": "Brandon Aubrey",
    "nfl": "DAL",
@@ -4388,7 +4388,7 @@
    }
   },
   "4034949": {
-   "adp": 153.4,
+   "adp": 153.5,
    "injuryStatus": "ACTIVE",
    "name": "Eddy Pineiro",
    "nfl": "SF",
@@ -4430,7 +4430,7 @@
    }
   },
   "4035538": {
-   "adp": 119.0,
+   "adp": 119.2,
    "injuryStatus": "ACTIVE",
    "name": "David Montgomery",
    "nfl": "HOU",
@@ -4494,7 +4494,7 @@
    }
   },
   "4035687": {
-   "adp": 133.3,
+   "adp": 133.6,
    "injuryStatus": "QUESTIONABLE",
    "name": "Michael Pittman Jr.",
    "nfl": "PIT",
@@ -4551,7 +4551,7 @@
    }
   },
   "4036133": {
-   "adp": 119.1,
+   "adp": 119.5,
    "injuryStatus": "ACTIVE",
    "name": "T.J. Hockenson",
    "nfl": "MIN",
@@ -4572,7 +4572,7 @@
    }
   },
   "4036378": {
-   "adp": 127.2,
+   "adp": 127.5,
    "injuryStatus": "ACTIVE",
    "name": "Jordan Love",
    "nfl": "GB",
@@ -4637,7 +4637,7 @@
    }
   },
   "4038815": {
-   "adp": 142.5,
+   "adp": 142.7,
    "injuryStatus": "ACTIVE",
    "name": "Rico Dowdle",
    "nfl": "PIT",
@@ -4658,7 +4658,7 @@
    }
   },
   "4038941": {
-   "adp": 136.9,
+   "adp": 137.0,
    "injuryStatus": "QUESTIONABLE",
    "name": "Justin Herbert",
    "nfl": "LAC",
@@ -4721,7 +4721,7 @@
    }
   },
   "4040715": {
-   "adp": 118.0,
+   "adp": 118.2,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jalen Hurts",
    "nfl": "PHI",
@@ -4746,7 +4746,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Devin Singletary",
    "nfl": "NYG",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "RB",
    "weeks": {
     "1": 11.8,
@@ -4785,7 +4785,7 @@
    }
   },
   "4047365": {
-   "adp": 116.4,
+   "adp": 116.8,
    "injuryStatus": "QUESTIONABLE",
    "name": "Josh Jacobs",
    "nfl": "GB",
@@ -4806,7 +4806,7 @@
    }
   },
   "4047646": {
-   "adp": 75.4,
+   "adp": 75.3,
    "injuryStatus": "INJURY_RESERVE",
    "name": "A.J. Brown",
    "nfl": "NE",
@@ -4827,7 +4827,7 @@
    }
   },
   "4047650": {
-   "adp": 126.7,
+   "adp": 127.0,
    "injuryStatus": "ACTIVE",
    "name": "DK Metcalf",
    "nfl": "PIT",
@@ -4892,7 +4892,7 @@
    }
   },
   "4239993": {
-   "adp": 46.5,
+   "adp": 46.6,
    "injuryStatus": "QUESTIONABLE",
    "name": "Tee Higgins",
    "nfl": "CIN",
@@ -4913,7 +4913,7 @@
    }
   },
   "4239996": {
-   "adp": 91.1,
+   "adp": 91.0,
    "injuryStatus": "ACTIVE",
    "name": "Travis Etienne Jr.",
    "nfl": "NO",
@@ -5075,7 +5075,7 @@
    }
   },
   "4241416": {
-   "adp": 44.1,
+   "adp": 44.5,
    "injuryStatus": "ACTIVE",
    "name": "Chuba Hubbard",
    "nfl": "CAR",
@@ -5133,7 +5133,7 @@
    }
   },
   "4241463": {
-   "adp": 168.7,
+   "adp": 168.8,
    "injuryStatus": "ACTIVE",
    "name": "Jerry Jeudy",
    "nfl": "CLE",
@@ -5154,7 +5154,7 @@
    }
   },
   "4241464": {
-   "adp": 168.8,
+   "adp": 168.9,
    "injuryStatus": "QUESTIONABLE",
    "name": "Mac Jones",
    "nfl": "SF",
@@ -5175,7 +5175,7 @@
    }
   },
   "4241474": {
-   "adp": 168.3,
+   "adp": 168.4,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Brian Robinson Jr.",
    "nfl": "ATL",
@@ -5275,7 +5275,7 @@
    }
   },
   "4241985": {
-   "adp": 148.1,
+   "adp": 148.3,
    "injuryStatus": "ACTIVE",
    "name": "J.K. Dobbins",
    "nfl": "FA",
@@ -5318,8 +5318,8 @@
    }
   },
   "4242355": {
-   "adp": 154.5,
-   "injuryStatus": "QUESTIONABLE",
+   "adp": 154.7,
+   "injuryStatus": "OUT",
    "name": "Jake Ferguson",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -5340,7 +5340,7 @@
    }
   },
   "4242392": {
-   "adp": 169.5,
+   "adp": 169.6,
    "injuryStatus": "ACTIVE",
    "name": "Brock Wright",
    "nfl": "DET",
@@ -5541,7 +5541,7 @@
    }
   },
   "4248528": {
-   "adp": 59.9,
+   "adp": 60.4,
    "injuryStatus": "QUESTIONABLE",
    "name": "Christian Watson",
    "nfl": "GB",
@@ -5642,7 +5642,7 @@
    }
   },
   "4258173": {
-   "adp": 31.4,
+   "adp": 31.3,
    "injuryStatus": "ACTIVE",
    "name": "Nico Collins",
    "nfl": "HOU",
@@ -5726,7 +5726,7 @@
    }
   },
   "4259545": {
-   "adp": 44.7,
+   "adp": 44.9,
    "injuryStatus": "ACTIVE",
    "name": "D'Andre Swift",
    "nfl": "CHI",
@@ -5768,7 +5768,7 @@
    }
   },
   "4360078": {
-   "adp": 145.2,
+   "adp": 145.4,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Alec Pierce",
    "nfl": "IND",
@@ -5828,7 +5828,7 @@
    }
   },
   "4360248": {
-   "adp": 118.6,
+   "adp": 119.0,
    "injuryStatus": "ACTIVE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
@@ -5849,7 +5849,7 @@
    }
   },
   "4360310": {
-   "adp": 79.7,
+   "adp": 80.0,
    "injuryStatus": "ACTIVE",
    "name": "Trevor Lawrence",
    "nfl": "JAX",
@@ -5912,7 +5912,7 @@
    }
   },
   "4360569": {
-   "adp": 162.6,
+   "adp": 162.7,
    "injuryStatus": "ACTIVE",
    "name": "Jordan Mason",
    "nfl": "MIN",
@@ -5933,7 +5933,7 @@
    }
   },
   "4360635": {
-   "adp": 164.6,
+   "adp": 164.7,
    "injuryStatus": "ACTIVE",
    "name": "Chig Okonkwo",
    "nfl": "WSH",
@@ -5975,7 +5975,7 @@
    }
   },
   "4360689": {
-   "adp": 161.7,
+   "adp": 161.8,
    "injuryStatus": "OUT",
    "name": "Tyler Shough",
    "nfl": "NO",
@@ -5996,7 +5996,7 @@
    }
   },
   "4360698": {
-   "adp": 160.6,
+   "adp": 160.7,
    "injuryStatus": "ACTIVE",
    "name": "Joe Milton III",
    "nfl": "PHI",
@@ -6034,7 +6034,7 @@
    }
   },
   "4360761": {
-   "adp": 142.3,
+   "adp": 142.6,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Michael Wilson",
    "nfl": "ARI",
@@ -6143,7 +6143,7 @@
    }
   },
   "4361050": {
-   "adp": 71.3,
+   "adp": 71.8,
    "injuryStatus": "ACTIVE",
    "name": "Isaiah Likely",
    "nfl": "NYG",
@@ -6292,8 +6292,8 @@
    }
   },
   "4361432": {
-   "adp": 163.3,
-   "injuryStatus": "INJURY_RESERVE",
+   "adp": 163.4,
+   "injuryStatus": "QUESTIONABLE",
    "name": "Romeo Doubs",
    "nfl": "NE",
    "onTeamId": 0,
@@ -6334,7 +6334,7 @@
    }
   },
   "4361529": {
-   "adp": 167.6,
+   "adp": 167.7,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Isiah Pacheco",
    "nfl": "DET",
@@ -6356,7 +6356,7 @@
   },
   "4361577": {
    "adp": 169.9,
-   "injuryStatus": "INJURY_RESERVE",
+   "injuryStatus": "ACTIVE",
    "name": "Dyami Brown",
    "nfl": "WSH",
    "onTeamId": 0,
@@ -6376,7 +6376,7 @@
    }
   },
   "4361579": {
-   "adp": 28.0,
+   "adp": 28.1,
    "injuryStatus": "ACTIVE",
    "name": "Javonte Williams",
    "nfl": "DAL",
@@ -6398,7 +6398,7 @@
    }
   },
   "4361741": {
-   "adp": 69.5,
+   "adp": 69.6,
    "injuryStatus": "QUESTIONABLE",
    "name": "Brock Purdy",
    "nfl": "SF",
@@ -6455,7 +6455,7 @@
    }
   },
   "4362081": {
-   "adp": 130.8,
+   "adp": 130.2,
    "injuryStatus": "ACTIVE",
    "name": "Cameron Dicker",
    "nfl": "LAC",
@@ -6476,7 +6476,7 @@
    }
   },
   "4362238": {
-   "adp": 30.3,
+   "adp": 30.4,
    "injuryStatus": "ACTIVE",
    "name": "Chase Brown",
    "nfl": "CIN",
@@ -6497,7 +6497,7 @@
    }
   },
   "4362249": {
-   "adp": 159.2,
+   "adp": 159.4,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jayden Reed",
    "nfl": "GB",
@@ -6559,7 +6559,7 @@
    }
   },
   "4362619": {
-   "adp": 159.5,
+   "adp": 159.6,
    "injuryStatus": "ACTIVE",
    "name": "Chris Rodriguez Jr.",
    "nfl": "JAX",
@@ -6666,7 +6666,7 @@
    }
   },
   "4366031": {
-   "adp": 162.7,
+   "adp": 162.8,
    "injuryStatus": "QUESTIONABLE",
    "name": "Tank Dell",
    "nfl": "HOU",
@@ -6687,7 +6687,7 @@
    }
   },
   "4366963": {
-   "adp": 170.0,
+   "adp": 169.9,
    "injuryStatus": "ACTIVE",
    "name": "Dylan Laube",
    "nfl": "LV",
@@ -6751,7 +6751,7 @@
    }
   },
   "4368003": {
-   "adp": 169.6,
+   "adp": 169.5,
    "injuryStatus": "ACTIVE",
    "name": "Andrei Iosivas",
    "nfl": "CIN",
@@ -6812,7 +6812,7 @@
    }
   },
   "4371733": {
-   "adp": 137.2,
+   "adp": 137.5,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Kenny Gainwell",
    "nfl": "TB",
@@ -6833,7 +6833,7 @@
    }
   },
   "4372016": {
-   "adp": 110.7,
+   "adp": 110.8,
    "injuryStatus": "ACTIVE",
    "name": "Jaylen Waddle",
    "nfl": "DEN",
@@ -6953,7 +6953,7 @@
    }
   },
   "4373678": {
-   "adp": 148.6,
+   "adp": 148.8,
    "injuryStatus": "ACTIVE",
    "name": "Khalil Shakir",
    "nfl": "BUF",
@@ -7120,7 +7120,7 @@
    }
   },
   "4385690": {
-   "adp": 140.6,
+   "adp": 140.8,
    "injuryStatus": "ACTIVE",
    "name": "Dalton Kincaid",
    "nfl": "BUF",
@@ -7179,7 +7179,7 @@
    }
   },
   "4426338": {
-   "adp": 138.8,
+   "adp": 138.9,
    "injuryStatus": "ACTIVE",
    "name": "Bo Nix",
    "nfl": "DEN",
@@ -7243,7 +7243,7 @@
    }
   },
   "4426385": {
-   "adp": 148.8,
+   "adp": 148.9,
    "injuryStatus": "ACTIVE",
    "name": "Zach Charbonnet",
    "nfl": "SEA",
@@ -7264,7 +7264,7 @@
    }
   },
   "4426386": {
-   "adp": 169.9,
+   "adp": 169.8,
    "injuryStatus": "ACTIVE",
    "name": "Roschon Johnson",
    "nfl": "CHI",
@@ -7285,7 +7285,7 @@
    }
   },
   "4426388": {
-   "adp": 86.6,
+   "adp": 86.8,
    "injuryStatus": "ACTIVE",
    "name": "Jameson Williams",
    "nfl": "DET",
@@ -7327,7 +7327,7 @@
    }
   },
   "4426502": {
-   "adp": 28.6,
+   "adp": 28.5,
    "injuryStatus": "ACTIVE",
    "name": "Drake London",
    "nfl": "ATL",
@@ -7348,7 +7348,7 @@
    }
   },
   "4426515": {
-   "adp": 50.2,
+   "adp": 50.1,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Puka Nacua",
    "nfl": "LAR",
@@ -7703,7 +7703,7 @@
    }
   },
   "4429023": {
-   "adp": 142.9,
+   "adp": 143.2,
    "injuryStatus": "ACTIVE",
    "name": "MarShawn Lloyd",
    "nfl": "GB",
@@ -7724,7 +7724,7 @@
    }
   },
   "4429025": {
-   "adp": 157.9,
+   "adp": 158.1,
    "injuryStatus": "ACTIVE",
    "name": "Quentin Johnston",
    "nfl": "LAC",
@@ -7745,7 +7745,7 @@
    }
   },
   "4429059": {
-   "adp": 164.0,
+   "adp": 164.1,
    "injuryStatus": "ACTIVE",
    "name": "Woody Marks",
    "nfl": "HOU",
@@ -7810,7 +7810,7 @@
    }
   },
   "4429096": {
-   "adp": 90.3,
+   "adp": 90.8,
    "injuryStatus": "ACTIVE",
    "name": "Blake Corum",
    "nfl": "LAR",
@@ -7853,7 +7853,7 @@
    }
   },
   "4429160": {
-   "adp": 61.0,
+   "adp": 60.9,
    "injuryStatus": "INJURY_RESERVE",
    "name": "De'Von Achane",
    "nfl": "MIA",
@@ -7874,7 +7874,7 @@
    }
   },
   "4429205": {
-   "adp": 149.7,
+   "adp": 149.9,
    "injuryStatus": "QUESTIONABLE",
    "name": "Jordan Addison",
    "nfl": "MIN",
@@ -8038,7 +8038,7 @@
    }
   },
   "4430027": {
-   "adp": 83.6,
+   "adp": 84.0,
    "injuryStatus": "ACTIVE",
    "name": "Sam LaPorta",
    "nfl": "DET",
@@ -8080,7 +8080,7 @@
    }
   },
   "4430539": {
-   "adp": 163.1,
+   "adp": 163.2,
    "injuryStatus": "OUT",
    "name": "Brenton Strange",
    "nfl": "JAX",
@@ -8143,7 +8143,7 @@
    }
   },
   "4430737": {
-   "adp": 48.7,
+   "adp": 48.8,
    "injuryStatus": "ACTIVE",
    "name": "Kyren Williams",
    "nfl": "LAR",
@@ -8291,7 +8291,7 @@
    }
   },
   "4431196": {
-   "adp": 169.9,
+   "adp": 169.8,
    "injuryStatus": "ACTIVE",
    "name": "Jake Briningstool",
    "nfl": "KC",
@@ -8314,7 +8314,7 @@
   },
   "4431268": {
    "adp": 169.6,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Chimere Dike",
    "nfl": "TEN",
    "onTeamId": 0,
@@ -8355,7 +8355,7 @@
    }
   },
   "4431299": {
-   "adp": 100.5,
+   "adp": 100.7,
    "injuryStatus": "ACTIVE",
    "name": "Rome Odunze",
    "nfl": "CHI",
@@ -8432,7 +8432,7 @@
    }
   },
   "4431459": {
-   "adp": 81.1,
+   "adp": 81.2,
    "injuryStatus": "ACTIVE",
    "name": "Tyler Warren",
    "nfl": "IND",
@@ -8559,7 +8559,7 @@
    }
   },
   "4431611": {
-   "adp": 81.5,
+   "adp": 81.7,
    "injuryStatus": "ACTIVE",
    "name": "Caleb Williams",
    "nfl": "CHI",
@@ -8602,7 +8602,7 @@
    }
   },
   "4432577": {
-   "adp": 111.9,
+   "adp": 112.2,
    "injuryStatus": "ACTIVE",
    "name": "C.J. Stroud",
    "nfl": "HOU",
@@ -8623,7 +8623,7 @@
    }
   },
   "4432620": {
-   "adp": 80.8,
+   "adp": 81.5,
    "injuryStatus": "OUT",
    "name": "Parker Washington",
    "nfl": "JAX",
@@ -8666,7 +8666,7 @@
    }
   },
   "4432708": {
-   "adp": 130.2,
+   "adp": 130.4,
    "injuryStatus": "QUESTIONABLE",
    "name": "Marvin Harrison Jr.",
    "nfl": "HOU",
@@ -8687,7 +8687,7 @@
    }
   },
   "4432710": {
-   "adp": 129.7,
+   "adp": 130.0,
    "injuryStatus": "INJURY_RESERVE",
    "name": "TreVeyon Henderson",
    "nfl": "NE",
@@ -8750,7 +8750,7 @@
    }
   },
   "4432773": {
-   "adp": 146.1,
+   "adp": 146.4,
    "injuryStatus": "ACTIVE",
    "name": "Brian Thomas Jr.",
    "nfl": "JAX",
@@ -8919,7 +8919,7 @@
    }
   },
   "4567104": {
-   "adp": 139.2,
+   "adp": 139.4,
    "injuryStatus": "ACTIVE",
    "name": "Will Reichard",
    "nfl": "MIN",
@@ -9003,8 +9003,8 @@
    }
   },
   "4568490": {
-   "adp": 153.3,
-   "injuryStatus": "INJURY_RESERVE",
+   "adp": 153.4,
+   "injuryStatus": "QUESTIONABLE",
    "name": "RJ Harvey",
    "nfl": "DEN",
    "onTeamId": 8,
@@ -9024,7 +9024,7 @@
    }
   },
   "4569173": {
-   "adp": 105.1,
+   "adp": 105.4,
    "injuryStatus": "ACTIVE",
    "name": "Rhamondre Stevenson",
    "nfl": "NE",
@@ -9088,7 +9088,7 @@
    }
   },
   "4569587": {
-   "adp": 139.8,
+   "adp": 140.1,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Wan'Dale Robinson",
    "nfl": "TEN",
@@ -9109,7 +9109,7 @@
    }
   },
   "4569603": {
-   "adp": 169.6,
+   "adp": 169.7,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Malik Washington",
    "nfl": "MIA",
@@ -9130,7 +9130,7 @@
    }
   },
   "4569618": {
-   "adp": 54.9,
+   "adp": 55.0,
    "injuryStatus": "ACTIVE",
    "name": "Garrett Wilson",
    "nfl": "NYJ",
@@ -9192,7 +9192,7 @@
    }
   },
   "4569987": {
-   "adp": 95.4,
+   "adp": 95.8,
    "injuryStatus": "ACTIVE",
    "name": "Jaylen Warren",
    "nfl": "PIT",
@@ -9235,7 +9235,7 @@
    }
   },
   "4571557": {
-   "adp": 151.5,
+   "adp": 151.6,
    "injuryStatus": "ACTIVE",
    "name": "Spencer Shrader",
    "nfl": "IND",
@@ -9257,7 +9257,7 @@
    }
   },
   "4572680": {
-   "adp": 120.1,
+   "adp": 120.4,
    "injuryStatus": "ACTIVE",
    "name": "Tucker Kraft",
    "nfl": "GB",
@@ -9278,7 +9278,7 @@
    }
   },
   "4574716": {
-   "adp": 155.2,
+   "adp": 155.1,
    "injuryStatus": "ACTIVE",
    "name": "Harrison Mevis",
    "nfl": "FA",
@@ -9293,7 +9293,7 @@
    }
   },
   "4575131": {
-   "adp": 148.5,
+   "adp": 148.7,
    "injuryStatus": "ACTIVE",
    "name": "Jacory Croskey-Merritt",
    "nfl": "WSH",
@@ -9377,7 +9377,7 @@
    }
   },
   "4595348": {
-   "adp": 32.7,
+   "adp": 32.8,
    "injuryStatus": "QUESTIONABLE",
    "name": "Malik Nabers",
    "nfl": "NYG",
@@ -9398,7 +9398,7 @@
    }
   },
   "4596334": {
-   "adp": 169.6,
+   "adp": 169.5,
    "injuryStatus": "ACTIVE",
    "name": "Keaton Mitchell",
    "nfl": "LAC",
@@ -9419,7 +9419,7 @@
    }
   },
   "4596448": {
-   "adp": 30.5,
+   "adp": 30.6,
    "injuryStatus": "ACTIVE",
    "name": "Bucky Irving",
    "nfl": "TB",
@@ -9585,7 +9585,7 @@
    }
   },
   "4608686": {
-   "adp": 139.4,
+   "adp": 139.6,
    "injuryStatus": "ACTIVE",
    "name": "Kyle Monangai",
    "nfl": "CHI",
@@ -9711,7 +9711,7 @@
    }
   },
   "4678008": {
-   "adp": 140.0,
+   "adp": 140.3,
    "injuryStatus": "ACTIVE",
    "name": "Jonathon Brooks",
    "nfl": "CAR",
@@ -9774,7 +9774,7 @@
    }
   },
   "4683062": {
-   "adp": 155.5,
+   "adp": 155.7,
    "injuryStatus": "ACTIVE",
    "name": "Xavier Worthy",
    "nfl": "KC",
@@ -9945,7 +9945,7 @@
    }
   },
   "4685278": {
-   "adp": 88.3,
+   "adp": 88.7,
    "injuryStatus": "ACTIVE",
    "name": "Luther Burden III",
    "nfl": "CHI",
@@ -10023,7 +10023,7 @@
    }
   },
   "4685382": {
-   "adp": 48.4,
+   "adp": 48.5,
    "injuryStatus": "ACTIVE",
    "name": "Omarion Hampton",
    "nfl": "LAC",
@@ -10065,7 +10065,7 @@
    }
   },
   "4685472": {
-   "adp": 56.9,
+   "adp": 57.0,
    "injuryStatus": "ACTIVE",
    "name": "Tetairoa McMillan",
    "nfl": "CAR",
@@ -10107,11 +10107,11 @@
    }
   },
   "4685512": {
-   "adp": 125.4,
-   "injuryStatus": "QUESTIONABLE",
+   "adp": 125.7,
+   "injuryStatus": "OUT",
    "name": "Jadarian Price",
    "nfl": "SEA",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 6.8,
@@ -10149,7 +10149,7 @@
    }
   },
   "4685720": {
-   "adp": 160.8,
+   "adp": 160.9,
    "injuryStatus": "ACTIVE",
    "name": "Bryce Young",
    "nfl": "CAR",
@@ -10191,7 +10191,7 @@
    }
   },
   "4686361": {
-   "adp": 89.6,
+   "adp": 89.8,
    "injuryStatus": "ACTIVE",
    "name": "Cam Little",
    "nfl": "JAX",
@@ -10319,7 +10319,7 @@
    }
   },
   "4686728": {
-   "adp": 169.8,
+   "adp": 169.7,
    "injuryStatus": "ACTIVE",
    "name": "Gunnar Helm",
    "nfl": "TEN",
@@ -10340,7 +10340,7 @@
    }
   },
   "4688380": {
-   "adp": 164.4,
+   "adp": 164.5,
    "injuryStatus": "ACTIVE",
    "name": "Cam Ward",
    "nfl": "TEN",
@@ -10382,7 +10382,7 @@
    }
   },
   "4688813": {
-   "adp": 144.9,
+   "adp": 145.1,
    "injuryStatus": "ACTIVE",
    "name": "Josh Downs",
    "nfl": "KC",
@@ -10405,7 +10405,7 @@
    }
   },
   "4689114": {
-   "adp": 129.1,
+   "adp": 129.3,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jaxson Dart",
    "nfl": "NYG",
@@ -10606,7 +10606,7 @@
    }
   },
   "4695883": {
-   "adp": 149.2,
+   "adp": 149.3,
    "injuryStatus": "ACTIVE",
    "name": "Jalen Coker",
    "nfl": "CAR",
@@ -10670,7 +10670,7 @@
    }
   },
   "4696981": {
-   "adp": 80.7,
+   "adp": 81.0,
    "injuryStatus": "OUT",
    "name": "Cam Skattebo",
    "nfl": "NYG",
@@ -10713,7 +10713,7 @@
    }
   },
   "4697815": {
-   "adp": 148.4,
+   "adp": 148.6,
    "injuryStatus": "ACTIVE",
    "name": "Rachaad White",
    "nfl": "WSH",
@@ -10790,7 +10790,7 @@
    }
   },
   "4701936": {
-   "adp": 64.3,
+   "adp": 64.8,
    "injuryStatus": "QUESTIONABLE",
    "name": "Matthew Golden",
    "nfl": "GB",
@@ -10811,7 +10811,7 @@
    }
   },
   "4702555": {
-   "adp": 88.2,
+   "adp": 88.8,
    "injuryStatus": "ACTIVE",
    "name": "Jonah Coleman",
    "nfl": "DEN",
@@ -10893,7 +10893,7 @@
    }
   },
   "4710714": {
-   "adp": 160.7,
+   "adp": 160.8,
    "injuryStatus": "INJURY_RESERVE",
    "name": "De'Zhaun Stribling",
    "nfl": "SF",
@@ -10936,7 +10936,7 @@
    }
   },
   "4711533": {
-   "adp": 145.4,
+   "adp": 145.5,
    "injuryStatus": "ACTIVE",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
@@ -10978,7 +10978,7 @@
    }
   },
   "4722893": {
-   "adp": 169.8,
+   "adp": 169.9,
    "injuryStatus": "ACTIVE",
    "name": "Jaleel McLaughlin",
    "nfl": "LAC",
@@ -11019,7 +11019,7 @@
    }
   },
   "4723086": {
-   "adp": 76.1,
+   "adp": 76.2,
    "injuryStatus": "OUT",
    "name": "Colston Loveland",
    "nfl": "CHI",
@@ -11147,7 +11147,7 @@
    }
   },
   "4832800": {
-   "adp": 164.7,
+   "adp": 164.8,
    "injuryStatus": "QUESTIONABLE",
    "name": "Denzel Boston",
    "nfl": "CLE",
@@ -11168,7 +11168,7 @@
    }
   },
   "4832955": {
-   "adp": 136.1,
+   "adp": 136.5,
    "injuryStatus": "ACTIVE",
    "name": "Emmett Johnson",
    "nfl": "KC",
@@ -11212,7 +11212,7 @@
    }
   },
   "4837248": {
-   "adp": 161.6,
+   "adp": 161.7,
    "injuryStatus": "ACTIVE",
    "name": "Fernando Mendoza",
    "nfl": "LV",
@@ -11277,7 +11277,7 @@
    }
   },
   "4869645": {
-   "adp": 167.5,
+   "adp": 167.6,
    "injuryStatus": "ACTIVE",
    "name": "Caleb Douglas",
    "nfl": "MIA",
@@ -11361,7 +11361,7 @@
    }
   },
   "4870653": {
-   "adp": 151.7,
+   "adp": 151.8,
    "injuryStatus": "ACTIVE",
    "name": "KC Concepcion",
    "nfl": "CLE",
@@ -11382,7 +11382,7 @@
    }
   },
   "4870795": {
-   "adp": 151.3,
+   "adp": 151.5,
    "injuryStatus": "ACTIVE",
    "name": "Makai Lemon",
    "nfl": "PHI",
@@ -11403,7 +11403,7 @@
    }
   },
   "4870808": {
-   "adp": 75.3,
+   "adp": 75.2,
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jeremiyah Love",
    "nfl": "ARI",
@@ -11447,7 +11447,7 @@
    }
   },
   "4871023": {
-   "adp": 104.6,
+   "adp": 105.0,
    "injuryStatus": "QUESTIONABLE",
    "name": "Carnell Tate",
    "nfl": "TEN",
@@ -11575,7 +11575,7 @@
    }
   },
   "4880281": {
-   "adp": 163.4,
+   "adp": 163.5,
    "injuryStatus": "ACTIVE",
    "name": "Jordyn Tyson",
    "nfl": "NO",
@@ -11596,7 +11596,7 @@
    }
   },
   "4882093": {
-   "adp": 73.9,
+   "adp": 74.2,
    "injuryStatus": "OUT",
    "name": "Bhayshul Tuten",
    "nfl": "JAX",
@@ -11808,7 +11808,7 @@
    }
   },
   "5081432": {
-   "adp": 165.8,
+   "adp": 165.9,
    "injuryStatus": "OUT",
    "name": "Antonio Williams",
    "nfl": "WSH",
@@ -11893,7 +11893,7 @@
    }
   },
   "5083076": {
-   "adp": 87.4,
+   "adp": 87.7,
    "injuryStatus": "ACTIVE",
    "name": "Harold Fannin Jr.",
    "nfl": "CLE",
@@ -11958,7 +11958,7 @@
    }
   },
   "5085189": {
-   "adp": 169.9,
+   "adp": 169.8,
    "injuryStatus": "ACTIVE",
    "name": "Jack Endries",
    "nfl": "CIN",
