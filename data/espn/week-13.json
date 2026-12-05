@@ -72,7 +72,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 0.0,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -198,7 +198,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 11.74,
-      "slot": "FLEX"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -226,12 +226,12 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 4.19,
-      "slot": "BE"
+      "slot": "FLEX"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 88.37550127,
+    "projected": 92.57008065,
     "teamId": 3
    },
    "home": {
@@ -309,7 +309,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Brock Purdy",
       "nfl": "SF",
       "pctOwned": 0,
