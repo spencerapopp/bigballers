@@ -1452,8 +1452,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Rico Dowdle",
       "nfl": "PIT",
       "pctOwned": 0,
