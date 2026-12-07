@@ -449,7 +449,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Jordan Addison",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -601,7 +601,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "DeMario Douglas",
       "nfl": "NE",
       "pctOwned": 0,
@@ -1203,7 +1203,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Kyren Williams",
       "nfl": "LAR",
       "pctOwned": 0,
@@ -2011,7 +2011,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16002,
-      "points": 4.0,
+      "points": 5.0,
       "pos": "D/ST",
       "proj": 11.42,
       "slot": "D/ST"
@@ -2074,8 +2074,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 65.6,
-    "projected": 86.38228464,
+    "pointsLive": 66.6,
+    "projected": 87.38228464,
     "teamId": 1
    },
    "home": {
@@ -2663,7 +2663,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Ollie Gordon II",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -2679,7 +2679,7 @@
       "injured": false,
       "injuryStatus": "ACTIVE",
       "name": "J.K. Dobbins",
-      "nfl": "FA",
+      "nfl": "JAX",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4241985,
