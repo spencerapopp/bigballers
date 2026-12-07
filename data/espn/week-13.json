@@ -97,7 +97,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4569987,
-      "points": 9.0,
+      "points": 10.2,
       "pos": "RB",
       "proj": 12.85,
       "slot": "RB"
@@ -111,7 +111,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429059,
-      "points": 6.8,
+      "points": 6.9,
       "pos": "RB",
       "proj": 6.2,
       "slot": "BE"
@@ -230,8 +230,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 131.8,
-    "projected": 132.79310041,
+    "pointsLive": 133.0,
+    "projected": 133.0,
     "teamId": 3
    },
    "home": {
@@ -385,7 +385,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 17372,
-      "points": 4.0,
+      "points": 7.0,
       "pos": "K",
       "proj": 8.1,
       "slot": "K"
@@ -462,8 +462,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 109.8,
-    "projected": 111.21780992,
+    "pointsLive": 112.8,
+    "projected": 112.8,
     "teamId": 8
    },
    "week": 13,
@@ -685,7 +685,7 @@
     ],
     "points": 0.0,
     "pointsLive": 94.85,
-    "projected": 105.15969887,
+    "projected": 104.73724362,
     "teamId": 6
    },
    "home": {
@@ -1153,7 +1153,7 @@
     ],
     "points": 0.0,
     "pointsLive": 109.85,
-    "projected": 142.70592005,
+    "projected": 142.8580331,
     "teamId": 7
    },
    "home": {
@@ -2152,8 +2152,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Rico Dowdle",
       "nfl": "PIT",
       "pctOwned": 0,
@@ -2515,7 +2515,7 @@
     ],
     "points": 0.0,
     "pointsLive": 78.55,
-    "projected": 79.1696263,
+    "projected": 78.55,
     "teamId": 13
    },
    "home": {
@@ -2599,7 +2599,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16034,
-      "points": 9.0,
+      "points": 8.0,
       "pos": "D/ST",
       "proj": 9.59,
       "slot": "D/ST"
@@ -2746,8 +2746,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 95.5,
-    "projected": 96.18955188,
+    "pointsLive": 94.5,
+    "projected": 94.5,
     "teamId": 10
    },
    "week": 13,
