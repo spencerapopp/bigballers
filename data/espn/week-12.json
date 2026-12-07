@@ -379,7 +379,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Tank Dell",
       "nfl": "HOU",
       "pctOwned": 0,
@@ -615,7 +615,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Pat Freiermuth",
       "nfl": "PIT",
       "pctOwned": 0,
@@ -1453,7 +1453,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Rico Dowdle",
       "nfl": "PIT",
       "pctOwned": 0,
