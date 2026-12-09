@@ -3993,7 +3993,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Jauan Jennings",
-   "nfl": "MIN",
+   "nfl": "FA",
    "onTeamId": 0,
    "pos": "WR",
    "weeks": {
@@ -5212,7 +5212,7 @@
   },
   "4241389": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "CeeDee Lamb",
    "nfl": "DAL",
    "onTeamId": 4,
@@ -6585,7 +6585,7 @@
   },
   "4361579": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Javonte Williams",
    "nfl": "DAL",
    "onTeamId": 11,
@@ -8127,7 +8127,7 @@
   },
   "4429205": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jordan Addison",
    "nfl": "MIN",
    "onTeamId": 8,

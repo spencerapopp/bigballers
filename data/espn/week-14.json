@@ -671,7 +671,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Jordan Addison",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -1397,7 +1397,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "CeeDee Lamb",
       "nfl": "DAL",
       "pctOwned": 0,
@@ -1860,7 +1860,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 14.62,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -1958,7 +1958,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 5.56,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2075,7 +2075,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 83.85916665,
+    "projected": 92.92200066,
     "teamId": 2
    },
    "home": {
@@ -2333,7 +2333,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Javonte Williams",
       "nfl": "DAL",
       "pctOwned": 0,
