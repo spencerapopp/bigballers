@@ -1872,7 +1872,7 @@
    "injuryStatus": null,
    "name": "Chiefs D/ST",
    "nfl": "KC",
-   "onTeamId": 0,
+   "onTeamId": 8,
    "pos": "D/ST",
    "weeks": {
     "1": 20.0,
@@ -2291,7 +2291,7 @@
    "injuryStatus": null,
    "name": "Ravens D/ST",
    "nfl": "BAL",
-   "onTeamId": 8,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 11.0,
@@ -2797,7 +2797,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Darren Waller",
    "nfl": "CAR",
-   "onTeamId": 0,
+   "onTeamId": 11,
    "pos": "TE",
    "weeks": {
     "1": 3.8,
@@ -3402,7 +3402,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Baker Mayfield",
    "nfl": "TB",
-   "onTeamId": 6,
+   "onTeamId": 0,
    "pos": "QB",
    "weeks": {
     "1": 8.8,
@@ -4778,7 +4778,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Rico Dowdle",
    "nfl": "PIT",
-   "onTeamId": 11,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 3.1,
@@ -6544,7 +6544,7 @@
    "injuryStatus": "INJURY_RESERVE",
    "name": "Isiah Pacheco",
    "nfl": "DET",
-   "onTeamId": 0,
+   "onTeamId": 7,
    "pos": "RB",
    "weeks": {
     "1": 0,
@@ -6671,7 +6671,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Cameron Dicker",
    "nfl": "LAC",
-   "onTeamId": 0,
+   "onTeamId": 6,
    "pos": "K",
    "weeks": {
     "1": 2.0,
@@ -7021,7 +7021,7 @@
    "injuryStatus": "INJURY_RESERVE",
    "name": "Kenny Gainwell",
    "nfl": "TB",
-   "onTeamId": 7,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 2.3,
@@ -7669,7 +7669,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "DeMario Douglas",
    "nfl": "NE",
-   "onTeamId": 6,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 5.0,
@@ -9063,7 +9063,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Shedeur Sanders",
    "nfl": "CLE",
-   "onTeamId": 0,
+   "onTeamId": 6,
    "pos": "QB",
    "weeks": {
     "1": 0,
@@ -12126,7 +12126,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Sione Vaki",
    "nfl": "DET",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "RB",
    "weeks": {
     "1": 2.3,
@@ -12192,7 +12192,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Dylan Sampson",
    "nfl": "CLE",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 0,
