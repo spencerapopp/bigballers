@@ -3999,8 +3999,8 @@ call: "11% (estimate) at Kyle as it stands. Nix (20.04) is behind Darnold (17.09
 /* Tuesday morning, before the waiver run: who has a Week 14 hole the bench can't fill [team, need, detail] */
 needs: [
 ["QSG", "Kicker", "Brandon Aubrey (Dallas) is on bye. Wed: claimed Cameron Dicker (9.91), who's on the bench; Aubrey still starts."],
-["MAGA", "Kicker", "Chad Ryland (Arizona) is on bye and there's no other kicker; no claim Wednesday. Spencer Shrader (56.9%) and Dominic Zvada (45.8%) are free agents. Kimani Vidal (D) also starts at 0.00; Josh Jacobs (13.88) on the bench fixes that one."],
-["DB", "Tight end", "Trey McBride (Arizona) is on bye. Wed: claimed Darren Waller (5.97) for Rico Dowdle; McBride still starts."]
+["MAGA", "Kicker", "Chad Ryland (Arizona) is on bye and there's no other kicker; still nothing as of Wednesday evening. Spencer Shrader (59.5%) and Dominic Zvada (44.1%) are free agents. Kimani Vidal (D) also starts at 0.00; Josh Jacobs (13.88, now Q) is on the bench."],
+["DB", "Tight end", "Trey McBride (Arizona) is on bye. Wed: claimed Darren Waller (5.97) and started him over McBride later Wednesday, but Waller (knee) didn't practice Wednesday (SICscore)."]
 ],
 receipts: [
 ["CHQ", "Thursday night: Audric Estime for the Patriots D/ST, 11.6 at flex. Sam Roush added Wednesday, 0.0 at tight end."],
@@ -4027,7 +4027,7 @@ game: { week: 13, index: 0 }
 /* ---------- Injury news, Tuesday Dec 8 (paraphrased from reports; see sources) ----------
 [player, NFL team, pos, fantasy owner, ESPN tag, Week 14 role, note, source #] */
 DATA.news = {
-asOf: "Wednesday, Dec 9, 7:46 AM CT",
+asOf: "Wednesday, Dec 9, 5:46 PM CT",
 sources: [
 ["Caleb Williams", "https://www.thefantasyfootballers.com/news/651814/caleb-williams-finger-injury-isnt-concerning/"],
 ["Brock Bowers", "https://www.si.com/onsi/fantasy/news/fantasy-football-injury-update-raiders-brock-bowers-news-elevates-outlook"],
@@ -4035,7 +4035,7 @@ sources: [
 ["Colston Loveland", "https://www.thefantasyfootballers.com/news/651814/caleb-williams-finger-injury-isnt-concerning/"],
 ["Cam Skattebo", "https://www.thefantasyfootballers.com/news/651381/cam-skattebo-wont-play-sunday/"],
 ["Seth McGowan", "https://www.thefantasyfootballers.com/news/649371/seth-mcgowan-will-miss-time-with-hamstring-injury/"],
-["Jahmyr Gibbs", "https://www.forbes.com/sites/bryantoporek/2026/12/07/fantasy-football-week-14-injury-report-jahmyr-gibbs-jayden-daniels-tee-higgins-and-more/"],
+["Jahmyr Gibbs", "https://sicscore.com/news/2026-nfl-week-14-injury-report"],
 ["Matthew Stafford", "https://bleacherreport.com/articles/25541237-matthew-stafford-injured-latest-news-rams-qb-and-status-week-14-vs-49ers"],
 ["A.J. Brown", "https://www.rotowire.com/football/headlines/aj-brown-injury-may-be-done-for-season-651171"],
 ["Kimani Vidal", "https://www.thefantasyfootballers.com/news/651270/kimani-vidal-misses-practice-thursday/"],
@@ -4053,7 +4053,11 @@ sources: [
 ["Jeremiyah Love", "https://sports.yahoo.com/nfl/articles/jeremiyah-love-ready-week-15-231001273.html"],
 ["Drake Maye", "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings"],
 ["Dallas Goedert", "https://www.inquirer.com/eagles/dallas-goedert-shoulder-injury-nfl-week-13-cardinals-zach-ertz-20261202.html"],
-["Isiah Pacheco", "https://www.thefantasyfootballers.com/news/650990/isaih-pacheco-cleared-to-return-to-practice/"]
+["Isiah Pacheco", "https://www.thefantasyfootballers.com/news/650990/isaih-pacheco-cleared-to-return-to-practice/"],
+["David Montgomery", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/texans-place-montgomery-foot-on-ir"],
+["Joe Burrow", "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals"],
+["Mike Evans", "https://sicscore.com/news/2026-nfl-week-14-injury-report"],
+["Darren Waller", "https://sicscore.com/news/2026-nfl-week-14-injury-report"]
 ],
 /* Expert and news links used in the copy (Dec 3 - Dec 8) */
 experts: [
@@ -4076,13 +4080,12 @@ experts: [
 ["Patriots-Bills live updates: Allen stuffed on fourth-and-goal (NBC Sports Boston)", "https://www.nbcsportsboston.com/nfl/new-england-patriots/live-updates-patriots-bills-score-highlights-video-analysis/817832/"]
 ],
 injuries: [
-["Caleb Williams", "CHI", "QB", "CHQ", "Q", "Starting", "Right middle finger; played Week 13 taped and splinted and said it hasn't bothered him. Full practice participant, not at risk of missing games (The Fantasy Footballers).", 0],
-["Brock Bowers", "LV", "TE", "CHQ", "Q", "IR slot", "Ankle. Missed Weeks 11 and 12, then the Raiders' Week 13 bye. Kubiak expects him to play against the Chargers (SI, before the bye). Still in Rodrick's IR slot behind Sam Roush (4.16).", 1],
+["Brock Bowers", "LV", "TE", "CHQ", "Q", "IR slot", "Ankle. Missed Weeks 11 and 12, then the Raiders' Week 13 bye. Kubiak expects him to play against the Chargers (SI, before the bye). Still in Rodrick's IR slot; Wednesday he dropped Sam Roush for Kyle Pitts Sr. (Q, 5.50) and starts Pitts.", 1],
 ["Bhayshul Tuten", "JAX", "RB", "CHQ", "Q", "Bench", "Ankle and foot; out the last two games. Karabell says he may not be back for Week 14 (ESPN).", 2],
 ["Colston Loveland", "CHI", "TE", "CHQ", "O", "Bench", "Knee, carted off on Thanksgiving. Not expected to go on IR; Ben Johnson says he should return later this season. No Week 14 status (The Fantasy Footballers).", 3],
 ["Cam Skattebo", "NYG", "RB", "QSG", "Q", "Starting", "Right calf; missed Week 13 and Devin Singletary started. Harbaugh is optimistic but called a Week 14 return at Seattle up in the air (The Fantasy Footballers).", 4],
 ["Seth McGowan", "IND", "RB", "QSG", "Q", "Bench", "Hamstring since Week 11; Steichen said he'd miss some time (The Fantasy Footballers). Nothing new since the Colts' bye.", 5],
-["Jahmyr Gibbs", "DET", "RB", "ISA", "Q", "Starting", "Low-ankle sprain late at Atlanta; held out as a precaution. Day-to-day and expected to play Tennessee (Forbes).", 6],
+["Jahmyr Gibbs", "DET", "RB", "ISA", "Q", "Starting", "Low-ankle sprain at Atlanta. Didn't practice Wednesday; Campbell says he's feeling better, but Sunday against Tennessee is uncertain (SICscore).", 6],
 ["Matthew Stafford", "LAR", "QB", "ISA", "Q", "Bench", "Right shoulder, hit on Thursday night; no tests. Expected to play through it at San Francisco (Bleacher Report).", 7],
 ["A.J. Brown", "NE", "WR", "ISA", "IR", "IR slot", "Hamstring, second IR stint. Vrabel won't commit to a return this season; New England may use its last IR return on Henderson (RotoWire).", 8],
 ["Kimani Vidal", "LAC", "RB", "MAGA", "D", "Starting", "MCL sprain from Week 12; missed Week 13 and is out at least two weeks, with Omarion Hampton starting (The Fantasy Footballers). Still in Garrett's lineup at 0.00.", 9],
@@ -4100,25 +4103,42 @@ injuries: [
 ["Jeremiyah Love", "ARI", "RB", "DDT", "IR", "IR slot", "High ankle sprain. Window opened Dec 3; Arizona expects him back for Week 15, and the Cardinals are on bye in Week 14 (Yahoo).", 21],
 ["Drake Maye", "NE", "QB", "V3K", "O", "Bench", "Fractured fibula; didn't practice Monday and Thursday's game is highly unlikely. Tommy DeVito starts (Patriots.com).", 22],
 ["Isiah Pacheco", "DET", "RB", "V3K", "IR", "Bench", "Back surgery in the preseason; on IR all season. Designated to return and practicing since Dec 2; Detroit can use most of the 21-day window before activating him (The Fantasy Footballers). Verber's Wednesday claim, on the bench, not the IR slot.", 24],
-["Dallas Goedert", "PHI", "TE", "BMD", "Q", "Bench", "Shoulder, in a sling and week to week; missed Week 13 (Philadelphia Inquirer).", 23]
+["Dallas Goedert", "PHI", "TE", "BMD", "Q", "Bench", "Shoulder, in a sling and week to week; missed Week 13 (Philadelphia Inquirer).", 23],
+["David Montgomery", "HOU", "RB", "DDT", "IR", "Bench", "Foot; Houston put him on IR Wednesday and his season could be over. Woody Marks (Rodrick's bench) leads the Texans backfield (NBC Sports). Darren benched him for Austin Ekeler (6.32).", 25],
+["Joe Burrow", "CIN", "QB", "DDT", "Q", "Starting", "Ankle and ribs; limited in Wednesday practice ahead of the Chiefs at home Sunday (Bengals.com).", 26],
+["Mike Evans", "SF", "WR", "ISA", "Q", "Starting", "Achilles; didn't practice Wednesday (SICscore).", 27],
+["Darren Waller", "CAR", "TE", "DB", "Q", "Starting", "Knee; didn't practice Wednesday (SICscore). Rohan moved him into the lineup over Trey McBride (bye) Wednesday.", 28]
 ],
 alsoTagged: [
 ["TreVeyon Henderson", "V3K", "IR", "IR"],
 ["CeeDee Lamb", "KRAM", "Q", "Starting"],
-["Javonte Williams", "DB", "Q", "Bench"]
+["Javonte Williams", "DB", "Q", "Bench"],
+["D'Andre Swift", "DB", "Q", "Starting"],
+["Malik Nabers", "KRAM", "Q", "Starting"],
+["DeVonta Smith", "PNB", "Q", "Starting"],
+["Harold Fannin Jr.", "MAGA", "Q", "Starting"],
+["Josh Jacobs", "MAGA", "Q", "Bench"],
+["KC Concepcion", "QSG", "Q", "Starting"],
+["Quinshon Judkins", "V3K", "Q", "Starting"],
+["Matthew Golden", "ISA", "Q", "Starting"],
+["Christian Watson", "LHC", "Q", "Starting"],
+["Kyle Pitts Sr.", "CHQ", "Q", "Starting"],
+["Tank Dell", "CHQ", "Q", "Bench"],
+["Denzel Boston", "BMD", "Q", "Bench"]
 ]
 };
 /* Daily note: the critical flags of the day, top of the overview. Quick updates rewrite this.
    items: [level ("out" | "watch" | "info"), team key or null, text] */
 DATA.daily = {
 date: "Wednesday, Dec 9",
-asOf: "ESPN 7:46 AM CT",
+asOf: "ESPN 5:46 PM CT",
 items: [
-["out", "MAGA", "Garrett claimed nobody. Chad Ryland (Arizona, bye) is still his only kicker, and Kimani Vidal (D, out at least two weeks) still starts at 0.00 with Josh Jacobs (13.88) on the bench. Spencer Shrader (56.9% rostered) and Dominic Zvada are free agents. 99% with a win, 20% with a loss."],
-["out", "DB", "Rohan claimed Darren Waller (5.97) for Rico Dowdle, then left him on the bench: Trey McBride (Arizona, bye) still starts at tight end at 0.00."],
-["out", "QSG", "Bagwell claimed Cameron Dicker (9.91) for DeMario Douglas and still starts Brandon Aubrey (Dallas, bye). He also claimed Shedeur Sanders for Baker Mayfield and starts him (19.13) over Josh Allen (21.99). Derrick Henry is in for Samaje Perine. A Bagwell win is worth 11 points to Spencer."],
-["watch", "V3K", "Verber claimed Isiah Pacheco (IR, designated to return) for Kenny Gainwell. George Pickens (Dallas, bye) still starts and Ameer Abdullah projects 0.48; Luther Burden III (10.27) is on the bench."],
-["info", null, "Also claimed: David took the Chiefs D/ST for the Ravens', Kyle took Sione Vaki for Dylan Sampson. Phil now starts Ashton Jeanty and Kyle starts Zay Flowers. Thursday, Vikings at Patriots: Jordan Addison practiced fully Tuesday and has no ESPN tag (Patriots.com); Drake Maye didn't practice."]
+["out", "DDT", "Houston put David Montgomery on IR with a foot injury; his season could be over (NBC Sports). Darren already has Austin Ekeler (6.32) in his spot. Joe Burrow (ankle, ribs) was limited Wednesday (Bengals.com). Woody Marks, Houston's new lead back, sits on Rodrick's bench."],
+["out", "MAGA", "Still no kicker move: Chad Ryland (Arizona, bye) starts, and Kimani Vidal (D) starts at 0.00 with Josh Jacobs (13.88, now Q) on the bench. Spencer Shrader (59.5% rostered) is a free agent."],
+["out", "KRAM", "Kramer starts CeeDee Lamb (Dallas, bye) at 0.00 against Spencer, with Adonai Mitchell (8.26) on the bench. Malik Nabers is now Q too."],
+["out", "QSG", "Bagwell still starts Brandon Aubrey (Dallas, bye) with Cameron Dicker (9.91) on the bench, and Shedeur Sanders (19.09) over Josh Allen (21.99)."],
+["watch", "DB", "Rohan finally benched Trey McBride (bye) for Darren Waller, who didn't practice Wednesday (knee, SICscore). D'Andre Swift is Q as well. DB-DDT projects 115.22 to 105.38."],
+["info", null, "Rodrick added Kyle Pitts Sr. (Q, 5.50) for Sam Roush and starts him; Kyle added Cade Otton (6.13) for Chig Okonkwo. Verber started Luther Burden III over George Pickens (bye), David moved the Chiefs D/ST in. Jahmyr Gibbs didn't practice Wednesday (SICscore)."]
 ]
 };
 
