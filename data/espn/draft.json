@@ -4123,7 +4123,7 @@
   },
   "3915511": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Joe Burrow",
    "nfl": "CIN",
    "onTeamId": 10,
@@ -4189,7 +4189,7 @@
   },
   "3916433": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jakobi Meyers",
    "nfl": "JAX",
    "onTeamId": 5,
@@ -5061,7 +5061,7 @@
   },
   "4239993": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tee Higgins",
    "nfl": "CIN",
    "onTeamId": 2,
@@ -6275,7 +6275,7 @@
   },
   "4360797": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tutu Atwell",
    "nfl": "LAR",
    "onTeamId": 0,
@@ -7099,7 +7099,7 @@
   },
   "4372414": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Elijah Moore",
    "nfl": "PHI",
    "onTeamId": 0,
@@ -7121,7 +7121,7 @@
   },
   "4372780": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tommy Tremble",
    "nfl": "CAR",
    "onTeamId": 6,
@@ -7444,7 +7444,7 @@
   },
   "4426348": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jayden Daniels",
    "nfl": "WSH",
    "onTeamId": 5,
@@ -8385,7 +8385,7 @@
   },
   "4430539": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Brenton Strange",
    "nfl": "JAX",
    "onTeamId": 4,
@@ -8473,7 +8473,7 @@
   },
   "4430802": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Darnell Washington",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -11120,7 +11120,7 @@
   },
   "4698597": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Barion Brown",
    "nfl": "NO",
    "onTeamId": 0,
@@ -11290,7 +11290,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Konata Mumpfield",
    "nfl": "LAR",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 0,
@@ -11373,7 +11373,7 @@
   },
   "4722908": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Drew Ogletree",
    "nfl": "IND",
    "onTeamId": 0,
@@ -12192,7 +12192,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Dylan Sampson",
    "nfl": "CLE",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "RB",
    "weeks": {
     "1": 0,
