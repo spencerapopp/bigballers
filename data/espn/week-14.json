@@ -248,7 +248,7 @@
       "points": 0.0,
       "pos": "TE",
       "proj": 12.98,
-      "slot": "IR"
+      "slot": "TE"
      },
      {
       "acquisitionType": null,
@@ -290,7 +290,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 12.47,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -430,26 +430,12 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 6.75,
-      "slot": "FLEX"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
-      "name": "Kyle Pitts Sr.",
-      "nfl": "ATL",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4360248,
-      "points": 0.0,
-      "pos": "TE",
-      "proj": 5.5,
-      "slot": "TE"
+      "slot": "BE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 105.41439313,
+    "projected": 118.62259846,
     "teamId": 3
    },
    "week": 14,
@@ -1301,7 +1287,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Emanuel Wilson",
       "nfl": "SEA",
       "pctOwned": 0,
@@ -1770,20 +1756,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Bills D/ST",
-      "nfl": "BUF",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": -16002,
-      "points": 0.0,
-      "pos": "D/ST",
-      "proj": 9.66,
-      "slot": "D/ST"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "DK Metcalf",
       "nfl": "PIT",
       "pctOwned": 0,
@@ -1835,11 +1807,25 @@
       "pos": "QB",
       "proj": 19.81,
       "slot": "QB"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Raiders D/ST",
+      "nfl": "LV",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": -16013,
+      "points": 0.0,
+      "pos": "D/ST",
+      "proj": 10.43,
+      "slot": "D/ST"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.07022415,
+    "projected": 110.83917943,
     "teamId": 1
    },
    "week": 14,

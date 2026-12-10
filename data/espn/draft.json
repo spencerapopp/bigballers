@@ -1651,7 +1651,7 @@
    "injuryStatus": null,
    "name": "Bills D/ST",
    "nfl": "BUF",
-   "onTeamId": 1,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 9.0,
@@ -1894,7 +1894,7 @@
    "injuryStatus": null,
    "name": "Raiders D/ST",
    "nfl": "LV",
-   "onTeamId": 0,
+   "onTeamId": 1,
    "pos": "D/ST",
    "weeks": {
     "1": 21.0,
@@ -6017,7 +6017,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
-   "onTeamId": 3,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 0,
@@ -12013,7 +12013,7 @@
   },
   "4887558": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Emanuel Wilson",
    "nfl": "SEA",
    "onTeamId": 5,

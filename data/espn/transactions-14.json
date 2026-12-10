@@ -209,6 +209,27 @@
    ],
    "teamId": 13,
    "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-10T03:21:39.282000+00:00",
+   "id": "9ace17fa-32c6-4c8b-ad3e-209225f4ef23",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16013,
+     "to": 1,
+     "type": "ADD"
+    },
+    {
+     "from": 1,
+     "playerId": -16002,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 1,
+   "type": "FREEAGENT"
   }
  ],
  "week": 14
