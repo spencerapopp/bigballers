@@ -2048,7 +2048,7 @@
    "injuryStatus": null,
    "name": "Jets D/ST",
    "nfl": "NYJ",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "D/ST",
    "weeks": {
     "1": 16.0,
@@ -2225,7 +2225,7 @@
    "injuryStatus": null,
    "name": "Commanders D/ST",
    "nfl": "WSH",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 3.0,
@@ -2247,7 +2247,7 @@
    "injuryStatus": null,
    "name": "Panthers D/ST",
    "nfl": "CAR",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "D/ST",
    "weeks": {
     "1": -6.0,
@@ -2372,7 +2372,7 @@
   },
   "12483": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Matthew Stafford",
    "nfl": "LAR",
    "onTeamId": 9,
@@ -4888,7 +4888,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Devin Singletary",
    "nfl": "NYG",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 11.8,
@@ -6275,7 +6275,7 @@
   },
   "4360797": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tutu Atwell",
    "nfl": "LAR",
    "onTeamId": 0,

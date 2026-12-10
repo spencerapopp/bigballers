@@ -1041,7 +1041,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Matthew Stafford",
       "nfl": "LAR",
       "pctOwned": 0,
@@ -2106,7 +2106,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 15.48,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -2176,7 +2176,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 16.22,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2210,20 +2210,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Commanders D/ST",
-      "nfl": "WSH",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": -16028,
-      "points": 0.0,
-      "pos": "D/ST",
-      "proj": 7.7,
-      "slot": "D/ST"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Malachi Fields",
       "nfl": "NYG",
       "pctOwned": 0,
@@ -2246,20 +2232,6 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 7.48,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
-      "name": "Devin Singletary",
-      "nfl": "NYG",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4040761,
-      "points": 0.0,
-      "pos": "RB",
-      "proj": 2.0,
       "slot": "BE"
      },
      {
@@ -2289,11 +2261,39 @@
       "pos": "TE",
       "proj": 6.13,
       "slot": "TE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Panthers D/ST",
+      "nfl": "CAR",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": -16029,
+      "points": 0.0,
+      "pos": "D/ST",
+      "proj": 10.63,
+      "slot": "D/ST"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Jets D/ST",
+      "nfl": "NYJ",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": -16020,
+      "points": 0.0,
+      "pos": "D/ST",
+      "proj": 7.51,
+      "slot": "BE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 114.51445215,
+    "projected": 116.70943021,
     "teamId": 13
    },
    "week": 14,
