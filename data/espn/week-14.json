@@ -231,7 +231,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4262921,
-      "points": 0.0,
+      "points": 12.3,
       "pos": "WR",
       "proj": 16.2,
       "slot": "WR"
@@ -434,8 +434,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 106.12933098,
+    "pointsLive": 12.3,
+    "projected": 102.22995504,
     "teamId": 3
    },
    "week": 14,
@@ -649,7 +649,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429205,
-      "points": 0.0,
+      "points": 8.0,
       "pos": "WR",
       "proj": 7.99,
       "slot": "BE"
@@ -825,7 +825,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4567104,
-      "points": 0.0,
+      "points": 6.0,
       "pos": "K",
       "proj": 9.98,
       "slot": "K"
@@ -867,7 +867,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4431431,
-      "points": 0.0,
+      "points": 1.1,
       "pos": "RB",
       "proj": 3.96,
       "slot": "BE"
@@ -902,8 +902,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 109.63786953,
+    "pointsLive": 6.0,
+    "projected": 105.66074294,
     "teamId": 7
    },
    "week": 14,
@@ -991,7 +991,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4569173,
-      "points": 0.0,
+      "points": 5.5,
       "pos": "RB",
       "proj": 14.67,
       "slot": "RB"
@@ -1138,8 +1138,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 126.26424408,
+    "pointsLive": 5.5,
+    "projected": 117.09629785,
     "teamId": 9
    },
    "home": {
@@ -1279,7 +1279,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16016,
-      "points": 0.0,
+      "points": 18.0,
       "pos": "D/ST",
       "proj": 11.25,
       "slot": "D/ST"
@@ -1370,8 +1370,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 87.3370759,
+    "pointsLive": 18.0,
+    "projected": 94.08385333,
     "teamId": 5
    },
    "week": 14,
@@ -1515,7 +1515,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3042519,
-      "points": 0.0,
+      "points": 8.2,
       "pos": "RB",
       "proj": 9.69,
       "slot": "RB"
@@ -1592,8 +1592,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 103.83746586,
+    "pointsLive": 8.2,
+    "projected": 102.34639544,
     "teamId": 4
    },
    "home": {
@@ -1969,7 +1969,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4036133,
-      "points": 0.0,
+      "points": 7.8,
       "pos": "TE",
       "proj": 9.04,
       "slot": "TE"
@@ -2060,8 +2060,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 92.97096333,
+    "pointsLive": 7.8,
+    "projected": 91.73093989,
     "teamId": 2
    },
    "home": {
@@ -2367,7 +2367,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4360569,
-      "points": 0.0,
+      "points": 10.5,
       "pos": "RB",
       "proj": 9.81,
       "slot": "RB"
@@ -2423,7 +2423,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 14880,
-      "points": 0.0,
+      "points": 5.2,
       "pos": "QB",
       "proj": 19.6,
       "slot": "BE"
@@ -2500,8 +2500,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 115.25600584,
+    "pointsLive": 10.5,
+    "projected": 115.94856491,
     "teamId": 11
    },
    "home": {
@@ -2547,20 +2547,6 @@
       "pos": "RB",
       "proj": 11.55,
       "slot": "RB"
-     },
-     {
-      "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "INJURY_RESERVE",
-      "name": "David Montgomery",
-      "nfl": "HOU",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4035538,
-      "points": 0.0,
-      "pos": "RB",
-      "proj": 0.0,
-      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2658,7 +2644,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 0.0,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2729,11 +2715,25 @@
       "pos": "RB",
       "proj": 6.32,
       "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Jaylen Wright",
+      "nfl": "MIA",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4682745,
+      "points": 0.0,
+      "pos": "RB",
+      "proj": 10.7,
+      "slot": "RB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 96.91568593,
+    "projected": 107.61974741,
     "teamId": 10
    },
    "week": 14,
