@@ -35,7 +35,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Cam Skattebo",
       "nfl": "NYG",
       "pctOwned": 0,
@@ -105,7 +105,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Tommy Tremble",
       "nfl": "CAR",
       "pctOwned": 0,
@@ -133,7 +133,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "KC Concepcion",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -141,7 +141,7 @@
       "playerId": 4870653,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.49,
+      "proj": 9.83,
       "slot": "FLEX"
      },
      {
@@ -211,13 +211,13 @@
       "playerId": 4432762,
       "points": 0.0,
       "pos": "QB",
-      "proj": 19.09,
+      "proj": 19.33,
       "slot": "QB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 86.19465475,
+    "projected": 86.76793277,
     "teamId": 6
    },
    "home": {
@@ -345,7 +345,7 @@
       "playerId": 4366031,
       "points": 0.0,
       "pos": "WR",
-      "proj": 7.11,
+      "proj": 7.12,
       "slot": "BE"
      },
      {
@@ -435,7 +435,7 @@
     ],
     "points": 0.0,
     "pointsLive": 12.3,
-    "projected": 102.22995504,
+    "projected": 102.2254882,
     "teamId": 3
    },
    "week": 14,
@@ -497,7 +497,7 @@
       "playerId": 4567750,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.7,
+      "proj": 9.72,
       "slot": "WR"
      },
      {
@@ -559,7 +559,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Denzel Boston",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -567,7 +567,7 @@
       "playerId": 4832800,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.35,
+      "proj": 9.56,
       "slot": "BE"
      },
      {
@@ -600,8 +600,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Dallas Goedert",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -609,7 +609,7 @@
       "playerId": 3121023,
       "points": 0.0,
       "pos": "TE",
-      "proj": 5.96,
+      "proj": 0.0,
       "slot": "BE"
      },
      {
@@ -671,7 +671,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 131.28525949,
+    "projected": 131.31419717,
     "teamId": 8
    },
    "home": {
@@ -720,8 +720,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Quinshon Judkins",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -729,7 +729,7 @@
       "playerId": 4685702,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.87,
+      "proj": 0.0,
       "slot": "RB"
      },
      {
@@ -903,7 +903,7 @@
     ],
     "points": 0.0,
     "pointsLive": 6.0,
-    "projected": 105.66074294,
+    "projected": 91.79198036,
     "teamId": 7
    },
    "week": 14,
@@ -993,7 +993,7 @@
       "playerId": 4569173,
       "points": 5.5,
       "pos": "RB",
-      "proj": 14.67,
+      "proj": 14.7,
       "slot": "RB"
      },
      {
@@ -1013,7 +1013,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Matthew Golden",
       "nfl": "GB",
       "pctOwned": 0,
@@ -1021,7 +1021,7 @@
       "playerId": 4701936,
       "points": 0.0,
       "pos": "WR",
-      "proj": 13.98,
+      "proj": 13.99,
       "slot": "WR"
      },
      {
@@ -1139,7 +1139,7 @@
     ],
     "points": 0.0,
     "pointsLive": 5.5,
-    "projected": 117.09629785,
+    "projected": 117.11331184,
     "teamId": 9
    },
    "home": {
@@ -1169,7 +1169,7 @@
       "playerId": 4047365,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.88,
+      "proj": 13.89,
       "slot": "BE"
      },
      {
@@ -1183,7 +1183,7 @@
       "playerId": 4596448,
       "points": 0.0,
       "pos": "RB",
-      "proj": 19.07,
+      "proj": 19.08,
       "slot": "RB"
      },
      {
@@ -1217,7 +1217,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Harold Fannin Jr.",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -1225,7 +1225,7 @@
       "playerId": 5083076,
       "points": 0.0,
       "pos": "TE",
-      "proj": 8.53,
+      "proj": 8.87,
       "slot": "TE"
      },
      {
@@ -1287,7 +1287,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Emanuel Wilson",
       "nfl": "SEA",
       "pctOwned": 0,
@@ -1328,8 +1328,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "DOUBTFUL",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Kimani Vidal",
       "nfl": "LAC",
       "pctOwned": 0,
@@ -1371,7 +1371,7 @@
     ],
     "points": 0.0,
     "pointsLive": 18.0,
-    "projected": 94.08385333,
+    "projected": 94.43927185,
     "teamId": 5
    },
    "week": 14,
@@ -1411,7 +1411,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Malik Nabers",
       "nfl": "NYG",
       "pctOwned": 0,
@@ -1425,7 +1425,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Kyren Williams",
       "nfl": "LAR",
       "pctOwned": 0,
@@ -1545,7 +1545,7 @@
       "playerId": 4036378,
       "points": 0.0,
       "pos": "QB",
-      "proj": 19.16,
+      "proj": 19.21,
       "slot": "QB"
      },
      {
@@ -1587,13 +1587,13 @@
       "playerId": 4572680,
       "points": 0.0,
       "pos": "TE",
-      "proj": 6.08,
+      "proj": 6.09,
       "slot": "TE"
      }
     ],
     "points": 0.0,
     "pointsLive": 8.2,
-    "projected": 102.34639544,
+    "projected": 102.40573237,
     "teamId": 4
    },
    "home": {
@@ -1623,7 +1623,7 @@
       "playerId": 3929630,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.16,
+      "proj": 13.17,
       "slot": "RB"
      },
      {
@@ -1825,7 +1825,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.83917795,
+    "projected": 110.84342482,
     "teamId": 1
    },
    "week": 14,
@@ -1865,7 +1865,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "DeVonta Smith",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -2061,7 +2061,7 @@
     ],
     "points": 0.0,
     "pointsLive": 7.8,
-    "projected": 91.73093989,
+    "projected": 91.73010521,
     "teamId": 2
    },
    "home": {
@@ -2125,7 +2125,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Christian Watson",
       "nfl": "GB",
       "pctOwned": 0,
@@ -2133,7 +2133,7 @@
       "playerId": 4248528,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.71,
+      "proj": 11.72,
       "slot": "WR"
      },
      {
@@ -2231,7 +2231,7 @@
       "playerId": 4243331,
       "points": 0.0,
       "pos": "TE",
-      "proj": 6.13,
+      "proj": 6.14,
       "slot": "TE"
      },
      {
@@ -2245,7 +2245,7 @@
       "playerId": -16029,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 10.63,
+      "proj": 10.69,
       "slot": "D/ST"
      },
      {
@@ -2273,13 +2273,13 @@
       "playerId": 5081397,
       "points": 0.0,
       "pos": "RB",
-      "proj": 7.34,
+      "proj": 11.87,
       "slot": "BE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 116.70519487,
+    "projected": 116.79278512,
     "teamId": 13
    },
    "week": 14,
@@ -2501,7 +2501,7 @@
     ],
     "points": 0.0,
     "pointsLive": 10.5,
-    "projected": 115.94856491,
+    "projected": 115.95134089,
     "teamId": 11
    },
    "home": {
@@ -2602,7 +2602,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 8.27,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2615,7 +2615,7 @@
       "playerId": 4880281,
       "points": 0.0,
       "pos": "WR",
-      "proj": 6.06,
+      "proj": 6.05,
       "slot": "BE"
      },
      {
@@ -2629,13 +2629,13 @@
       "playerId": 4432577,
       "points": 0.0,
       "pos": "QB",
-      "proj": 22.81,
+      "proj": 22.84,
       "slot": "BE"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Ollie Gordon II",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -2672,7 +2672,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 8.43,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -2733,7 +2733,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 107.61974741,
+    "projected": 107.77696221,
     "teamId": 10
    },
    "week": 14,

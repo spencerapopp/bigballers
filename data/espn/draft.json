@@ -3667,7 +3667,7 @@
   },
   "3121023": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Dallas Goedert",
    "nfl": "PHI",
    "onTeamId": 8,
@@ -3733,7 +3733,7 @@
   },
   "3123076": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "David Njoku",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -5307,7 +5307,7 @@
   },
   "4241463": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jerry Jeudy",
    "nfl": "CLE",
    "onTeamId": 0,
@@ -5329,7 +5329,7 @@
   },
   "4241464": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Mac Jones",
    "nfl": "SF",
    "onTeamId": 0,
@@ -5372,7 +5372,7 @@
   },
   "4241478": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "DeVonta Smith",
    "nfl": "PHI",
    "onTeamId": 2,
@@ -5729,7 +5729,7 @@
   },
   "4248528": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Christian Watson",
    "nfl": "GB",
    "onTeamId": 13,
@@ -6313,7 +6313,7 @@
   },
   "4360939": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Rashod Bateman",
    "nfl": "BAL",
    "onTeamId": 0,
@@ -6469,7 +6469,7 @@
   },
   "4361409": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jahan Dotson",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -6751,7 +6751,7 @@
   },
   "4362477": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Derius Davis",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -7139,7 +7139,7 @@
   },
   "4372780": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tommy Tremble",
    "nfl": "CAR",
    "onTeamId": 6,
@@ -7948,7 +7948,7 @@
   },
   "4429022": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Kayshon Boutte",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -8383,7 +8383,7 @@
   },
   "4430191": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Skyy Moore",
    "nfl": "GB",
    "onTeamId": 0,
@@ -8472,7 +8472,7 @@
   },
   "4430737": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kyren Williams",
    "nfl": "LAR",
    "onTeamId": 4,
@@ -8494,7 +8494,7 @@
   },
   "4430802": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Darnell Washington",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -8604,7 +8604,7 @@
   },
   "4430968": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Kimani Vidal",
    "nfl": "LAC",
    "onTeamId": 5,
@@ -9762,7 +9762,7 @@
   },
   "4595348": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Malik Nabers",
    "nfl": "NYG",
    "onTeamId": 4,
@@ -10522,7 +10522,7 @@
   },
   "4685702": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Quinshon Judkins",
    "nfl": "CLE",
    "onTeamId": 7,
@@ -11063,7 +11063,7 @@
   },
   "4696981": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Cam Skattebo",
    "nfl": "NYG",
    "onTeamId": 6,
@@ -11189,7 +11189,7 @@
   },
   "4701936": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Matthew Golden",
    "nfl": "GB",
    "onTeamId": 9,
@@ -11255,7 +11255,7 @@
   },
   "4708049": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Gavin Bartholomew",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -11342,7 +11342,7 @@
   },
   "4711533": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -11561,7 +11561,7 @@
   },
   "4832800": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Denzel Boston",
    "nfl": "CLE",
    "onTeamId": 8,
@@ -11760,7 +11760,7 @@
   },
   "4870612": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Zachariah Branch",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -11782,7 +11782,7 @@
   },
   "4870653": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "KC Concepcion",
    "nfl": "CLE",
    "onTeamId": 6,
@@ -12047,7 +12047,7 @@
   },
   "4887558": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Emanuel Wilson",
    "nfl": "SEA",
    "onTeamId": 5,
@@ -12267,7 +12267,7 @@
   },
   "5081999": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "CJ Donaldson",
    "nfl": "NO",
    "onTeamId": 0,
@@ -12333,7 +12333,7 @@
   },
   "5083076": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Harold Fannin Jr.",
    "nfl": "CLE",
    "onTeamId": 5,
