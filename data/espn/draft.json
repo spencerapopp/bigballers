@@ -4196,7 +4196,7 @@
   },
   "3916433": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jakobi Meyers",
    "nfl": "JAX",
    "onTeamId": 5,
@@ -6094,7 +6094,7 @@
   },
   "4360516": {
    "adp": 170.0,
-   "injuryStatus": "INJURY_RESERVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tyrone Tracy Jr.",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -6558,7 +6558,7 @@
   },
   "4361529": {
    "adp": 170.0,
-   "injuryStatus": "INJURY_RESERVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Isiah Pacheco",
    "nfl": "DET",
    "onTeamId": 7,
@@ -7926,7 +7926,7 @@
   },
   "4429013": {
    "adp": 170.0,
-   "injuryStatus": "INJURY_RESERVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tank Bigsby",
    "nfl": "PHI",
    "onTeamId": 0,
@@ -8973,7 +8973,7 @@
   },
   "4432620": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Parker Washington",
    "nfl": "JAX",
    "onTeamId": 2,
@@ -10632,7 +10632,7 @@
   },
   "4686468": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Seth McGowan",
    "nfl": "IND",
    "onTeamId": 6,
