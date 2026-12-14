@@ -680,7 +680,7 @@ regularSeasonWeeks: 14,
 tiebreaker: "Total points for",
 tradeDeadline: "Dec 4",
 currentWeek: 13,
-updated: "Sunday, Dec 13, 2026"
+updated: "Monday, Dec 14, 2026"
 },
 teams: {
 SAP:  { name: "Saquon my Dak",              manager: "Spencer Popp", abbr: "SAP", color: "#2F6BCB",     note: "League manager" },
@@ -4027,7 +4027,7 @@ game: { week: 13, index: 0 }
 /* ---------- Injury news, Tuesday Dec 8 (paraphrased from reports; see sources) ----------
 [player, NFL team, pos, fantasy owner, ESPN tag, Week 14 role, note, source #] */
 DATA.news = {
-asOf: "Sunday, Dec 13, 5:50 PM CT",
+asOf: "Monday, Dec 14, 7:50 AM CT",
 sources: [
 ["Caleb Williams", "https://www.thefantasyfootballers.com/news/651814/caleb-williams-finger-injury-isnt-concerning/"],
 ["Brock Bowers", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/brock-bowers-ankle-limited-expected-to-play"],
@@ -4051,7 +4051,8 @@ sources: [
 ["Quinshon Judkins", "https://dawgpounddaily.com/browns-final-injury-report-dylan-sampson-s-time-is-now-with-quinshon-judkins-out-01m9kdxgt25d"],
 ["D'Andre Swift", "https://www.bleachernation.com/bears/2026/12/13/bears-dandre-swift-update/"],
 ["Josh Jacobs", "https://www.yardbarker.com/nfl/articles/final_injury_report_for_bills_packers_will_josh_jacobs_play/s1_17615_44707445"],
-["Patrick Mahomes", "https://sports.yahoo.com/nfl/articles/patrick-mahomes-offers-promising-injury-230901294.html"]
+["Patrick Mahomes", "https://sports.yahoo.com/nfl/articles/patrick-mahomes-offers-promising-injury-230901294.html"],
+["Tucker Kraft", "https://www.espn.com/nfl/story/_/id/50776745/packers-tucker-kraft-carted-knee-injury-vs-bills"]
 ],
 /* Expert and news links used in the copy (Dec 3 - Dec 8) */
 experts: [
@@ -4096,8 +4097,9 @@ injuries: [
 ["Mike Evans", "SF", "WR", "ISA", "", "Starting", "Achilles; didn't practice Wednesday (SICscore). Sun: played; tag cleared.", 18],
 ["Quinshon Judkins", "CLE", "RB", "V3K", "O", "Bench", "Concussion; self-reported symptoms after the Week 13 win over Cincinnati, missed practice, and Monken ruled him out against Atlanta (Dawg Pound Daily). Verber benched him Saturday for Isiah Pacheco. Dylan Sampson and Raheim Sanders get the carries; Sampson is on Kyle's bench (11.87).", 19],
 ["D'Andre Swift", "CHI", "RB", "DB", "O", "Bench", "Knee; limited all week and listed questionable, then expected to miss Miami per Schefter and Rapoport (Bleacher Nation). Rohan benched him for Braelon Allen (8.54); Kyle Monangai (16.49) takes over the Bears backfield. ESPN lists him out.", 20],
-["Josh Jacobs", "GB", "RB", "MAGA", "Q", "Starting", "Ankle, plus a broken right ring finger from Week 9. Questionable, but Rapoport reports he's expected to play Sunday night against Buffalo (Yardbarker). Garrett moved him into the flex (13.89) when he dropped Vidal.", 21],
-["Patrick Mahomes", "KC", "QB", "MAGA", "Q", "Starting", "Grabbed his left hamstring in the fourth quarter at Cincinnati and didn't miss a snap. Says he'll be ready next week (USA Today via Yahoo).", 22]
+["Josh Jacobs", "GB", "RB", "MAGA", "", "Starting", "Ankle, plus a broken right ring finger from Week 9. Questionable, but Rapoport reports he's expected to play Sunday night against Buffalo (Yardbarker). Garrett moved him into the flex (13.89) when he dropped Vidal. Sun: played; tag cleared.", 21],
+["Patrick Mahomes", "KC", "QB", "MAGA", "Q", "Starting", "Grabbed his left hamstring in the fourth quarter at Cincinnati and didn't miss a snap. Says he'll be ready next week (USA Today via Yahoo).", 22],
+["Tucker Kraft", "GB", "TE", "KRAM", "Q", "Starting", "Left knee. Hit by Cole Bishop late in the first quarter Sunday night, carted off and ruled out at halftime. LaFleur says no ACL and nothing that sidelines him for months, but couldn't say whether he plays again this season (ESPN). Kramer's only other tight end, Brenton Strange, sits in his IR slot with no tag on ESPN.", 23]
 ],
 alsoTagged: [
 ["TreVeyon Henderson", "V3K", "IR", "IR"],
@@ -4111,15 +4113,13 @@ alsoTagged: [
 /* Daily note: the critical flags of the day, top of the overview. Quick updates rewrite this.
    items: [level ("out" | "watch" | "info"), team key or null, text] */
 DATA.daily = {
-date: "Sunday, Dec 13",
-asOf: "ESPN 5:47 PM CT",
+date: "Monday, Dec 14",
+asOf: "ESPN 7:47 AM CT",
 items: [
-["watch", "MAGA", "Garrett added Jason Sanders (Jets) for Kimani Vidal Sunday morning and started him at kicker over Chad Ryland (bye). Josh Jacobs (Q) moved into the flex and Emanuel Wilson to running back, so both zeros are gone. Jacobs is expected to play Sunday night against Buffalo, per Rapoport (Yardbarker)."],
-["watch", "CHQ", "Rodrick added Travis Hunter (8.13, bench) and Brandon Aiyuk is off his roster. Bhayshul Tuten (Q) still starts at flex for Monday night."],
-["info", "ISA", "Jahmyr Gibbs is out. Bonifield started Breece Hall in his place."],
-["info", "DB", "Rohan dropped Darren Waller for Mike Gesicki and started him at tight end. D'Andre Swift is out, as expected."],
-["info", "LHC", "Kyle swapped Cade Otton for Kyle Pitts Sr. at tight end and started Sione Vaki at flex over Omarion Hampton. Vaki now carries a Q tag on ESPN."],
-["info", "MAGA", "Patrick Mahomes grabbed his left hamstring late at Cincinnati but didn't miss a snap, and says he'll be ready next week (USA Today via Yahoo)."]
+["watch", "KRAM", "Tucker Kraft was carted off with a left knee injury in the first quarter Sunday night. LaFleur says it isn't the ACL, but couldn't say whether he plays again this season (ESPN). Kramer's only other tight end, Brenton Strange, is parked in his IR slot with no tag on ESPN."],
+["watch", "CHQ", "Bhayshul Tuten (Q, ankle and foot) still starts at flex for Monday night against Pittsburgh. His status may not be confirmed until about 90 minutes before the 7:15 PM CT kickoff (The Fantasy Footballers)."],
+["info", "PNB", "Parker Washington is out for Monday night, his third straight missed game. He's on the bench."],
+["info", "MAGA", "Josh Jacobs played Sunday night and ESPN cleared his tag. Patrick Mahomes is still listed questionable with the hamstring."]
 ]
 };
 
