@@ -791,8 +791,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Chris Rodriguez Jr.",
      "nfl": "JAX",
-     "pctOwned": 43.7,
-     "pctStarted": 8.2,
+     "pctOwned": 43.5,
+     "pctStarted": 7.7,
      "playerId": 4362619,
      "pos": "RB",
      "slot": "BE"
@@ -815,8 +815,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Dak Prescott",
      "nfl": "DAL",
-     "pctOwned": 94.4,
-     "pctStarted": 18.4,
+     "pctOwned": 94.3,
+     "pctStarted": 18.3,
      "playerId": 2577417,
      "pos": "QB",
      "slot": "BE"
@@ -1058,7 +1058,7 @@
      "name": "Parker Washington",
      "nfl": "JAX",
      "pctOwned": 95.6,
-     "pctStarted": 14.0,
+     "pctStarted": 13.6,
      "playerId": 4432620,
      "pos": "WR",
      "slot": "BE"
@@ -1189,8 +1189,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Josh Cameron",
      "nfl": "JAX",
-     "pctOwned": 28.7,
-     "pctStarted": 6.9,
+     "pctOwned": 28.9,
+     "pctStarted": 7.1,
      "playerId": 4879194,
      "pos": "WR",
      "slot": "WR"
@@ -1300,7 +1300,7 @@
      "name": "Bears D/ST",
      "nfl": "CHI",
      "pctOwned": 83.3,
-     "pctStarted": 76.1,
+     "pctStarted": 76.0,
      "playerId": -16003,
      "pos": "D/ST",
      "slot": "D/ST"
@@ -1312,7 +1312,7 @@
      "name": "Bhayshul Tuten",
      "nfl": "JAX",
      "pctOwned": 93.7,
-     "pctStarted": 19.1,
+     "pctStarted": 19.5,
      "playerId": 4882093,
      "pos": "RB",
      "slot": "FLEX"
@@ -1446,7 +1446,7 @@
      "name": "CeeDee Lamb",
      "nfl": "DAL",
      "pctOwned": 99.9,
-     "pctStarted": 24.7,
+     "pctStarted": 24.6,
      "playerId": 4241389,
      "pos": "WR",
      "slot": "BE"
@@ -1517,8 +1517,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Brenton Strange",
      "nfl": "JAX",
-     "pctOwned": 46.1,
-     "pctStarted": 15.5,
+     "pctOwned": 46.2,
+     "pctStarted": 15.6,
      "playerId": 4430539,
      "pos": "TE",
      "slot": "IR"
@@ -1820,7 +1820,7 @@
      "name": "Jakobi Meyers",
      "nfl": "JAX",
      "pctOwned": 81.7,
-     "pctStarted": 34.2,
+     "pctStarted": 34.3,
      "playerId": 3916433,
      "pos": "WR",
      "slot": "WR"
@@ -1857,8 +1857,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Brandon Aubrey",
      "nfl": "DAL",
-     "pctOwned": 84.7,
-     "pctStarted": 34.3,
+     "pctOwned": 84.6,
+     "pctStarted": 34.2,
      "playerId": 3953687,
      "pos": "K",
      "slot": "BE"
@@ -2026,7 +2026,7 @@
      "name": "Rome Odunze",
      "nfl": "CHI",
      "pctOwned": 91.6,
-     "pctStarted": 65.8,
+     "pctStarted": 65.7,
      "playerId": 4431299,
      "pos": "WR",
      "slot": "WR"
@@ -2087,8 +2087,8 @@
      "injuryStatus": "ACTIVE",
      "name": "George Pickens",
      "nfl": "DAL",
-     "pctOwned": 98.5,
-     "pctStarted": 22.0,
+     "pctOwned": 98.4,
+     "pctStarted": 21.9,
      "playerId": 4426354,
      "pos": "WR",
      "slot": "BE"
@@ -2136,7 +2136,7 @@
      "name": "Steelers D/ST",
      "nfl": "PIT",
      "pctOwned": 85.4,
-     "pctStarted": 61.8,
+     "pctStarted": 61.6,
      "playerId": -16023,
      "pos": "D/ST",
      "slot": "D/ST"
@@ -2389,7 +2389,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Chris Boswell",
      "nfl": "PIT",
-     "pctOwned": 60.1,
+     "pctOwned": 60.2,
      "pctStarted": 48.0,
      "playerId": 17372,
      "pos": "K",
@@ -2512,7 +2512,7 @@
      "name": "Jahmyr Gibbs",
      "nfl": "DET",
      "pctOwned": 99.9,
-     "pctStarted": 45.8,
+     "pctStarted": 45.7,
      "playerId": 4429795,
      "pos": "RB",
      "slot": "BE"
@@ -2741,7 +2741,7 @@
      "injuryStatus": "ACTIVE",
      "name": "J.K. Dobbins",
      "nfl": "JAX",
-     "pctOwned": 40.4,
+     "pctOwned": 40.5,
      "pctStarted": 4.8,
      "playerId": 4241985,
      "pos": "RB",
@@ -2996,7 +2996,7 @@
      "name": "Trey McBride",
      "nfl": "ARI",
      "pctOwned": 99.8,
-     "pctStarted": 26.5,
+     "pctStarted": 26.4,
      "playerId": 4361307,
      "pos": "TE",
      "slot": "BE"
@@ -3008,7 +3008,7 @@
      "name": "Jaguars D/ST",
      "nfl": "JAX",
      "pctOwned": 71.6,
-     "pctStarted": 56.8,
+     "pctStarted": 56.6,
      "playerId": -16030,
      "pos": "D/ST",
      "slot": "D/ST"
@@ -3032,7 +3032,7 @@
      "name": "Cam Little",
      "nfl": "JAX",
      "pctOwned": 94.8,
-     "pctStarted": 91.0,
+     "pctStarted": 90.9,
      "playerId": 4686361,
      "pos": "K",
      "slot": "K"
