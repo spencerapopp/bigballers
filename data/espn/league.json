@@ -791,8 +791,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Chris Rodriguez Jr.",
      "nfl": "JAX",
-     "pctOwned": 43.9,
-     "pctStarted": 8.5,
+     "pctOwned": 43.7,
+     "pctStarted": 8.2,
      "playerId": 4362619,
      "pos": "RB",
      "slot": "BE"
@@ -804,7 +804,7 @@
      "name": "DK Metcalf",
      "nfl": "PIT",
      "pctOwned": 84.1,
-     "pctStarted": 30.1,
+     "pctStarted": 30.2,
      "playerId": 4047650,
      "pos": "WR",
      "slot": "BE"
@@ -816,7 +816,7 @@
      "name": "Dak Prescott",
      "nfl": "DAL",
      "pctOwned": 94.4,
-     "pctStarted": 18.5,
+     "pctStarted": 18.4,
      "playerId": 2577417,
      "pos": "QB",
      "slot": "BE"
@@ -828,7 +828,7 @@
      "name": "Dalton Kincaid",
      "nfl": "BUF",
      "pctOwned": 78.0,
-     "pctStarted": 36.7,
+     "pctStarted": 36.8,
      "playerId": 4385690,
      "pos": "TE",
      "slot": "BE"
@@ -1057,8 +1057,8 @@
      "injuryStatus": "OUT",
      "name": "Parker Washington",
      "nfl": "JAX",
-     "pctOwned": 95.7,
-     "pctStarted": 14.3,
+     "pctOwned": 95.6,
+     "pctStarted": 14.0,
      "playerId": 4432620,
      "pos": "WR",
      "slot": "BE"
@@ -1189,8 +1189,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Josh Cameron",
      "nfl": "JAX",
-     "pctOwned": 28.6,
-     "pctStarted": 6.8,
+     "pctOwned": 28.7,
+     "pctStarted": 6.9,
      "playerId": 4879194,
      "pos": "WR",
      "slot": "WR"
@@ -1312,7 +1312,7 @@
      "name": "Bhayshul Tuten",
      "nfl": "JAX",
      "pctOwned": 93.7,
-     "pctStarted": 18.8,
+     "pctStarted": 19.1,
      "playerId": 4882093,
      "pos": "RB",
      "slot": "FLEX"
@@ -1446,7 +1446,7 @@
      "name": "CeeDee Lamb",
      "nfl": "DAL",
      "pctOwned": 99.9,
-     "pctStarted": 24.8,
+     "pctStarted": 24.7,
      "playerId": 4241389,
      "pos": "WR",
      "slot": "BE"
@@ -1517,7 +1517,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Brenton Strange",
      "nfl": "JAX",
-     "pctOwned": 46.0,
+     "pctOwned": 46.1,
      "pctStarted": 15.5,
      "playerId": 4430539,
      "pos": "TE",
@@ -1542,7 +1542,7 @@
      "name": "Jordan Love",
      "nfl": "GB",
      "pctOwned": 87.6,
-     "pctStarted": 36.6,
+     "pctStarted": 36.7,
      "playerId": 4036378,
      "pos": "QB",
      "slot": "QB"
@@ -1574,10 +1574,10 @@
     {
      "acquisitionType": "ADD",
      "injured": false,
-     "injuryStatus": "ACTIVE",
+     "injuryStatus": "QUESTIONABLE",
      "name": "Tucker Kraft",
      "nfl": "GB",
-     "pctOwned": 85.6,
+     "pctOwned": 85.5,
      "pctStarted": 47.1,
      "playerId": 4572680,
      "pos": "TE",
@@ -1639,7 +1639,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Chad Ryland",
      "nfl": "ARI",
-     "pctOwned": 7.9,
+     "pctOwned": 7.8,
      "pctStarted": 3.2,
      "playerId": 4363538,
      "pos": "K",
@@ -1724,7 +1724,7 @@
      "name": "Josh Jacobs",
      "nfl": "GB",
      "pctOwned": 92.0,
-     "pctStarted": 58.6,
+     "pctStarted": 58.7,
      "playerId": 4047365,
      "pos": "RB",
      "slot": "FLEX"
@@ -1819,8 +1819,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Jakobi Meyers",
      "nfl": "JAX",
-     "pctOwned": 81.6,
-     "pctStarted": 34.1,
+     "pctOwned": 81.7,
+     "pctStarted": 34.2,
      "playerId": 3916433,
      "pos": "WR",
      "slot": "WR"
@@ -1857,8 +1857,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Brandon Aubrey",
      "nfl": "DAL",
-     "pctOwned": 84.8,
-     "pctStarted": 34.6,
+     "pctOwned": 84.7,
+     "pctStarted": 34.3,
      "playerId": 3953687,
      "pos": "K",
      "slot": "BE"
@@ -2088,7 +2088,7 @@
      "name": "George Pickens",
      "nfl": "DAL",
      "pctOwned": 98.5,
-     "pctStarted": 22.1,
+     "pctStarted": 22.0,
      "playerId": 4426354,
      "pos": "WR",
      "slot": "BE"
@@ -2196,7 +2196,7 @@
      "name": "Ameer Abdullah",
      "nfl": "JAX",
      "pctOwned": 9.8,
-     "pctStarted": 3.0,
+     "pctStarted": 2.9,
      "playerId": 2576336,
      "pos": "RB",
      "slot": "RB"
@@ -2680,7 +2680,7 @@
      "name": "Mike Evans",
      "nfl": "SF",
      "pctOwned": 93.5,
-     "pctStarted": 63.0,
+     "pctStarted": 62.9,
      "playerId": 16737,
      "pos": "WR",
      "slot": "WR"
@@ -2742,7 +2742,7 @@
      "name": "J.K. Dobbins",
      "nfl": "JAX",
      "pctOwned": 40.4,
-     "pctStarted": 4.7,
+     "pctStarted": 4.8,
      "playerId": 4241985,
      "pos": "RB",
      "slot": "BE"
@@ -2765,8 +2765,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Khalil Shakir",
      "nfl": "BUF",
-     "pctOwned": 70.9,
-     "pctStarted": 29.3,
+     "pctOwned": 71.0,
+     "pctStarted": 29.4,
      "playerId": 4373678,
      "pos": "WR",
      "slot": "BE"
@@ -2972,7 +2972,7 @@
      "name": "Javonte Williams",
      "nfl": "DAL",
      "pctOwned": 98.8,
-     "pctStarted": 20.8,
+     "pctStarted": 20.7,
      "playerId": 4361579,
      "pos": "RB",
      "slot": "BE"
@@ -2996,7 +2996,7 @@
      "name": "Trey McBride",
      "nfl": "ARI",
      "pctOwned": 99.8,
-     "pctStarted": 26.6,
+     "pctStarted": 26.5,
      "playerId": 4361307,
      "pos": "TE",
      "slot": "BE"
@@ -3104,7 +3104,7 @@
      "name": "Tetairoa McMillan",
      "nfl": "CAR",
      "pctOwned": 98.1,
-     "pctStarted": 87.7,
+     "pctStarted": 87.8,
      "playerId": 4685472,
      "pos": "WR",
      "slot": "WR"
