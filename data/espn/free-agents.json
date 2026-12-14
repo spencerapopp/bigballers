@@ -602,8 +602,8 @@
   },
   {
    "acquisitionType": null,
-   "injured": false,
-   "injuryStatus": "ACTIVE",
+   "injured": true,
+   "injuryStatus": "OUT",
    "name": "MarShawn Lloyd",
    "nfl": "GB",
    "pctOwned": 20.6,
