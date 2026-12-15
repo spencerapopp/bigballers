@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "games": [
   {
    "away": {
@@ -215,9 +215,9 @@
       "slot": "QB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 98.25,
-    "projected": 98.25,
+    "points": 98.25,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 6
    },
    "home": {
@@ -281,13 +281,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Bhayshul Tuten",
       "nfl": "JAX",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4882093,
-      "points": 0.0,
+      "points": 13.9,
       "pos": "RB",
       "proj": 11.36,
       "slot": "FLEX"
@@ -315,7 +315,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4569987,
-      "points": 0.0,
+      "points": 7.9,
       "pos": "RB",
       "proj": 11.7,
       "slot": "RB"
@@ -427,19 +427,19 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685415,
-      "points": 0.0,
+      "points": 9.5,
       "pos": "WR",
       "proj": 8.13,
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 96.9,
-    "projected": 119.95747414,
+    "points": 118.7,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 3
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -579,7 +579,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 17372,
-      "points": 0.0,
+      "points": 11.0,
       "pos": "K",
       "proj": 8.69,
       "slot": "K"
@@ -669,9 +669,9 @@
       "slot": "D/ST"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 112.05,
-    "projected": 120.74181312,
+    "points": 123.05,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 8
    },
    "home": {
@@ -797,7 +797,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16023,
-      "points": 0.0,
+      "points": 7.0,
       "pos": "D/ST",
       "proj": 10.19,
       "slot": "D/ST"
@@ -901,13 +901,13 @@
       "slot": "RB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 121.1,
-    "projected": 133.46554889,
+    "points": 128.1,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 7
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -1137,9 +1137,9 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 117.5,
-    "projected": 117.5,
+    "points": 117.5,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 9
    },
    "home": {
@@ -1237,7 +1237,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3916433,
-      "points": 0.0,
+      "points": 19.3,
       "pos": "WR",
       "proj": 10.27,
       "slot": "WR"
@@ -1369,13 +1369,13 @@
       "slot": "K"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 116.65,
-    "projected": 126.92290169,
+    "points": 135.95,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 5
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -1529,7 +1529,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4430539,
-      "points": 0.0,
+      "points": 0.5,
       "pos": "TE",
       "proj": 5.86,
       "slot": "IR"
@@ -1591,9 +1591,9 @@
       "slot": "TE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 120.7,
-    "projected": 120.7,
+    "points": 120.7,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 4
    },
    "home": {
@@ -1740,8 +1740,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Chris Rodriguez Jr.",
       "nfl": "JAX",
       "pctOwned": 0,
@@ -1761,7 +1761,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4047650,
-      "points": 0.0,
+      "points": 10.6,
       "pos": "WR",
       "proj": 8.11,
       "slot": "BE"
@@ -1823,13 +1823,13 @@
       "slot": "D/ST"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 96.35,
-    "projected": 96.35,
+    "points": 96.35,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 1
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -2011,7 +2011,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4879194,
-      "points": 0.0,
+      "points": 7.4,
       "pos": "WR",
       "proj": 7.83,
       "slot": "WR"
@@ -2059,9 +2059,9 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 108.15,
-    "projected": 115.98453002,
+    "points": 115.55,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 2
    },
    "home": {
@@ -2139,13 +2139,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Trevor Lawrence",
       "nfl": "JAX",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4360310,
-      "points": 0.0,
+      "points": 11.45,
       "pos": "QB",
       "proj": 18.39,
       "slot": "QB"
@@ -2277,13 +2277,13 @@
       "slot": "TE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 95.4,
-    "projected": 113.785809,
+    "points": 106.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 13
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -2437,7 +2437,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16030,
-      "points": 0.0,
+      "points": 15.0,
       "pos": "D/ST",
       "proj": 11.09,
       "slot": "D/ST"
@@ -2451,7 +2451,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4686361,
-      "points": 0.0,
+      "points": 9.0,
       "pos": "K",
       "proj": 10.35,
       "slot": "K"
@@ -2499,9 +2499,9 @@
       "slot": "TE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 96.2,
-    "projected": 117.63642223,
+    "points": 120.2,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 11
    },
    "home": {
@@ -2655,7 +2655,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4241985,
-      "points": 0.0,
+      "points": 10.7,
       "pos": "RB",
       "proj": 3.35,
       "slot": "BE"
@@ -2731,13 +2731,13 @@
       "slot": "RB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 103.25,
-    "projected": 103.25,
+    "points": 103.25,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 10
    },
    "week": 14,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   }
  ],
  "week": 14

@@ -63,11 +63,11 @@
   {
    "acquisitionType": null,
    "injured": false,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Rico Dowdle",
    "nfl": "PIT",
-   "pctOwned": 57.3,
-   "pctStarted": 9.6,
+   "pctOwned": 57.4,
+   "pctStarted": 9.7,
    "playerId": 4038815,
    "pos": "RB",
    "slot": null
@@ -91,7 +91,7 @@
    "name": "Courtland Sutton",
    "nfl": "DEN",
    "pctOwned": 53.1,
-   "pctStarted": 9.7,
+   "pctStarted": 9.8,
    "playerId": 3128429,
    "pos": "WR",
    "slot": null
@@ -139,7 +139,7 @@
    "name": "Pat Bryant",
    "nfl": "DEN",
    "pctOwned": 42.7,
-   "pctStarted": 15.8,
+   "pctStarted": 15.9,
    "playerId": 4600981,
    "pos": "WR",
    "slot": null
@@ -187,7 +187,7 @@
    "name": "Dominic Zvada",
    "nfl": "NYG",
    "pctOwned": 39.6,
-   "pctStarted": 31.0,
+   "pctStarted": 30.9,
    "playerId": 5082424,
    "pos": "K",
    "slot": null
@@ -343,7 +343,7 @@
    "name": "Michael Pittman Jr.",
    "nfl": "PIT",
    "pctOwned": 30.3,
-   "pctStarted": 2.0,
+   "pctStarted": 2.1,
    "playerId": 4035687,
    "pos": "WR",
    "slot": null
@@ -378,7 +378,7 @@
    "injuryStatus": "ACTIVE",
    "name": "J.J. McCarthy",
    "nfl": "NYG",
-   "pctOwned": 27.4,
+   "pctOwned": 27.3,
    "pctStarted": 8.1,
    "playerId": 4433970,
    "pos": "QB",
@@ -475,7 +475,7 @@
    "name": "Devin Singletary",
    "nfl": "NYG",
    "pctOwned": 24.0,
-   "pctStarted": 4.0,
+   "pctStarted": 3.9,
    "playerId": 4040761,
    "pos": "RB",
    "slot": null
@@ -487,7 +487,7 @@
    "name": "Jalen Hurts",
    "nfl": "PHI",
    "pctOwned": 23.7,
-   "pctStarted": 9.1,
+   "pctStarted": 9.2,
    "playerId": 4040715,
    "pos": "QB",
    "slot": null
@@ -510,7 +510,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Evan McPherson",
    "nfl": "CIN",
-   "pctOwned": 23.4,
+   "pctOwned": 23.3,
    "pctStarted": 18.9,
    "playerId": 4360234,
    "pos": "K",
@@ -570,7 +570,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Matt Gay",
    "nfl": "LV",
-   "pctOwned": 21.3,
+   "pctOwned": 21.2,
    "pctStarted": 12.7,
    "playerId": 4249087,
    "pos": "K",
@@ -616,24 +616,24 @@
    "acquisitionType": null,
    "injured": false,
    "injuryStatus": "ACTIVE",
-   "name": "Kyler Murray",
-   "nfl": "MIN",
+   "name": "Quentin Johnston",
+   "nfl": "LAC",
    "pctOwned": 19.8,
-   "pctStarted": 2.0,
-   "playerId": 3917315,
-   "pos": "QB",
+   "pctStarted": 2.1,
+   "playerId": 4429025,
+   "pos": "WR",
    "slot": null
   },
   {
    "acquisitionType": null,
    "injured": false,
    "injuryStatus": "ACTIVE",
-   "name": "Quentin Johnston",
-   "nfl": "LAC",
+   "name": "Kyler Murray",
+   "nfl": "MIN",
    "pctOwned": 19.8,
    "pctStarted": 2.0,
-   "playerId": 4429025,
-   "pos": "WR",
+   "playerId": 3917315,
+   "pos": "QB",
    "slot": null
   },
   {
@@ -690,7 +690,7 @@
    "injuryStatus": "INJURY_RESERVE",
    "name": "Jayden Reed",
    "nfl": "GB",
-   "pctOwned": 15.7,
+   "pctOwned": 15.6,
    "pctStarted": 0.2,
    "playerId": 4362249,
    "pos": "WR",
@@ -721,5 +721,5 @@
    "slot": null
   }
  ],
- "week": 14
+ "week": 15
 }
