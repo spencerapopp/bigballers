@@ -2865,7 +2865,7 @@
   },
   "2576925": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Darren Waller",
    "nfl": "CAR",
    "onTeamId": 0,
@@ -3630,7 +3630,7 @@
   },
   "3116165": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Chris Godwin Jr.",
    "nfl": "TB",
    "onTeamId": 0,
@@ -3768,7 +3768,7 @@
   },
   "3121023": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "DOUBTFUL",
    "name": "Dallas Goedert",
    "nfl": "PHI",
    "onTeamId": 8,
@@ -4067,7 +4067,7 @@
   },
   "3676833": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "KaVontae Turpin",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -5705,7 +5705,7 @@
   },
   "4242355": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jake Ferguson",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -6146,7 +6146,7 @@
   },
   "4259545": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "D'Andre Swift",
    "nfl": "CHI",
    "onTeamId": 11,
@@ -6574,7 +6574,7 @@
   },
   "4360939": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Rashod Bateman",
    "nfl": "BAL",
    "onTeamId": 0,
@@ -7072,7 +7072,7 @@
   },
   "4362619": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Rodriguez Jr.",
    "nfl": "JAX",
    "onTeamId": 1,
@@ -8032,7 +8032,7 @@
   },
   "4427728": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Bam Knight",
    "nfl": "ARI",
    "onTeamId": 0,
@@ -8224,7 +8224,7 @@
   },
   "4429022": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Kayshon Boutte",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -8567,7 +8567,7 @@
   },
   "4429795": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jahmyr Gibbs",
    "nfl": "DET",
    "onTeamId": 9,
@@ -8677,7 +8677,7 @@
   },
   "4430656": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Myles Price",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -8700,7 +8700,7 @@
   },
   "4430681": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jared Wayne",
    "nfl": "MIA",
    "onTeamId": 0,
@@ -8884,7 +8884,7 @@
   },
   "4430968": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "DOUBTFUL",
    "name": "Kimani Vidal",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -9268,7 +9268,7 @@
   },
   "4432620": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Parker Washington",
    "nfl": "JAX",
    "onTeamId": 2,
@@ -10855,7 +10855,7 @@
   },
   "4685702": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Quinshon Judkins",
    "nfl": "CLE",
    "onTeamId": 7,
@@ -10970,7 +10970,7 @@
   },
   "4686468": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Seth McGowan",
    "nfl": "IND",
    "onTeamId": 6,
@@ -11016,7 +11016,7 @@
   },
   "4686612": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tre' Harris",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -11731,7 +11731,7 @@
   },
   "4711533": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "DOUBTFUL",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -12626,7 +12626,7 @@
   },
   "5081432": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Antonio Williams",
    "nfl": "WSH",
    "onTeamId": 0,

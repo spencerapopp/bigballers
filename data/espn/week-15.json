@@ -69,8 +69,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "D'Andre Swift",
       "nfl": "CHI",
       "pctOwned": 0,
@@ -224,7 +224,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 108.41583052,
+    "projected": 121.06282019,
     "teamId": 11
    },
    "week": 15,
@@ -495,8 +495,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Quinshon Judkins",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -1015,7 +1015,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 18.91,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -1071,7 +1071,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 2.26,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1085,7 +1085,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 6.77,
-      "slot": "D/ST"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1099,7 +1099,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 12.14,
-      "slot": "BE"
+      "slot": "D/ST"
      },
      {
       "acquisitionType": null,
@@ -1132,7 +1132,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 104.48532675,
+    "projected": 126.5020905,
     "teamId": 13
    },
    "week": 15,
@@ -1304,8 +1304,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "DOUBTFUL",
       "name": "Dallas Goedert",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -1730,8 +1730,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "DOUBTFUL",
       "name": "Ollie Gordon II",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -1840,8 +1840,8 @@
     "players": [
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Jahmyr Gibbs",
       "nfl": "DET",
       "pctOwned": 0,
@@ -2212,8 +2212,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "ACTIVE",
       "name": "Chris Rodriguez Jr.",
       "nfl": "JAX",
       "pctOwned": 0,
@@ -2448,8 +2448,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Seth McGowan",
       "nfl": "IND",
       "pctOwned": 0,
@@ -2596,8 +2596,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Parker Washington",
       "nfl": "JAX",
       "pctOwned": 0,
