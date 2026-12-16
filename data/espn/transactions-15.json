@@ -167,6 +167,99 @@
    ],
    "teamId": 13,
    "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-16T15:29:51.614000+00:00",
+   "id": "2ba86d89-e19a-4ef3-a669-aee3c1de328b",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4601080,
+     "to": 7,
+     "type": "ADD"
+    },
+    {
+     "from": 7,
+     "playerId": 2576336,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 7,
+   "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-16T15:31:14.170000+00:00",
+   "id": "19b06e1a-2655-4c34-9ae8-7d9d7270b4e2",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4568024,
+     "to": 7,
+     "type": "ADD"
+    },
+    {
+     "from": 7,
+     "playerId": 4431431,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 7,
+   "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-16T17:02:59.536000+00:00",
+   "id": "abc78f0e-27a7-400b-becc-4e8e3000e6bb",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4429025,
+     "to": 3,
+     "type": "ADD"
+    }
+   ],
+   "teamId": 3,
+   "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-16T17:04:09.031000+00:00",
+   "id": "1345c39d-cc1b-4c37-8c96-b2aefb709674",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16028,
+     "to": 3,
+     "type": "ADD"
+    }
+   ],
+   "teamId": 3,
+   "type": "FREEAGENT"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-16T18:25:47.092000+00:00",
+   "id": "6a9e30ab-7c47-4bd2-80eb-9e9498e1be67",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 16339,
+     "to": 13,
+     "type": "ADD"
+    },
+    {
+     "from": 13,
+     "playerId": 4372016,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 13,
+   "type": "FREEAGENT"
   }
  ],
  "week": 15

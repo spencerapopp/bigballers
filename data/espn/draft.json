@@ -2250,7 +2250,7 @@
    "injuryStatus": null,
    "name": "Commanders D/ST",
    "nfl": "WSH",
-   "onTeamId": 0,
+   "onTeamId": 3,
    "pos": "D/ST",
    "weeks": {
     "1": 3.0,
@@ -2631,7 +2631,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Brandon McManus",
    "nfl": "LAR",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "K",
    "weeks": {
     "10": 11.0,
@@ -2826,7 +2826,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Ameer Abdullah",
    "nfl": "JAX",
-   "onTeamId": 7,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 3.7,
@@ -3630,7 +3630,7 @@
   },
   "3116165": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Godwin Jr.",
    "nfl": "TB",
    "onTeamId": 0,
@@ -4815,7 +4815,7 @@
   },
   "4036133": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "T.J. Hockenson",
    "nfl": "MIN",
    "onTeamId": 2,
@@ -7190,7 +7190,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Tank Dell",
    "nfl": "HOU",
-   "onTeamId": 3,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 0,
@@ -7349,7 +7349,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Jaylen Waddle",
    "nfl": "DEN",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 0.7,
@@ -8273,7 +8273,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Quentin Johnston",
    "nfl": "LAC",
-   "onTeamId": 0,
+   "onTeamId": 3,
    "pos": "WR",
    "weeks": {
     "1": 2.7,
@@ -9018,7 +9018,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Corey Kiner",
    "nfl": "NE",
-   "onTeamId": 7,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 1.1,
@@ -10132,7 +10132,7 @@
   },
   "4596448": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Bucky Irving",
    "nfl": "TB",
    "onTeamId": 5,
@@ -10268,7 +10268,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Raheim Sanders",
    "nfl": "CLE",
-   "onTeamId": 0,
+   "onTeamId": 7,
    "pos": "RB",
    "weeks": {
     "1": 4.1,
@@ -11731,7 +11731,7 @@
   },
   "4711533": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
    "onTeamId": 10,

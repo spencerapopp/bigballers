@@ -224,7 +224,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 121.24699698,
+    "projected": 121.24686591,
     "teamId": 11
    },
    "week": 15,
@@ -349,20 +349,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Tank Dell",
-      "nfl": "HOU",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4366031,
-      "points": 0.0,
-      "pos": "WR",
-      "proj": 4.93,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Bears D/ST",
       "nfl": "CHI",
       "pctOwned": 0,
@@ -371,7 +357,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 7.79,
-      "slot": "D/ST"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -442,11 +428,39 @@
       "pos": "WR",
       "proj": 6.62,
       "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Quentin Johnston",
+      "nfl": "LAC",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4429025,
+      "points": 0.0,
+      "pos": "WR",
+      "proj": 6.87,
+      "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Commanders D/ST",
+      "nfl": "WSH",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": -16028,
+      "points": 0.0,
+      "pos": "D/ST",
+      "proj": 11.31,
+      "slot": "D/ST"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 117.94460501,
+    "projected": 121.47280285,
     "teamId": 3
    },
    "home": {
@@ -462,7 +476,7 @@
       "playerId": 4430878,
       "points": 0.0,
       "pos": "WR",
-      "proj": 17.88,
+      "proj": 17.9,
       "slot": "WR"
      },
      {
@@ -505,7 +519,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 13.44,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -547,7 +561,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 10.01,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -617,7 +631,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 11.32,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -637,34 +651,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Corey Kiner",
-      "nfl": "NE",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4431431,
-      "points": 0.0,
-      "pos": "RB",
-      "proj": 2.51,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
-      "name": "Ameer Abdullah",
-      "nfl": "JAX",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 2576336,
-      "points": 0.0,
-      "pos": "RB",
-      "proj": 0.03,
-      "slot": "RB"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Isiah Pacheco",
       "nfl": "DET",
       "pctOwned": 0,
@@ -673,12 +659,40 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 1.69,
+      "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Raheim Sanders",
+      "nfl": "CLE",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4601080,
+      "points": 0.0,
+      "pos": "RB",
+      "proj": 1.19,
+      "slot": "BE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Josh Williams",
+      "nfl": "TB",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4568024,
+      "points": 0.0,
+      "pos": "RB",
+      "proj": 5.9,
       "slot": "RB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 96.90068938,
+    "projected": 115.85693451,
     "teamId": 7
    },
    "week": 15,
@@ -718,7 +732,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Bucky Irving",
       "nfl": "TB",
       "pctOwned": 0,
@@ -726,7 +740,7 @@
       "playerId": 4596448,
       "points": 0.0,
       "pos": "RB",
-      "proj": 20.79,
+      "proj": 0.0,
       "slot": "RB"
      },
      {
@@ -838,7 +852,7 @@
       "playerId": 4887558,
       "points": 0.0,
       "pos": "RB",
-      "proj": 7.21,
+      "proj": 7.22,
       "slot": "BE"
      },
      {
@@ -880,7 +894,7 @@
       "playerId": 5220680,
       "points": 0.0,
       "pos": "WR",
-      "proj": 7.88,
+      "proj": 7.87,
       "slot": "BE"
      },
      {
@@ -914,7 +928,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 125.99371159,
+    "projected": 105.20793973,
     "teamId": 5
    },
    "home": {
@@ -960,20 +974,6 @@
       "pos": "WR",
       "proj": 10.92,
       "slot": "WR"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
-      "name": "Jaylen Waddle",
-      "nfl": "DEN",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4372016,
-      "points": 0.0,
-      "pos": "WR",
-      "proj": 7.6,
-      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1029,7 +1029,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 10.23,
-      "slot": "K"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1098,7 +1098,7 @@
       "playerId": 4430871,
       "points": 0.0,
       "pos": "RB",
-      "proj": 3.46,
+      "proj": 13.85,
       "slot": "BE"
      },
      {
@@ -1126,13 +1126,27 @@
       "playerId": 4243331,
       "points": 0.0,
       "pos": "TE",
-      "proj": 7.46,
+      "proj": 7.45,
       "slot": "TE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Brandon McManus",
+      "nfl": "LAR",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 16339,
+      "points": 0.0,
+      "pos": "K",
+      "proj": 9.29,
+      "slot": "K"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 131.5182768,
+    "projected": 130.56114853,
     "teamId": 13
    },
    "week": 15,
@@ -1201,7 +1215,7 @@
       "playerId": 4567750,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.92,
+      "proj": 9.9,
       "slot": "WR"
      },
      {
@@ -1257,7 +1271,7 @@
       "playerId": 4426385,
       "points": 0.0,
       "pos": "RB",
-      "proj": 19.17,
+      "proj": 19.18,
       "slot": "BE"
      },
      {
@@ -1375,7 +1389,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 137.99308704,
+    "projected": 137.97366662,
     "teamId": 8
    },
    "week": 15,
@@ -1577,7 +1591,7 @@
       "playerId": -16021,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 8.44,
+      "proj": 7.99,
       "slot": "D/ST"
      },
      {
@@ -1597,7 +1611,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 117.86907231,
+    "projected": 117.41495851,
     "teamId": 4
    },
    "home": {
@@ -1731,7 +1745,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "DOUBTFUL",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Ollie Gordon II",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -1829,7 +1843,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.3665836,
+    "projected": 103.36663014,
     "teamId": 10
    },
    "week": 15,
@@ -2059,7 +2073,7 @@
       "playerId": 4576297,
       "points": 0.0,
       "pos": "TE",
-      "proj": 7.02,
+      "proj": 7.03,
       "slot": "BE"
      }
     ],
@@ -2297,7 +2311,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 109.5015302,
+    "projected": 109.50114905,
     "teamId": 1
    },
    "week": 15,
@@ -2519,7 +2533,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 102.8795036,
+    "projected": 102.87950428,
     "teamId": 6
    },
    "home": {
@@ -2563,7 +2577,7 @@
       "playerId": 4241478,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.22,
+      "proj": 11.23,
       "slot": "WR"
      },
      {
@@ -2653,7 +2667,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "T.J. Hockenson",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -2717,7 +2731,7 @@
       "playerId": 3912547,
       "points": 0.0,
       "pos": "QB",
-      "proj": 18.32,
+      "proj": 18.37,
       "slot": "QB"
      },
      {
@@ -2751,7 +2765,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.62277425,
+    "projected": 103.67479562,
     "teamId": 2
    },
    "week": 15,
