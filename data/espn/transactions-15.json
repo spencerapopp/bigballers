@@ -1,4 +1,26 @@
 {
- "transactions": [],
+ "transactions": [
+  {
+   "bid": 0,
+   "date": "2026-12-15T21:45:51.543000+00:00",
+   "id": "b6645f1a-2b51-4144-9c56-c49f41abe333",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4608686,
+     "to": 0,
+     "type": "LINEUP"
+    },
+    {
+     "from": 0,
+     "playerId": 3126486,
+     "to": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "teamId": 11,
+   "type": "FUTURE_ROSTER"
+  }
+ ],
  "week": 15
 }

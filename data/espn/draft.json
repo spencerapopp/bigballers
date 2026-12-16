@@ -3768,7 +3768,7 @@
   },
   "3121023": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Dallas Goedert",
    "nfl": "PHI",
    "onTeamId": 8,
@@ -4614,7 +4614,7 @@
   },
   "4032473": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Rashid Shaheed",
    "nfl": "SEA",
    "onTeamId": 0,
@@ -6146,7 +6146,7 @@
   },
   "4259545": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "D'Andre Swift",
    "nfl": "CHI",
    "onTeamId": 11,
@@ -8702,7 +8702,7 @@
    "adp": 170.0,
    "injuryStatus": "QUESTIONABLE",
    "name": "Jared Wayne",
-   "nfl": "MIA",
+   "nfl": "FA",
    "onTeamId": 0,
    "pos": "WR",
    "weeks": {
@@ -11108,7 +11108,7 @@
   },
   "4688552": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Keleki Latu",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -11641,7 +11641,7 @@
   },
   "4708049": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Gavin Bartholomew",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -11754,7 +11754,7 @@
   },
   "4715355": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Darius Cooper",
    "nfl": "PHI",
    "onTeamId": 0,

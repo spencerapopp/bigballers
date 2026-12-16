@@ -70,7 +70,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "D'Andre Swift",
       "nfl": "CHI",
       "pctOwned": 0,
@@ -713,7 +713,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 16.21,
-      "slot": "FLEX"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -727,7 +727,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 20.79,
-      "slot": "RB"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -825,7 +825,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 8.35,
-      "slot": "D/ST"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -867,7 +867,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 13.61,
-      "slot": "BE"
+      "slot": "D/ST"
      },
      {
       "acquisitionType": null,
@@ -914,7 +914,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 119.22543963,
+    "projected": 124.48522964,
     "teamId": 5
    },
    "home": {
@@ -1305,7 +1305,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "DOUBTFUL",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Dallas Goedert",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -1850,7 +1850,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 20.24,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -1906,7 +1906,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 10.38,
-      "slot": "FLEX"
+      "slot": "WR"
      },
      {
       "acquisitionType": null,
@@ -1920,7 +1920,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 11.62,
-      "slot": "RB"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -1934,7 +1934,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 12.21,
-      "slot": "WR"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1962,7 +1962,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 19.36,
-      "slot": "BE"
+      "slot": "QB"
      },
      {
       "acquisitionType": null,
@@ -1990,7 +1990,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 20.26,
-      "slot": "QB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2065,7 +2065,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.75928146,
+    "projected": 117.88454338,
     "teamId": 9
    },
    "home": {
@@ -2138,7 +2138,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 20.06,
-      "slot": "BE"
+      "slot": "QB"
      },
      {
       "acquisitionType": null,
@@ -2278,7 +2278,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 11.59,
-      "slot": "QB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2297,7 +2297,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 101.03469476,
+    "projected": 109.5015302,
     "teamId": 1
    },
    "week": 15,
@@ -2318,7 +2318,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 24.62,
-      "slot": "BE"
+      "slot": "QB"
      },
      {
       "acquisitionType": null,
@@ -2374,7 +2374,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 8.97,
-      "slot": "BE"
+      "slot": "K"
      },
      {
       "acquisitionType": null,
@@ -2500,7 +2500,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 8.51,
-      "slot": "K"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2514,12 +2514,12 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 19.0,
-      "slot": "QB"
+      "slot": "BE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 96.80192917,
+    "projected": 102.8795036,
     "teamId": 6
    },
    "home": {
