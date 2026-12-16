@@ -2273,7 +2273,7 @@
    "injuryStatus": null,
    "name": "Panthers D/ST",
    "nfl": "CAR",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": -6.0,
@@ -3610,7 +3610,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Mike Gesicki",
    "nfl": "CIN",
-   "onTeamId": 11,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 16.3,
@@ -4910,7 +4910,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Rico Dowdle",
    "nfl": "PIT",
-   "onTeamId": 0,
+   "onTeamId": 5,
    "pos": "RB",
    "weeks": {
     "1": 3.1,
@@ -5884,7 +5884,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Cade Otton",
    "nfl": "TB",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "TE",
    "weeks": {
     "1": 4.1,
@@ -6283,7 +6283,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 0,
@@ -7167,7 +7167,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Chad Ryland",
    "nfl": "ARI",
-   "onTeamId": 5,
+   "onTeamId": 0,
    "pos": "K",
    "weeks": {
     "1": 15.0,
@@ -8319,7 +8319,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Anthony Richardson Sr.",
    "nfl": "IND",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "QB",
    "weeks": {
     "1": 0,
@@ -8841,7 +8841,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Sean Tucker",
    "nfl": "TB",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "RB",
    "weeks": {
     "1": 0,
@@ -9777,7 +9777,7 @@
    "injuryStatus": "INJURY_RESERVE",
    "name": "Wan'Dale Robinson",
    "nfl": "TEN",
-   "onTeamId": 5,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 6.3,
@@ -10245,7 +10245,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Pat Bryant",
    "nfl": "DEN",
-   "onTeamId": 0,
+   "onTeamId": 11,
    "pos": "WR",
    "weeks": {
     "1": 6.2,
@@ -11711,7 +11711,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Konata Mumpfield",
    "nfl": "LAR",
-   "onTeamId": 0,
+   "onTeamId": 5,
    "pos": "WR",
    "weeks": {
     "1": 0,
@@ -12560,7 +12560,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Sione Vaki",
    "nfl": "DET",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 2.3,
@@ -12917,7 +12917,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Ted Hurst III",
    "nfl": "TB",
-   "onTeamId": 0,
+   "onTeamId": 5,
    "pos": "WR",
    "weeks": {
     "1": 5.1,
