@@ -2708,7 +2708,7 @@
   },
   "17372": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Chris Boswell",
    "nfl": "PIT",
    "onTeamId": 8,
@@ -3837,7 +3837,7 @@
   },
   "3123076": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "David Njoku",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -4250,7 +4250,7 @@
   },
   "3916148": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tony Pollard",
    "nfl": "TEN",
    "onTeamId": 1,
@@ -5068,7 +5068,7 @@
   },
   "4047365": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Josh Jacobs",
    "nfl": "GB",
    "onTeamId": 5,
@@ -5399,7 +5399,7 @@
   },
   "4241389": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "CeeDee Lamb",
    "nfl": "DAL",
    "onTeamId": 4,
@@ -5507,7 +5507,7 @@
   },
   "4241464": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Mac Jones",
    "nfl": "SF",
    "onTeamId": 0,
@@ -6280,7 +6280,7 @@
   },
   "4360248": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -6574,7 +6574,7 @@
   },
   "4360939": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Rashod Bateman",
    "nfl": "BAL",
    "onTeamId": 0,
@@ -6643,7 +6643,7 @@
   },
   "4361088": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Colson Yankoff",
    "nfl": "WSH",
    "onTeamId": 0,
@@ -6873,7 +6873,7 @@
   },
   "4361579": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Javonte Williams",
    "nfl": "DAL",
    "onTeamId": 11,
@@ -7187,7 +7187,7 @@
   },
   "4366031": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tank Dell",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -7233,7 +7233,7 @@
   },
   "4367209": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Greg Dulcich",
    "nfl": "MIA",
    "onTeamId": 0,
@@ -7564,7 +7564,7 @@
   },
   "4382466": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jalen Nailor",
    "nfl": "LV",
    "onTeamId": 0,
@@ -7995,7 +7995,7 @@
   },
   "4427278": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Xavier Gipson",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -8224,7 +8224,7 @@
   },
   "4429022": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kayshon Boutte",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -8500,7 +8500,7 @@
   },
   "4429615": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Zay Flowers",
    "nfl": "BAL",
    "onTeamId": 13,
@@ -8723,7 +8723,7 @@
   },
   "4430737": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Kyren Williams",
    "nfl": "LAR",
    "onTeamId": 4,
@@ -8884,7 +8884,7 @@
   },
   "4430968": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Kimani Vidal",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -9291,7 +9291,7 @@
   },
   "4432665": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Brock Bowers",
    "nfl": "LV",
    "onTeamId": 3,
@@ -9956,7 +9956,7 @@
   },
   "4572680": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Tucker Kraft",
    "nfl": "GB",
    "onTeamId": 4,
@@ -10178,7 +10178,7 @@
   },
   "4597500": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Adonai Mitchell",
    "nfl": "NYJ",
    "onTeamId": 4,
@@ -10947,7 +10947,7 @@
   },
   "4686422": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Xavier Hutchinson",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -11488,7 +11488,7 @@
   },
   "4697815": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Rachaad White",
    "nfl": "WSH",
    "onTeamId": 9,
@@ -11708,7 +11708,7 @@
   },
   "4710855": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Konata Mumpfield",
    "nfl": "LAR",
    "onTeamId": 5,
@@ -12396,7 +12396,7 @@
   },
   "4882093": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Bhayshul Tuten",
    "nfl": "JAX",
    "onTeamId": 3,
@@ -12718,7 +12718,7 @@
   },
   "5083076": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Harold Fannin Jr.",
    "nfl": "CLE",
    "onTeamId": 5,
@@ -12898,7 +12898,7 @@
   },
   "5208518": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Charlie Smyth",
    "nfl": "NO",
    "onTeamId": 0,
