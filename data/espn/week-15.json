@@ -2620,7 +2620,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 12.52,
-      "slot": "BE"
+      "slot": "WR"
      },
      {
       "acquisitionType": null,
@@ -2634,7 +2634,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 22.59,
-      "slot": "BE"
+      "slot": "QB"
      },
      {
       "acquisitionType": null,
@@ -2662,7 +2662,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 13.52,
-      "slot": "D/ST"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2690,7 +2690,7 @@
       "points": 0.0,
       "pos": "D/ST",
       "proj": 8.54,
-      "slot": "BE"
+      "slot": "D/ST"
      },
      {
       "acquisitionType": null,
@@ -2718,7 +2718,7 @@
       "points": 0.0,
       "pos": "WR",
       "proj": 4.39,
-      "slot": "WR"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2732,7 +2732,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 18.37,
-      "slot": "QB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -2765,7 +2765,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.67479562,
+    "projected": 111.0484234,
     "teamId": 2
    },
    "week": 15,
