@@ -2865,7 +2865,7 @@
   },
   "2576925": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Darren Waller",
    "nfl": "CAR",
    "onTeamId": 0,
@@ -3541,7 +3541,7 @@
   },
   "3054850": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Alvin Kamara",
    "nfl": "NO",
    "onTeamId": 0,
@@ -3676,7 +3676,7 @@
   },
   "3116389": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Samaje Perine",
    "nfl": "CIN",
    "onTeamId": 6,
@@ -3768,7 +3768,7 @@
   },
   "3121023": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Dallas Goedert",
    "nfl": "PHI",
    "onTeamId": 8,
@@ -3998,7 +3998,7 @@
   },
   "3139477": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Patrick Mahomes",
    "nfl": "KC",
    "onTeamId": 5,
@@ -4227,7 +4227,7 @@
   },
   "3915511": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Joe Burrow",
    "nfl": "CIN",
    "onTeamId": 10,
@@ -4250,7 +4250,7 @@
   },
   "3916148": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tony Pollard",
    "nfl": "TEN",
    "onTeamId": 1,
@@ -5174,7 +5174,7 @@
   },
   "4061956": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Ashton Dulin",
    "nfl": "IND",
    "onTeamId": 0,
@@ -5613,7 +5613,7 @@
   },
   "4241961": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Connor Heyward",
    "nfl": "LV",
    "onTeamId": 0,
@@ -6827,7 +6827,7 @@
   },
   "4361529": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Isiah Pacheco",
    "nfl": "DET",
    "onTeamId": 7,
@@ -7788,7 +7788,7 @@
   },
   "4426385": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Zach Charbonnet",
    "nfl": "SEA",
    "onTeamId": 8,
@@ -7972,7 +7972,7 @@
   },
   "4427095": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "DeMario Douglas",
    "nfl": "NE",
    "onTeamId": 0,
@@ -8723,7 +8723,7 @@
   },
   "4430737": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kyren Williams",
    "nfl": "LAR",
    "onTeamId": 4,
@@ -9268,7 +9268,7 @@
   },
   "4432620": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Parker Washington",
    "nfl": "JAX",
    "onTeamId": 2,
@@ -9705,7 +9705,7 @@
   },
   "4569173": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Rhamondre Stevenson",
    "nfl": "NE",
    "onTeamId": 9,
@@ -10178,7 +10178,7 @@
   },
   "4597500": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Adonai Mitchell",
    "nfl": "NYJ",
    "onTeamId": 4,
@@ -10970,7 +10970,7 @@
   },
   "4686468": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Seth McGowan",
    "nfl": "IND",
    "onTeamId": 6,
@@ -11108,7 +11108,7 @@
   },
   "4688552": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Keleki Latu",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -11488,7 +11488,7 @@
   },
   "4697815": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Rachaad White",
    "nfl": "WSH",
    "onTeamId": 9,
@@ -11708,7 +11708,7 @@
   },
   "4710855": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Konata Mumpfield",
    "nfl": "LAR",
    "onTeamId": 5,
@@ -11754,7 +11754,7 @@
   },
   "4715355": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Darius Cooper",
    "nfl": "PHI",
    "onTeamId": 0,
@@ -11779,7 +11779,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Jaleel McLaughlin",
-   "nfl": "LAC",
+   "nfl": "FA",
    "onTeamId": 0,
    "pos": "RB",
    "weeks": {
@@ -12074,7 +12074,7 @@
   },
   "4869645": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Caleb Douglas",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -12143,7 +12143,7 @@
   },
   "4870612": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Zachariah Branch",
    "nfl": "ATL",
    "onTeamId": 0,
