@@ -182,13 +182,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3126486,
-      "points": 0.0,
+      "points": 7.5,
       "pos": "WR",
       "proj": 12.19,
       "slot": "FLEX"
@@ -223,8 +223,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 120.40329221,
+    "pointsLive": 7.5,
+    "projected": 116.61057023,
     "teamId": 11
    },
    "week": 15,
@@ -438,9 +438,9 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429025,
-      "points": 1.2,
+      "points": 9.2,
       "pos": "WR",
-      "proj": 7.28,
+      "proj": 7.65,
       "slot": "BE"
      },
      {
@@ -460,7 +460,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 121.47420367,
+    "projected": 121.47416244,
     "teamId": 3
    },
    "home": {
@@ -572,7 +572,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3040151,
-      "points": 0.0,
+      "points": 11.8,
       "pos": "TE",
       "proj": 11.82,
       "slot": "TE"
@@ -691,8 +691,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 113.40234116,
+    "pointsLive": 11.8,
+    "projected": 114.25004408,
     "teamId": 7
    },
    "week": 15,
@@ -866,7 +866,7 @@
       "playerId": -16026,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 13.61,
+      "proj": 13.39,
       "slot": "D/ST"
      },
      {
@@ -928,7 +928,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 106.66673211,
+    "projected": 106.44607158,
     "teamId": 5
    },
    "home": {
@@ -956,7 +956,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685382,
-      "points": -0.9,
+      "points": 5.6,
       "pos": "RB",
       "proj": 11.0,
       "slot": "BE"
@@ -1146,7 +1146,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 130.55049254,
+    "projected": 130.55049436,
     "teamId": 13
    },
    "week": 15,
@@ -1241,7 +1241,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4361741,
-      "points": 13.45,
+      "points": 31.85,
       "pos": "QB",
       "proj": 27.96,
       "slot": "QB"
@@ -1388,8 +1388,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 13.45,
-    "projected": 149.39216531,
+    "pointsLive": 31.85,
+    "projected": 141.88571337,
     "teamId": 8
    },
    "week": 15,
@@ -1421,7 +1421,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3117251,
-      "points": 11.9,
+      "points": 24.7,
       "pos": "RB",
       "proj": 19.53,
       "slot": "RB"
@@ -1505,7 +1505,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4696044,
-      "points": 0.0,
+      "points": 9.1,
       "pos": "RB",
       "proj": 5.59,
       "slot": "BE"
@@ -1591,7 +1591,7 @@
       "playerId": -16021,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 7.99,
+      "proj": 8.01,
       "slot": "BE"
      },
      {
@@ -1610,8 +1610,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 11.9,
-    "projected": 127.215505,
+    "pointsLive": 24.7,
+    "projected": 121.91293857,
     "teamId": 4
    },
    "home": {
@@ -1843,7 +1843,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.34239094,
+    "projected": 103.34237217,
     "teamId": 10
    },
    "week": 15,
@@ -1917,9 +1917,9 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4612826,
-      "points": 0.0,
+      "points": 1.8,
       "pos": "WR",
-      "proj": 10.31,
+      "proj": 10.15,
       "slot": "WR"
      },
      {
@@ -1939,13 +1939,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Mike Evans",
       "nfl": "SF",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 16737,
-      "points": 2.4,
+      "points": 13.1,
       "pos": "WR",
       "proj": 12.21,
       "slot": "BE"
@@ -2043,7 +2043,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 15818,
-      "points": 0.0,
+      "points": 2.3,
       "pos": "WR",
       "proj": 6.13,
       "slot": "BE"
@@ -2078,8 +2078,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 116.89245881,
+    "pointsLive": 1.8,
+    "projected": 109.14209523,
     "teamId": 9
    },
    "home": {
@@ -2109,7 +2109,7 @@
       "playerId": 3929630,
       "points": 0.0,
       "pos": "RB",
-      "proj": 7.98,
+      "proj": 8.04,
       "slot": "RB"
      },
      {
@@ -2291,7 +2291,7 @@
       "playerId": 4360698,
       "points": 0.0,
       "pos": "QB",
-      "proj": 11.59,
+      "proj": 11.61,
       "slot": "BE"
      },
      {
@@ -2311,7 +2311,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.14189233,
+    "projected": 110.20291947,
     "teamId": 1
    },
    "week": 15,
@@ -2533,7 +2533,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 106.4009105,
+    "projected": 106.40097278,
     "teamId": 6
    },
    "home": {
@@ -2577,7 +2577,7 @@
       "playerId": 4241478,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.2,
+      "proj": 11.95,
       "slot": "WR"
      },
      {
@@ -2659,7 +2659,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16025,
-      "points": 17.0,
+      "points": 15.0,
       "pos": "D/ST",
       "proj": 13.43,
       "slot": "BE"
@@ -2731,7 +2731,7 @@
       "playerId": 3912547,
       "points": 0.0,
       "pos": "QB",
-      "proj": 18.37,
+      "proj": 18.35,
       "slot": "BE"
      },
      {
@@ -2765,7 +2765,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 111.0210405,
+    "projected": 111.76945972,
     "teamId": 2
    },
    "week": 15,
