@@ -731,8 +731,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Bucky Irving",
       "nfl": "TB",
       "pctOwned": 0,
@@ -991,8 +991,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Trevor Lawrence",
       "nfl": "JAX",
       "pctOwned": 0,

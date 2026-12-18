@@ -6319,7 +6319,7 @@
   },
   "4360310": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Trevor Lawrence",
    "nfl": "JAX",
    "onTeamId": 13,
@@ -10134,7 +10134,7 @@
   },
   "4596448": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Bucky Irving",
    "nfl": "TB",
    "onTeamId": 5,
