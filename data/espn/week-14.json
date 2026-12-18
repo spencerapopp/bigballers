@@ -999,7 +999,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Mike Evans",
       "nfl": "SF",
       "pctOwned": 0,
@@ -2459,7 +2459,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,

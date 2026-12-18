@@ -182,7 +182,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,
@@ -224,7 +224,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 121.29652251,
+    "projected": 120.40329221,
     "teamId": 11
    },
    "week": 15,
@@ -438,7 +438,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429025,
-      "points": 0.0,
+      "points": 1.2,
       "pos": "WR",
       "proj": 7.28,
       "slot": "BE"
@@ -519,7 +519,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 0.0,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -673,7 +673,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 11.86,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -692,7 +692,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 102.4107669,
+    "projected": 113.40234116,
     "teamId": 7
    },
    "week": 15,
@@ -956,7 +956,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4685382,
-      "points": 0.0,
+      "points": -0.9,
       "pos": "RB",
       "proj": 11.0,
       "slot": "BE"
@@ -1241,7 +1241,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4361741,
-      "points": 0.0,
+      "points": 13.45,
       "pos": "QB",
       "proj": 27.96,
       "slot": "QB"
@@ -1388,8 +1388,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 137.99132206,
+    "pointsLive": 13.45,
+    "projected": 149.39216531,
     "teamId": 8
    },
    "week": 15,
@@ -1421,7 +1421,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3117251,
-      "points": 0.0,
+      "points": 11.9,
       "pos": "RB",
       "proj": 19.53,
       "slot": "RB"
@@ -1610,8 +1610,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 0.0,
-    "projected": 116.74737953,
+    "pointsLive": 11.9,
+    "projected": 127.215505,
     "teamId": 4
    },
    "home": {
@@ -1939,13 +1939,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Mike Evans",
       "nfl": "SF",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 16737,
-      "points": 0.0,
+      "points": 2.4,
       "pos": "WR",
       "proj": 12.21,
       "slot": "BE"
@@ -2079,7 +2079,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 117.64787837,
+    "projected": 116.89245881,
     "teamId": 9
    },
    "home": {
@@ -2659,7 +2659,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16025,
-      "points": 0.0,
+      "points": 17.0,
       "pos": "D/ST",
       "proj": 13.43,
       "slot": "BE"
