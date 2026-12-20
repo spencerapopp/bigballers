@@ -572,8 +572,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Chris Boswell",
       "nfl": "PIT",
       "pctOwned": 0,
