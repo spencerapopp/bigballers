@@ -902,7 +902,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Josh Downs",
      "nfl": "KC",
-     "pctOwned": 76.9,
+     "pctOwned": 76.8,
      "pctStarted": 19.6,
      "playerId": 4688813,
      "pos": "WR",
@@ -1225,7 +1225,7 @@
     {
      "acquisitionType": "ADD",
      "injured": false,
-     "injuryStatus": "QUESTIONABLE",
+     "injuryStatus": "ACTIVE",
      "name": "T.J. Hockenson",
      "nfl": "MIN",
      "pctOwned": 91.7,
@@ -1871,7 +1871,7 @@
      "name": "Harold Fannin Jr.",
      "nfl": "CLE",
      "pctOwned": 93.6,
-     "pctStarted": 73.1,
+     "pctStarted": 73.2,
      "playerId": 5083076,
      "pos": "TE",
      "slot": "TE"
@@ -2429,7 +2429,7 @@
      "name": "Chiefs D/ST",
      "nfl": "KC",
      "pctOwned": 78.1,
-     "pctStarted": 64.8,
+     "pctStarted": 64.7,
      "playerId": -16012,
      "pos": "D/ST",
      "slot": "D/ST"
@@ -2513,7 +2513,7 @@
      "name": "Sam LaPorta",
      "nfl": "DET",
      "pctOwned": 95.3,
-     "pctStarted": 70.3,
+     "pctStarted": 70.2,
      "playerId": 4430027,
      "pos": "TE",
      "slot": "TE"
