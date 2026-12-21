@@ -1011,7 +1011,7 @@
      "name": "Travis Kelce",
      "nfl": "KC",
      "pctOwned": 95.8,
-     "pctStarted": 75.2,
+     "pctStarted": 75.1,
      "playerId": 15847,
      "pos": "TE",
      "slot": "TE"
@@ -1601,7 +1601,7 @@
     {
      "acquisitionType": "ADD",
      "injured": true,
-     "injuryStatus": "OUT",
+     "injuryStatus": "INJURY_RESERVE",
      "name": "Drew Stevens",
      "nfl": "WSH",
      "pctOwned": 47.8,

@@ -3782,7 +3782,7 @@
   },
   "3116407": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Mason Rudolph",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -6032,7 +6032,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Riley Patterson",
-   "nfl": "FA",
+   "nfl": "BAL",
    "onTeamId": 0,
    "pos": "K",
    "weeks": {
@@ -13056,7 +13056,7 @@
   },
   "5081335": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Drew Stevens",
    "nfl": "WSH",
    "onTeamId": 4,
