@@ -2411,7 +2411,7 @@
   },
   "11394": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Josh Johnson",
    "nfl": "ARI",
    "onTeamId": 0,
@@ -2504,7 +2504,7 @@
   },
   "15168": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Case Keenum",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -2685,7 +2685,7 @@
   },
   "16731": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Brandin Cooks",
    "nfl": "SF",
    "onTeamId": 0,
@@ -5990,7 +5990,7 @@
   },
   "4243315": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Salvon Ahmed",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -6565,7 +6565,7 @@
   },
   "4360637": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Jeshaun Jones",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -8454,7 +8454,7 @@
   },
   "4429022": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Kayshon Boutte",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -8478,7 +8478,7 @@
   },
   "4429023": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "MarShawn Lloyd",
    "nfl": "GB",
    "onTeamId": 0,
@@ -9636,7 +9636,7 @@
   },
   "4432722": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Athan Kaliakmanis",
    "nfl": "WSH",
    "onTeamId": 0,
@@ -9899,7 +9899,7 @@
   },
   "4567156": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Treylon Burks",
    "nfl": "WSH",
    "onTeamId": 2,
@@ -10840,7 +10840,7 @@
   },
   "4682745": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jaylen Wright",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -11646,7 +11646,7 @@
   },
   "4690070": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Mitchell Tinsley",
    "nfl": "CIN",
    "onTeamId": 0,
@@ -12315,7 +12315,7 @@
   },
   "4808839": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Isaiah Bond",
    "nfl": "CLE",
    "onTeamId": 0,
@@ -12793,7 +12793,7 @@
   },
   "4879276": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Bryce Lance",
    "nfl": "NO",
    "onTeamId": 0,
@@ -13056,7 +13056,7 @@
   },
   "5081335": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Drew Stevens",
    "nfl": "WSH",
    "onTeamId": 4,
@@ -13152,7 +13152,7 @@
   },
   "5082424": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Dominic Zvada",
    "nfl": "NYG",
    "onTeamId": 0,

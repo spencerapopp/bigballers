@@ -1129,7 +1129,7 @@
     {
      "acquisitionType": "ADD",
      "injured": false,
-     "injuryStatus": "ACTIVE",
+     "injuryStatus": "DOUBTFUL",
      "name": "Treylon Burks",
      "nfl": "WSH",
      "pctOwned": 5.8,
@@ -1600,8 +1600,8 @@
     },
     {
      "acquisitionType": "ADD",
-     "injured": false,
-     "injuryStatus": "ACTIVE",
+     "injured": true,
+     "injuryStatus": "OUT",
      "name": "Drew Stevens",
      "nfl": "WSH",
      "pctOwned": 47.8,
@@ -2429,7 +2429,7 @@
      "name": "Chiefs D/ST",
      "nfl": "KC",
      "pctOwned": 78.2,
-     "pctStarted": 64.4,
+     "pctStarted": 64.2,
      "playerId": -16012,
      "pos": "D/ST",
      "slot": "D/ST"
@@ -2921,7 +2921,7 @@
     {
      "acquisitionType": "ADD",
      "injured": false,
-     "injuryStatus": "ACTIVE",
+     "injuryStatus": "QUESTIONABLE",
      "name": "Jaylen Wright",
      "nfl": "MIA",
      "pctOwned": 20.2,

@@ -1568,8 +1568,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Drew Stevens",
       "nfl": "WSH",
       "pctOwned": 0,
@@ -1829,7 +1829,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Jaylen Wright",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -2751,7 +2751,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Treylon Burks",
       "nfl": "WSH",
       "pctOwned": 0,
