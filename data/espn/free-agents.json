@@ -183,7 +183,7 @@
   {
    "acquisitionType": null,
    "injured": false,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tank Dell",
    "nfl": "HOU",
    "pctOwned": 39.1,
@@ -255,7 +255,7 @@
   {
    "acquisitionType": null,
    "injured": false,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "DeMario Douglas",
    "nfl": "NE",
    "pctOwned": 35.2,
@@ -350,11 +350,11 @@
   },
   {
    "acquisitionType": null,
-   "injured": false,
-   "injuryStatus": "ACTIVE",
+   "injured": true,
+   "injuryStatus": "OUT",
    "name": "Harrison Butker",
    "nfl": "KC",
-   "pctOwned": 29.7,
+   "pctOwned": 29.6,
    "pctStarted": 18.6,
    "playerId": 3055899,
    "pos": "K",
@@ -435,7 +435,7 @@
   {
    "acquisitionType": null,
    "injured": false,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Xavier Hutchinson",
    "nfl": "HOU",
    "pctOwned": 25.6,

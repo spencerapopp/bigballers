@@ -1237,7 +1237,7 @@
     {
      "acquisitionType": "DRAFT",
      "injured": false,
-     "injuryStatus": "ACTIVE",
+     "injuryStatus": "QUESTIONABLE",
      "name": "DeVonta Smith",
      "nfl": "PHI",
      "pctOwned": 96.9,
@@ -2429,7 +2429,7 @@
      "name": "Chiefs D/ST",
      "nfl": "KC",
      "pctOwned": 78.2,
-     "pctStarted": 64.2,
+     "pctStarted": 64.1,
      "playerId": -16012,
      "pos": "D/ST",
      "slot": "D/ST"
