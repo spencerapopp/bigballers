@@ -140,8 +140,9 @@ if (DATA?.playoffs) {
 // Draft tab: generated data is current, every pick's numbers recompute from DATA.weeks, copy is fresh.
 if (DATA?.draft) {
   const D = DATA.draft, ids = Object.keys(DATA.teams);
-  if (D.thru !== DATA.league.currentWeek)
-    errors.push(`draft: DATA.draft runs through Week ${D.thru} but league.currentWeek is ${DATA.league.currentWeek}: run python3 scripts/build_draft.py`);
+  const draftThru = Math.min(DATA.league.currentWeek, DATA.league.regularSeasonWeeks || 99);   // playoff weeks never count
+  if (D.thru !== draftThru)
+    errors.push(`draft: DATA.draft runs through Week ${D.thru} but should run through Week ${draftThru}: run python3 scripts/build_draft.py`);
   const wks = Object.keys(DATA.weeks).map(Number).filter(w => w <= D.thru);
   const agg = {};
   D.picks.forEach(p => {

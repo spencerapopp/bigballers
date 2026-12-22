@@ -50,6 +50,17 @@ The week just finished is W = `league.json` → the last matchup period whose ga
 
 The overview is a league-wide week in review. Matchups, comebacks and storylines get their own sections. Every team gets a real paragraph of analysis. Include the true win/loss matrix (each team vs. every other team's score each week) and keep it consistent with the scores.
 
+## Playoff weeks (15–17)
+
+Playoff weeks go in `DATA.weeks` like any other week (`full: true`, windows, starters/bench), with these differences:
+
+- Byes are one-team entries at the end of `games`, e.g. `["DB"]`, so the indexes of the real games (recaps, `stage`, `feature.game.index`) line up. The bye team still gets a `teams` entry with its ESPN score.
+- Optional `stage: ["Quarterfinal", ...]` labels each real game on the Scores tab, in `games` order.
+- The engine's `weekNums()` returns regular-season weeks only, so standings, all-play, power rankings, the true-record matrix, season insights and the Playoff Race tab stay frozen at Week 14 (records must still match `league.json`). `allWeekNums()` drives the week switchers and top performances.
+- The Draft tab stays at the regular season: `build_draft.py` and the checker cap `thru` at `regularSeasonWeeks`, so `draftCopy` doesn't need a rewrite.
+- `DATA.playoffs.copy.for` stays `"W14"`; update its `teaser`, `deck` and team notes with bracket results in plain text.
+- The preview covers every Week W+1 game (semifinals, fifth place, consolation ladder) from `week-(W+1).json`.
+
 ## Quick update (Wednesday–Monday, about 7:45 AM and 5:45 PM Central)
 
 Goal: keep the page true between weekly updates. Small and factual.

@@ -3,7 +3,8 @@
 
 Reads data/espn/draft.json (written by fetch_espn.py), the week-NN.json box
 scores, league.json rosters and team-map.json. Season totals run through
-DATA.league.currentWeek in index.html, so the tab never counts a live week.
+DATA.league.currentWeek in index.html (capped at regularSeasonWeeks), so the tab
+never counts a live week or a playoff week.
 
 Writes the generated block between the DRAFT-DATA markers in index.html and
 prints a report to write DATA.draftCopy from. Never hand-edit DATA.draft.
@@ -35,7 +36,9 @@ START, END = "/* DRAFT-DATA:START", "/* DRAFT-DATA:END */"
 def main():
     html = HTML.read_text()
     m = re.search(r"currentWeek:\s*(\d+)", html)
-    thru = int(m.group(1))
+    reg = re.search(r"regularSeasonWeeks:\s*(\d+)", html)
+    # The Draft tab grades the regular season; playoff weeks never count.
+    thru = min(int(m.group(1)), int(reg.group(1)) if reg else 99)
     draft = json.loads((ESPN / "draft.json").read_text())
     tmap = {int(k): v for k, v in json.loads((ESPN / "team-map.json").read_text()).items()}
     league = json.loads((ESPN / "league.json").read_text())
