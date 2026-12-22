@@ -3864,7 +3864,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Dallas Goedert",
    "nfl": "PHI",
-   "onTeamId": 8,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 21.7,
@@ -6043,7 +6043,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Riley Patterson",
-   "nfl": "BAL",
+   "nfl": "WSH",
    "onTeamId": 0,
    "pos": "K",
    "weeks": {
@@ -6739,7 +6739,7 @@
   },
   "4360939": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Rashod Bateman",
    "nfl": "BAL",
    "onTeamId": 0,
@@ -12271,7 +12271,7 @@
   },
   "4723086": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Colston Loveland",
    "nfl": "CHI",
    "onTeamId": 3,
@@ -13063,7 +13063,7 @@
   },
   "4912274": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Sione Vaki",
    "nfl": "DET",
    "onTeamId": 0,
