@@ -5833,7 +5833,7 @@
   },
   "4242355": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Jake Ferguson",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -6020,7 +6020,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Cade Otton",
    "nfl": "TB",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 4.1,
@@ -10485,7 +10485,7 @@
   },
   "4596448": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Bucky Irving",
    "nfl": "TB",
    "onTeamId": 5,
@@ -11506,7 +11506,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Gunnar Helm",
    "nfl": "TEN",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "TE",
    "weeks": {
     "1": 4.8,

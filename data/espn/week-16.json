@@ -127,7 +127,7 @@
       "playerId": -16003,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 8.48,
+      "proj": 8.68,
       "slot": "BE"
      },
      {
@@ -211,7 +211,7 @@
       "playerId": 4429025,
       "points": 0.0,
       "pos": "WR",
-      "proj": 6.78,
+      "proj": 7.22,
       "slot": "BE"
      },
      {
@@ -231,7 +231,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 123.03825464,
+    "projected": 123.03874748,
     "teamId": 3
    },
    "home": {
@@ -247,7 +247,7 @@
       "playerId": 4362628,
       "points": 0.0,
       "pos": "WR",
-      "proj": 16.38,
+      "proj": 16.82,
       "slot": "WR"
      },
      {
@@ -449,7 +449,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 123.70963357,
+    "projected": 124.15487587,
     "teamId": 11
    },
    "week": 16,
@@ -483,7 +483,7 @@
       "playerId": 4685382,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.42,
+      "proj": 14.43,
       "slot": "BE"
      },
      {
@@ -554,7 +554,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 10.13,
-      "slot": "BE"
+      "slot": "K"
      },
      {
       "acquisitionType": null,
@@ -623,22 +623,8 @@
       "playerId": 4429084,
       "points": 0.0,
       "pos": "QB",
-      "proj": 19.7,
+      "proj": 19.71,
       "slot": "QB"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
-      "name": "Cade Otton",
-      "nfl": "TB",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4243331,
-      "points": 0.0,
-      "pos": "TE",
-      "proj": 6.5,
-      "slot": "TE"
      },
      {
       "acquisitionType": null,
@@ -667,11 +653,25 @@
       "pos": "D/ST",
       "proj": 12.23,
       "slot": "D/ST"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Gunnar Helm",
+      "nfl": "TEN",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4686728,
+      "points": 0.0,
+      "pos": "TE",
+      "proj": 7.98,
+      "slot": "TE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.54285293,
+    "projected": 122.1558178,
     "teamId": 13
    },
    "home": {
@@ -889,7 +889,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 125.85193022,
+    "projected": 125.85216664,
     "teamId": 8
    },
    "week": 16,
@@ -923,13 +923,13 @@
       "playerId": 4047365,
       "points": 0.0,
       "pos": "RB",
-      "proj": 14.64,
+      "proj": 14.63,
       "slot": "RB"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Bucky Irving",
       "nfl": "TB",
       "pctOwned": 0,
@@ -1125,7 +1125,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 88.37574738,
+    "projected": 88.3754078,
     "teamId": 5
    },
    "home": {
@@ -1357,7 +1357,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 101.98386885,
+    "projected": 101.98385689,
     "teamId": 7
    },
    "week": 16,
@@ -1593,7 +1593,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 112.36296683,
+    "projected": 112.36378118,
     "teamId": 1
    },
    "home": {
@@ -1763,7 +1763,7 @@
       "playerId": 4036378,
       "points": 0.0,
       "pos": "QB",
-      "proj": 21.77,
+      "proj": 21.74,
       "slot": "QB"
      },
      {
@@ -1825,7 +1825,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.85074273,
+    "projected": 103.8253837,
     "teamId": 4
    },
    "week": 16,
@@ -1859,7 +1859,7 @@
       "playerId": 4362238,
       "points": 0.0,
       "pos": "RB",
-      "proj": 0.0,
+      "proj": 13.13,
       "slot": "RB"
      },
      {
@@ -1887,7 +1887,7 @@
       "playerId": 4239993,
       "points": 0.0,
       "pos": "WR",
-      "proj": 10.97,
+      "proj": 11.26,
       "slot": "FLEX"
      },
      {
@@ -2061,7 +2061,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 101.71364521,
+    "projected": 115.13051959,
     "teamId": 2
    },
    "home": {
@@ -2119,7 +2119,7 @@
       "playerId": 3915511,
       "points": 0.0,
       "pos": "QB",
-      "proj": 23.15,
+      "proj": 23.41,
       "slot": "QB"
      },
      {
@@ -2293,7 +2293,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 105.83299622,
+    "projected": 106.09467928,
     "teamId": 10
    },
    "week": 16,
@@ -2425,7 +2425,7 @@
       "playerId": 3116389,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.55,
+      "proj": 6.34,
       "slot": "BE"
      },
      {
@@ -2515,7 +2515,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 97.77412521,
+    "projected": 97.77456985,
     "teamId": 6
    },
    "home": {
@@ -2587,7 +2587,7 @@
       "playerId": 4612826,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.0,
+      "proj": 10.93,
       "slot": "WR"
      },
      {
@@ -2727,7 +2727,7 @@
       "playerId": -16008,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 10.88,
+      "proj": 10.87,
       "slot": "BE"
      },
      {
@@ -2747,7 +2747,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 116.95022002,
+    "projected": 116.87341235,
     "teamId": 9
    },
    "week": 16,
