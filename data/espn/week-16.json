@@ -231,7 +231,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 123.04000835,
+    "projected": 123.03825464,
     "teamId": 3
    },
    "home": {
@@ -247,7 +247,7 @@
       "playerId": 4362628,
       "points": 0.0,
       "pos": "WR",
-      "proj": 16.82,
+      "proj": 16.38,
       "slot": "WR"
      },
      {
@@ -387,7 +387,7 @@
       "playerId": -16030,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 8.59,
+      "proj": 8.5,
       "slot": "BE"
      },
      {
@@ -429,7 +429,7 @@
       "playerId": -16027,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 9.92,
+      "proj": 11.21,
       "slot": "D/ST"
      },
      {
@@ -449,7 +449,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 122.8709851,
+    "projected": 123.70963357,
     "teamId": 11
    },
    "week": 16,
@@ -497,13 +497,13 @@
       "playerId": 4429615,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.19,
+      "proj": 11.2,
       "slot": "WR"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Christian Watson",
       "nfl": "GB",
       "pctOwned": 0,
@@ -540,7 +540,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 15.41,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -595,7 +595,7 @@
       "playerId": -16020,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 11.1,
+      "proj": 11.01,
       "slot": "D/ST"
      },
      {
@@ -624,7 +624,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 17.62,
-      "slot": "BE"
+      "slot": "FLEX"
      },
      {
       "acquisitionType": null,
@@ -671,7 +671,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 114.66524138,
+    "projected": 116.8020291,
     "teamId": 13
    },
    "home": {
@@ -687,7 +687,7 @@
       "playerId": 4430807,
       "points": 0.0,
       "pos": "RB",
-      "proj": 17.65,
+      "proj": 17.3,
       "slot": "RB"
      },
      {
@@ -889,7 +889,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 121.32138211,
+    "projected": 120.96954983,
     "teamId": 8
    },
    "week": 16,
@@ -1125,7 +1125,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 88.37583409,
+    "projected": 88.37574738,
     "teamId": 5
    },
    "home": {
@@ -1155,7 +1155,7 @@
       "playerId": 4426502,
       "points": 0.0,
       "pos": "WR",
-      "proj": 12.77,
+      "proj": 12.01,
       "slot": "WR"
      },
      {
@@ -1357,7 +1357,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 102.74548906,
+    "projected": 101.98386885,
     "teamId": 7
    },
    "week": 16,
@@ -1467,7 +1467,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Stefon Diggs",
       "nfl": "WSH",
       "pctOwned": 0,
@@ -1727,7 +1727,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Aaron Jones Sr.",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -1845,13 +1845,13 @@
       "playerId": 4362238,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.13,
+      "proj": 0.0,
       "slot": "RB"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "DeVonta Smith",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -1873,7 +1873,7 @@
       "playerId": 4239993,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.26,
+      "proj": 10.97,
       "slot": "FLEX"
      },
      {
@@ -1943,13 +1943,13 @@
       "playerId": -16025,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 9.37,
+      "proj": 9.29,
       "slot": "BE"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "T.J. Hockenson",
       "nfl": "MIN",
       "pctOwned": 0,
@@ -2047,7 +2047,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 115.13419379,
+    "projected": 101.71364521,
     "teamId": 2
    },
    "home": {
@@ -2097,7 +2097,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Joe Burrow",
       "nfl": "CIN",
       "pctOwned": 0,
@@ -2105,7 +2105,7 @@
       "playerId": 3915511,
       "points": 0.0,
       "pos": "QB",
-      "proj": 23.41,
+      "proj": 23.15,
       "slot": "QB"
      },
      {
@@ -2245,7 +2245,7 @@
       "playerId": 4870808,
       "points": 0.0,
       "pos": "RB",
-      "proj": 8.92,
+      "proj": 8.91,
       "slot": "IR"
      },
      {
@@ -2279,7 +2279,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 106.09228089,
+    "projected": 105.83299622,
     "teamId": 10
    },
    "week": 16,
@@ -2313,7 +2313,7 @@
       "playerId": 3043078,
       "points": 0.0,
       "pos": "RB",
-      "proj": 14.44,
+      "proj": 14.43,
       "slot": "RB"
      },
      {
@@ -2403,7 +2403,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Samaje Perine",
       "nfl": "CIN",
       "pctOwned": 0,
@@ -2411,7 +2411,7 @@
       "playerId": 3116389,
       "points": 0.0,
       "pos": "RB",
-      "proj": 6.34,
+      "proj": 13.55,
       "slot": "BE"
      },
      {
@@ -2501,7 +2501,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 97.77734226,
+    "projected": 97.77412521,
     "teamId": 6
    },
    "home": {
@@ -2733,7 +2733,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 116.95020475,
+    "projected": 116.95022002,
     "teamId": 9
    },
    "week": 16,

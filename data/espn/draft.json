@@ -3110,7 +3110,7 @@
   },
   "2976212": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Stefon Diggs",
    "nfl": "WSH",
    "onTeamId": 1,
@@ -3276,7 +3276,7 @@
   },
   "3042519": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Aaron Jones Sr.",
    "nfl": "MIN",
    "onTeamId": 4,
@@ -3765,7 +3765,7 @@
   },
   "3116389": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Samaje Perine",
    "nfl": "CIN",
    "onTeamId": 6,
@@ -3861,7 +3861,7 @@
   },
   "3121023": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Dallas Goedert",
    "nfl": "PHI",
    "onTeamId": 0,
@@ -4363,7 +4363,7 @@
   },
   "3915511": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Joe Burrow",
    "nfl": "CIN",
    "onTeamId": 10,
@@ -4953,7 +4953,7 @@
   },
   "4036133": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "T.J. Hockenson",
    "nfl": "MIN",
    "onTeamId": 2,
@@ -5698,7 +5698,7 @@
   },
   "4241478": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "DeVonta Smith",
    "nfl": "PHI",
    "onTeamId": 2,
@@ -6084,7 +6084,7 @@
   },
   "4248528": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Christian Watson",
    "nfl": "GB",
    "onTeamId": 13,
@@ -7705,7 +7705,7 @@
   },
   "4374045": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Teagan Quitoriano",
    "nfl": "ARI",
    "onTeamId": 0,
@@ -11383,7 +11383,7 @@
   },
   "4686422": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Xavier Hutchinson",
    "nfl": "HOU",
    "onTeamId": 0,
@@ -11996,7 +11996,7 @@
   },
   "4698597": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Barion Brown",
    "nfl": "NO",
    "onTeamId": 0,
@@ -13135,7 +13135,7 @@
   },
   "5081432": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Antonio Williams",
    "nfl": "WSH",
    "onTeamId": 0,
@@ -13327,7 +13327,7 @@
   },
   "5092508": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Colbie Young",
    "nfl": "CIN",
    "onTeamId": 0,
