@@ -1,4 +1,125 @@
 {
- "transactions": [],
+ "transactions": [
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.660000+00:00",
+   "id": "4a58daf9-3eb7-47cc-a0f1-5b76a69434bd",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 3929645,
+     "to": 4,
+     "type": "ADD"
+    }
+   ],
+   "teamId": 4,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.660000+00:00",
+   "id": "ec557734-6de2-479a-a654-d57b3fcde0b0",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4241474,
+     "to": 7,
+     "type": "ADD"
+    },
+    {
+     "from": 7,
+     "playerId": 4431452,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 7,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.661000+00:00",
+   "id": "44d7db1b-3cbc-4721-8e27-6c9f01567ca0",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16033,
+     "to": 8,
+     "type": "ADD"
+    },
+    {
+     "from": 8,
+     "playerId": -16009,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 8,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.661000+00:00",
+   "id": "b27d0ad7-e311-49cb-be46-49aba42e55ae",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4699354,
+     "to": 13,
+     "type": "ADD"
+    },
+    {
+     "from": 13,
+     "playerId": 16339,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 13,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.662000+00:00",
+   "id": "6155006d-6d21-4b6c-9a31-82dcfd7f1ec1",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4249087,
+     "to": 8,
+     "type": "ADD"
+    },
+    {
+     "from": 8,
+     "playerId": 17372,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 8,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-23T08:48:17.662000+00:00",
+   "id": "bfc9822d-1f6b-4e53-aa28-65311fc2c795",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16018,
+     "to": 13,
+     "type": "ADD"
+    },
+    {
+     "from": 13,
+     "playerId": -16020,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 13,
+   "type": "WAIVER"
+  }
+ ],
  "week": 16
 }

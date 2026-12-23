@@ -1821,7 +1821,7 @@
    "injuryStatus": null,
    "name": "Packers D/ST",
    "nfl": "GB",
-   "onTeamId": 8,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 5.0,
@@ -2037,7 +2037,7 @@
    "injuryStatus": null,
    "name": "Saints D/ST",
    "nfl": "NO",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "D/ST",
    "weeks": {
     "1": 3.0,
@@ -2085,7 +2085,7 @@
    "injuryStatus": null,
    "name": "Jets D/ST",
    "nfl": "NYJ",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 16.0,
@@ -2349,7 +2349,7 @@
    "injuryStatus": null,
    "name": "Ravens D/ST",
    "nfl": "BAL",
-   "onTeamId": 0,
+   "onTeamId": 8,
    "pos": "D/ST",
    "weeks": {
     "1": 11.0,
@@ -2674,7 +2674,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Brandon McManus",
    "nfl": "LAR",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "K",
    "weeks": {
     "10": 11.0,
@@ -2758,7 +2758,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Chris Boswell",
    "nfl": "PIT",
-   "onTeamId": 8,
+   "onTeamId": 0,
    "pos": "K",
    "weeks": {
     "1": 8.0,
@@ -4630,7 +4630,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Juwan Johnson",
    "nfl": "NO",
-   "onTeamId": 0,
+   "onTeamId": 4,
    "pos": "TE",
    "weeks": {
     "1": 12.9,
@@ -5654,7 +5654,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Brian Robinson Jr.",
    "nfl": "ATL",
-   "onTeamId": 0,
+   "onTeamId": 7,
    "pos": "RB",
    "weeks": {
     "1": 3.1,
@@ -6111,7 +6111,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Matt Gay",
    "nfl": "LV",
-   "onTeamId": 0,
+   "onTeamId": 8,
    "pos": "K",
    "weeks": {
     "1": 10.0,
@@ -9323,7 +9323,7 @@
    "injuryStatus": "OUT",
    "name": "Drake Maye",
    "nfl": "NE",
-   "onTeamId": 7,
+   "onTeamId": 0,
    "pos": "QB",
    "weeks": {
     "1": 11.1,
@@ -12023,7 +12023,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Harrison Wallace III",
    "nfl": "ARI",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "WR",
    "weeks": {
     "10": 1.4,
