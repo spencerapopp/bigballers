@@ -58,7 +58,7 @@
       "points": 0.0,
       "pos": "TE",
       "proj": 7.96,
-      "slot": "IR"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -114,7 +114,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 9.18,
-      "slot": "FLEX"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -189,34 +189,6 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
-      "name": "Travis Hunter",
-      "nfl": "JAX",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4685415,
-      "points": 0.0,
-      "pos": "WR",
-      "proj": 7.12,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
-      "name": "Quentin Johnston",
-      "nfl": "LAC",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4429025,
-      "points": 0.0,
-      "pos": "WR",
-      "proj": 7.22,
-      "slot": "BE"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
       "injuryStatus": "ACTIVE",
       "name": "Commanders D/ST",
       "nfl": "WSH",
@@ -227,11 +199,25 @@
       "pos": "D/ST",
       "proj": 10.34,
       "slot": "D/ST"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Elic Ayomanor",
+      "nfl": "TEN",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4883647,
+      "points": 0.0,
+      "pos": "WR",
+      "proj": 10.02,
+      "slot": "FLEX"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 125.10162403,
+    "projected": 125.94433307,
     "teamId": 3
    },
    "home": {

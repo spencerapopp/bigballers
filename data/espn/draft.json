@@ -8521,7 +8521,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Quentin Johnston",
    "nfl": "LAC",
-   "onTeamId": 3,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 2.7,
@@ -11194,7 +11194,7 @@
    "injuryStatus": "QUESTIONABLE",
    "name": "Travis Hunter",
    "nfl": "JAX",
-   "onTeamId": 3,
+   "onTeamId": 0,
    "pos": "WR",
    "weeks": {
     "1": 2.1,
@@ -12922,7 +12922,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Elic Ayomanor",
    "nfl": "TEN",
-   "onTeamId": 0,
+   "onTeamId": 3,
    "pos": "WR",
    "weeks": {
     "1": 7.6,
