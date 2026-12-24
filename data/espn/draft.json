@@ -9920,7 +9920,7 @@
   },
   "4567156": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Treylon Burks",
    "nfl": "WSH",
    "onTeamId": 2,
@@ -10281,7 +10281,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Spencer Shrader",
    "nfl": "IND",
-   "onTeamId": 0,
+   "onTeamId": 4,
    "pos": "K",
    "weeks": {
     "1": 6.5,
@@ -13090,7 +13090,7 @@
    "injuryStatus": "INJURY_RESERVE",
    "name": "Drew Stevens",
    "nfl": "WSH",
-   "onTeamId": 4,
+   "onTeamId": 0,
    "pos": "K",
    "weeks": {
     "1": 4.0,
