@@ -2755,7 +2755,7 @@
   },
   "17372": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Boswell",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -3110,7 +3110,7 @@
   },
   "2976212": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Stefon Diggs",
    "nfl": "WSH",
    "onTeamId": 1,
@@ -3276,7 +3276,7 @@
   },
   "3042519": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Aaron Jones Sr.",
    "nfl": "MIN",
    "onTeamId": 4,
@@ -3765,7 +3765,7 @@
   },
   "3116389": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Samaje Perine",
    "nfl": "CIN",
    "onTeamId": 6,
@@ -3933,7 +3933,7 @@
   },
   "3123076": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "David Njoku",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -4363,7 +4363,7 @@
   },
   "3915511": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Joe Burrow",
    "nfl": "CIN",
    "onTeamId": 10,
@@ -5217,7 +5217,7 @@
   },
   "4047365": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Josh Jacobs",
    "nfl": "GB",
    "onTeamId": 5,
@@ -6084,7 +6084,7 @@
   },
   "4248528": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Christian Watson",
    "nfl": "GB",
    "onTeamId": 13,
@@ -6456,7 +6456,7 @@
   },
   "4360310": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Trevor Lawrence",
    "nfl": "JAX",
    "onTeamId": 13,
@@ -7259,7 +7259,7 @@
   },
   "4362619": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Rodriguez Jr.",
    "nfl": "JAX",
    "onTeamId": 1,
@@ -8031,7 +8031,7 @@
   },
   "4426385": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Zach Charbonnet",
    "nfl": "SEA",
    "onTeamId": 8,
@@ -8223,7 +8223,7 @@
   },
   "4427095": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "DeMario Douglas",
    "nfl": "NE",
    "onTeamId": 0,
@@ -8805,7 +8805,7 @@
   },
   "4429684": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Anthony Gould",
    "nfl": "IND",
    "onTeamId": 0,
@@ -9584,7 +9584,7 @@
   },
   "4432665": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Brock Bowers",
    "nfl": "LV",
    "onTeamId": 3,
@@ -11551,7 +11551,7 @@
   },
   "4688552": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Keleki Latu",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -11828,7 +11828,7 @@
   },
   "4695883": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jalen Coker",
    "nfl": "CAR",
    "onTeamId": 6,
@@ -12703,7 +12703,7 @@
   },
   "4870808": {
    "adp": 170.0,
-   "injuryStatus": "INJURY_RESERVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jeremiyah Love",
    "nfl": "ARI",
    "onTeamId": 10,
@@ -12871,7 +12871,7 @@
   },
   "4880281": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jordyn Tyson",
    "nfl": "NO",
    "onTeamId": 10,
@@ -13135,7 +13135,7 @@
   },
   "5081432": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Antonio Williams",
    "nfl": "WSH",
    "onTeamId": 0,
