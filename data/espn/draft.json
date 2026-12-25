@@ -2508,7 +2508,7 @@
   },
   "15168": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Case Keenum",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -6037,7 +6037,7 @@
   },
   "4243315": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Salvon Ahmed",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -12400,7 +12400,7 @@
   },
   "4819231": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Kaleb Johnson",
    "nfl": "GB",
    "onTeamId": 0,
