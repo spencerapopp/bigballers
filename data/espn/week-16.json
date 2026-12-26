@@ -43,7 +43,7 @@
       "playerId": 4361370,
       "points": 0.0,
       "pos": "WR",
-      "proj": 12.89,
+      "proj": 12.88,
       "slot": "WR"
      },
      {
@@ -99,7 +99,7 @@
       "playerId": 4569987,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.07,
+      "proj": 13.1,
       "slot": "RB"
      },
      {
@@ -127,7 +127,7 @@
       "playerId": -16003,
       "points": 13.0,
       "pos": "D/ST",
-      "proj": 8.59,
+      "proj": 8.51,
       "slot": "D/ST"
      },
      {
@@ -217,7 +217,7 @@
     ],
     "points": 0.0,
     "pointsLive": 23.1,
-    "projected": 106.73282625,
+    "projected": 106.7639922,
     "teamId": 3
    },
    "home": {
@@ -231,9 +231,9 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4362628,
-      "points": 0.0,
+      "points": 11.5,
       "pos": "WR",
-      "proj": 16.82,
+      "proj": 16.44,
       "slot": "WR"
      },
      {
@@ -275,7 +275,7 @@
       "playerId": 4685472,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.96,
+      "proj": 12.0,
       "slot": "WR"
      },
      {
@@ -331,7 +331,7 @@
       "playerId": 3046779,
       "points": 0.0,
       "pos": "QB",
-      "proj": 21.23,
+      "proj": 21.29,
       "slot": "QB"
      },
      {
@@ -434,8 +434,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 28.3,
-    "projected": 128.00327535,
+    "pointsLive": 39.8,
+    "projected": 127.52663127,
     "teamId": 11
    },
    "week": 16,
@@ -579,7 +579,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429084,
-      "points": 0.0,
+      "points": 9.35,
       "pos": "QB",
       "proj": 19.71,
       "slot": "BE"
@@ -635,7 +635,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4360234,
-      "points": 0.0,
+      "points": 11.0,
       "pos": "K",
       "proj": 8.16,
       "slot": "K"
@@ -656,8 +656,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 19.75,
-    "projected": 114.49025789,
+    "pointsLive": 30.75,
+    "projected": 119.69081834,
     "teamId": 13
    },
    "home": {
@@ -757,7 +757,7 @@
       "playerId": 4241416,
       "points": 0.0,
       "pos": "RB",
-      "proj": 18.16,
+      "proj": 18.18,
       "slot": "FLEX"
      },
      {
@@ -785,7 +785,7 @@
       "playerId": 4832800,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.7,
+      "proj": 9.69,
       "slot": "WR"
      },
      {
@@ -855,7 +855,7 @@
       "playerId": -16033,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 10.83,
+      "proj": 10.93,
       "slot": "D/ST"
      },
      {
@@ -875,7 +875,7 @@
     ],
     "points": 0.0,
     "pointsLive": 13.5,
-    "projected": 112.15157923,
+    "projected": 112.25809953,
     "teamId": 8
    },
    "week": 16,
@@ -1105,13 +1105,13 @@
       "playerId": 4038815,
       "points": 0.0,
       "pos": "RB",
-      "proj": 8.76,
+      "proj": 9.12,
       "slot": "RB"
      }
     ],
     "points": 0.0,
     "pointsLive": 29.4,
-    "projected": 87.09523949,
+    "projected": 87.44707318,
     "teamId": 5
    },
    "home": {
@@ -1343,7 +1343,7 @@
     ],
     "points": 0.0,
     "pointsLive": 22.7,
-    "projected": 122.63681504,
+    "projected": 122.63563577,
     "teamId": 7
    },
    "week": 16,
@@ -1361,7 +1361,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4242335,
-      "points": 0.0,
+      "points": 9.8,
       "pos": "RB",
       "proj": 16.2,
       "slot": "FLEX"
@@ -1517,7 +1517,7 @@
       "playerId": 4047650,
       "points": 0.0,
       "pos": "WR",
-      "proj": 9.07,
+      "proj": 9.03,
       "slot": "BE"
      },
      {
@@ -1578,8 +1578,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 11.5,
-    "projected": 109.7592995,
+    "pointsLive": 21.3,
+    "projected": 108.04036462,
     "teamId": 1
    },
    "home": {
@@ -1623,7 +1623,7 @@
       "playerId": 4595348,
       "points": 0.0,
       "pos": "WR",
-      "proj": 12.02,
+      "proj": 12.03,
       "slot": "WR"
      },
      {
@@ -1651,7 +1651,7 @@
       "playerId": 4426388,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.11,
+      "proj": 11.1,
       "slot": "FLEX"
      },
      {
@@ -1803,15 +1803,15 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4571557,
-      "points": 0.0,
+      "points": 3.0,
       "pos": "K",
       "proj": 9.86,
       "slot": "K"
      }
     ],
     "points": 0.0,
-    "pointsLive": 22.9,
-    "projected": 106.45123462,
+    "pointsLive": 25.9,
+    "projected": 102.45390002,
     "teamId": 4
    },
    "week": 16,
@@ -1836,8 +1836,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Chase Brown",
       "nfl": "CIN",
       "pctOwned": 0,
@@ -1845,7 +1845,7 @@
       "playerId": 4362238,
       "points": 0.0,
       "pos": "RB",
-      "proj": 13.13,
+      "proj": 0.0,
       "slot": "RB"
      },
      {
@@ -1873,7 +1873,7 @@
       "playerId": 4239993,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.26,
+      "proj": 11.01,
       "slot": "FLEX"
      },
      {
@@ -1887,7 +1887,7 @@
       "playerId": 4678008,
       "points": 0.0,
       "pos": "RB",
-      "proj": 4.27,
+      "proj": 4.28,
       "slot": "BE"
      },
      {
@@ -1969,7 +1969,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16004,
-      "points": 0.0,
+      "points": 22.0,
       "pos": "D/ST",
       "proj": 8.83,
       "slot": "D/ST"
@@ -2046,8 +2046,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 38.45,
-    "projected": 111.64911272,
+    "pointsLive": 60.45,
+    "projected": 99.80094581,
     "teamId": 2
    },
    "home": {
@@ -2063,7 +2063,7 @@
       "playerId": 4374302,
       "points": 0.0,
       "pos": "WR",
-      "proj": 15.01,
+      "proj": 15.0,
       "slot": "WR"
      },
      {
@@ -2103,9 +2103,9 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3915511,
-      "points": 0.0,
+      "points": 14.6,
       "pos": "QB",
-      "proj": 23.41,
+      "proj": 23.2,
       "slot": "QB"
      },
      {
@@ -2278,8 +2278,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 20.0,
-    "projected": 105.79723082,
+    "pointsLive": 34.6,
+    "projected": 103.68555926,
     "teamId": 10
    },
    "week": 16,
@@ -2327,7 +2327,7 @@
       "playerId": 4696981,
       "points": 0.0,
       "pos": "RB",
-      "proj": 9.32,
+      "proj": 9.48,
       "slot": "RB"
      },
      {
@@ -2397,7 +2397,7 @@
       "playerId": 4372780,
       "points": 0.0,
       "pos": "TE",
-      "proj": 7.75,
+      "proj": 7.77,
       "slot": "TE"
      },
      {
@@ -2409,9 +2409,9 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3116389,
-      "points": 0.0,
+      "points": 23.0,
       "pos": "RB",
-      "proj": 6.34,
+      "proj": 14.39,
       "slot": "BE"
      },
      {
@@ -2437,7 +2437,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4686468,
-      "points": 0.0,
+      "points": 2.1,
       "pos": "RB",
       "proj": 4.38,
       "slot": "FLEX"
@@ -2481,7 +2481,7 @@
       "playerId": 4432762,
       "points": 0.0,
       "pos": "QB",
-      "proj": 17.2,
+      "proj": 17.17,
       "slot": "BE"
      },
      {
@@ -2500,8 +2500,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 40.65,
-    "projected": 104.59760109,
+    "pointsLive": 42.75,
+    "projected": 103.76269916,
     "teamId": 6
    },
    "home": {
@@ -2517,7 +2517,7 @@
       "playerId": 4429795,
       "points": 0.0,
       "pos": "RB",
-      "proj": 24.82,
+      "proj": 24.81,
       "slot": "RB"
      },
      {
@@ -2557,7 +2557,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4431459,
-      "points": 0.0,
+      "points": 6.0,
       "pos": "TE",
       "proj": 7.93,
       "slot": "TE"
@@ -2732,8 +2732,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 20.05,
-    "projected": 111.17587849,
+    "pointsLive": 26.05,
+    "projected": 111.53313741,
     "teamId": 9
    },
    "week": 16,

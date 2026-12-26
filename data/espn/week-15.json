@@ -1291,7 +1291,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Chris Boswell",
       "nfl": "PIT",
       "pctOwned": 0,
@@ -2554,8 +2554,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Chase Brown",
       "nfl": "CIN",
       "pctOwned": 0,
