@@ -2941,7 +2941,7 @@
   },
   "2576925": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Darren Waller",
    "nfl": "CAR",
    "onTeamId": 0,
@@ -3393,7 +3393,7 @@
   },
   "3043275": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Austin Hooper",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -3975,7 +3975,7 @@
   },
   "3123076": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "David Njoku",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -5518,7 +5518,7 @@
   },
   "4240391": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tommy DeVito",
    "nfl": "NE",
    "onTeamId": 0,
@@ -7003,7 +7003,7 @@
   },
   "4361372": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jeremy Ruckert",
    "nfl": "NYJ",
    "onTeamId": 0,
@@ -9295,7 +9295,7 @@
   },
   "4430968": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kimani Vidal",
    "nfl": "LAC",
    "onTeamId": 0,
@@ -10192,7 +10192,7 @@
   },
   "4569173": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Rhamondre Stevenson",
    "nfl": "NE",
    "onTeamId": 9,
@@ -10832,7 +10832,7 @@
   },
   "4608686": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Kyle Monangai",
    "nfl": "CHI",
    "onTeamId": 11,
@@ -12003,7 +12003,7 @@
   },
   "4695883": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jalen Coker",
    "nfl": "CAR",
    "onTeamId": 6,
@@ -12525,7 +12525,7 @@
   },
   "4808839": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Isaiah Bond",
    "nfl": "CLE",
    "onTeamId": 0,
@@ -13010,7 +13010,7 @@
   },
   "4879276": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Bryce Lance",
    "nfl": "NO",
    "onTeamId": 0,

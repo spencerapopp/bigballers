@@ -275,7 +275,7 @@
       "playerId": 4685472,
       "points": 0.0,
       "pos": "WR",
-      "proj": 12.0,
+      "proj": 11.27,
       "slot": "WR"
      },
      {
@@ -309,7 +309,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Kyle Monangai",
       "nfl": "CHI",
       "pctOwned": 0,
@@ -435,7 +435,7 @@
     ],
     "points": 0.0,
     "pointsLive": 39.8,
-    "projected": 122.77838472,
+    "projected": 122.04911742,
     "teamId": 11
    },
    "week": 16,
@@ -469,7 +469,7 @@
       "playerId": 4685382,
       "points": 0.0,
       "pos": "RB",
-      "proj": 14.43,
+      "proj": 13.42,
       "slot": "RB"
      },
      {
@@ -657,7 +657,7 @@
     ],
     "points": 0.0,
     "pointsLive": 32.75,
-    "projected": 119.33478478,
+    "projected": 118.32255738,
     "teamId": 13
    },
    "home": {
@@ -729,7 +729,7 @@
       "playerId": 4430027,
       "points": 0.0,
       "pos": "TE",
-      "proj": 8.01,
+      "proj": 7.99,
       "slot": "TE"
      },
      {
@@ -757,7 +757,7 @@
       "playerId": 4241416,
       "points": 0.0,
       "pos": "RB",
-      "proj": 18.18,
+      "proj": 17.72,
       "slot": "FLEX"
      },
      {
@@ -875,7 +875,7 @@
     ],
     "points": 0.0,
     "pointsLive": 13.5,
-    "projected": 112.25809953,
+    "projected": 111.78267575,
     "teamId": 8
    },
    "week": 16,
@@ -1021,7 +1021,7 @@
       "playerId": -16016,
       "points": 11.0,
       "pos": "D/ST",
-      "proj": 10.82,
+      "proj": 10.83,
       "slot": "BE"
      },
      {
@@ -1343,7 +1343,7 @@
     ],
     "points": 0.0,
     "pointsLive": 28.7,
-    "projected": 119.38655129,
+    "projected": 119.3864027,
     "teamId": 7
    },
    "week": 16,
@@ -1651,7 +1651,7 @@
       "playerId": 4426388,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.1,
+      "proj": 12.21,
       "slot": "FLEX"
      },
      {
@@ -1811,7 +1811,7 @@
     ],
     "points": 0.0,
     "pointsLive": 37.9,
-    "projected": 102.26642273,
+    "projected": 103.37074853,
     "teamId": 4
    },
    "week": 16,
@@ -1887,7 +1887,7 @@
       "playerId": 4678008,
       "points": 0.0,
       "pos": "RB",
-      "proj": 4.28,
+      "proj": 4.26,
       "slot": "BE"
      },
      {
@@ -2063,7 +2063,7 @@
       "playerId": 4374302,
       "points": 0.0,
       "pos": "WR",
-      "proj": 15.0,
+      "proj": 12.33,
       "slot": "WR"
      },
      {
@@ -2279,7 +2279,7 @@
     ],
     "points": 0.0,
     "pointsLive": 46.15,
-    "projected": 108.53389431,
+    "projected": 105.86032148,
     "teamId": 10
    },
    "week": 16,
@@ -2375,7 +2375,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Jalen Coker",
       "nfl": "CAR",
       "pctOwned": 0,
@@ -2383,7 +2383,7 @@
       "playerId": 4695883,
       "points": 0.0,
       "pos": "WR",
-      "proj": 0.0,
+      "proj": 9.04,
       "slot": "BE"
      },
      {
@@ -2397,7 +2397,7 @@
       "playerId": 4372780,
       "points": 0.0,
       "pos": "TE",
-      "proj": 7.77,
+      "proj": 7.63,
       "slot": "TE"
      },
      {
@@ -2501,7 +2501,7 @@
     ],
     "points": 0.0,
     "pointsLive": 44.25,
-    "projected": 103.99735862,
+    "projected": 103.85627651,
     "teamId": 6
    },
    "home": {
@@ -2517,7 +2517,7 @@
       "playerId": 4429795,
       "points": 0.0,
       "pos": "RB",
-      "proj": 24.81,
+      "proj": 24.82,
       "slot": "RB"
      },
      {
@@ -2573,13 +2573,13 @@
       "playerId": 4612826,
       "points": 0.0,
       "pos": "WR",
-      "proj": 10.77,
+      "proj": 10.83,
       "slot": "WR"
      },
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Rhamondre Stevenson",
       "nfl": "NE",
       "pctOwned": 0,
@@ -2733,7 +2733,7 @@
     ],
     "points": 0.0,
     "pointsLive": 38.35,
-    "projected": 121.54173601,
+    "projected": 121.60637558,
     "teamId": 9
    },
    "week": 16,
