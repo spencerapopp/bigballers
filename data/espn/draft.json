@@ -2540,7 +2540,7 @@
   },
   "15168": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Case Keenum",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -2875,7 +2875,7 @@
   },
   "2573079": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Carson Wentz",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -3431,7 +3431,7 @@
   },
   "3043275": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Austin Hooper",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -3728,7 +3728,7 @@
   },
   "3055899": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Harrison Butker",
    "nfl": "KC",
    "onTeamId": 0,
@@ -6122,7 +6122,7 @@
   },
   "4242512": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Malik Willis",
    "nfl": "MIA",
    "onTeamId": 0,
@@ -6222,7 +6222,7 @@
   },
   "4243315": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Salvon Ahmed",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -6794,7 +6794,7 @@
   },
   "4360637": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Jeshaun Jones",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -9947,7 +9947,7 @@
   },
   "4432722": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Athan Kaliakmanis",
    "nfl": "WSH",
    "onTeamId": 0,
@@ -12740,7 +12740,7 @@
   },
   "4808839": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Isaiah Bond",
    "nfl": "CLE",
    "onTeamId": 0,
@@ -12765,7 +12765,7 @@
   },
   "4819231": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Kaleb Johnson",
    "nfl": "GB",
    "onTeamId": 0,
@@ -13240,7 +13240,7 @@
   },
   "4879276": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "ACTIVE",
    "name": "Bryce Lance",
    "nfl": "NO",
    "onTeamId": 0,

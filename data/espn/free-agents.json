@@ -390,7 +390,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Malachi Fields",
    "nfl": "NYG",
-   "pctOwned": 29.4,
+   "pctOwned": 29.5,
    "pctStarted": 5.2,
    "playerId": 4682648,
    "pos": "WR",
@@ -422,8 +422,8 @@
   },
   {
    "acquisitionType": null,
-   "injured": true,
-   "injuryStatus": "OUT",
+   "injured": false,
+   "injuryStatus": "ACTIVE",
    "name": "Harrison Butker",
    "nfl": "KC",
    "pctOwned": 28.3,
@@ -675,18 +675,6 @@
   {
    "acquisitionType": null,
    "injured": false,
-   "injuryStatus": "QUESTIONABLE",
-   "name": "Isiah Pacheco",
-   "nfl": "DET",
-   "pctOwned": 18.1,
-   "pctStarted": 0.7,
-   "playerId": 4361529,
-   "pos": "RB",
-   "slot": null
-  },
-  {
-   "acquisitionType": null,
-   "injured": false,
    "injuryStatus": "ACTIVE",
    "name": "Ryan Flournoy",
    "nfl": "DAL",
@@ -694,6 +682,18 @@
    "pctStarted": 2.4,
    "playerId": 5083754,
    "pos": "WR",
+   "slot": null
+  },
+  {
+   "acquisitionType": null,
+   "injured": false,
+   "injuryStatus": "QUESTIONABLE",
+   "name": "Isiah Pacheco",
+   "nfl": "DET",
+   "pctOwned": 18.1,
+   "pctStarted": 0.7,
+   "playerId": 4361529,
+   "pos": "RB",
    "slot": null
   },
   {
@@ -714,7 +714,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Devin Singletary",
    "nfl": "NYG",
-   "pctOwned": 16.8,
+   "pctOwned": 16.7,
    "pctStarted": 1.9,
    "playerId": 4040761,
    "pos": "RB",

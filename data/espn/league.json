@@ -1465,7 +1465,7 @@
      "name": "Bhayshul Tuten",
      "nfl": "JAX",
      "pctOwned": 95.6,
-     "pctStarted": 73.8,
+     "pctStarted": 73.7,
      "playerId": 4882093,
      "pos": "RB",
      "slot": "RB"
@@ -1635,7 +1635,7 @@
      "name": "Jameson Williams",
      "nfl": "DET",
      "pctOwned": 93.8,
-     "pctStarted": 67.5,
+     "pctStarted": 67.6,
      "playerId": 4426388,
      "pos": "WR",
      "slot": "FLEX"
@@ -2653,7 +2653,7 @@
      "name": "Lions D/ST",
      "nfl": "DET",
      "pctOwned": 59.6,
-     "pctStarted": 49.7,
+     "pctStarted": 49.6,
      "playerId": -16008,
      "pos": "D/ST",
      "slot": "BE"
@@ -3003,7 +3003,7 @@
      "name": "Amon-Ra St. Brown",
      "nfl": "DET",
      "pctOwned": 99.9,
-     "pctStarted": 85.6,
+     "pctStarted": 85.4,
      "playerId": 4374302,
      "pos": "WR",
      "slot": "WR"
