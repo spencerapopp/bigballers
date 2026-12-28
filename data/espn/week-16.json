@@ -69,7 +69,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4882093,
-      "points": 8.8,
+      "points": 11.5,
       "pos": "RB",
       "proj": 17.4,
       "slot": "RB"
@@ -216,8 +216,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 80.5,
-    "projected": 93.76104622,
+    "pointsLive": 83.2,
+    "projected": 83.2,
     "teamId": 3
    },
    "home": {
@@ -259,7 +259,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4361579,
-      "points": 0.9,
+      "points": 5.4,
       "pos": "RB",
       "proj": 15.17,
       "slot": "FLEX"
@@ -371,7 +371,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16030,
-      "points": 16.0,
+      "points": 7.0,
       "pos": "D/ST",
       "proj": 8.5,
       "slot": "BE"
@@ -385,7 +385,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4686361,
-      "points": 2.0,
+      "points": 18.0,
       "pos": "K",
       "proj": 11.3,
       "slot": "K"
@@ -434,8 +434,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 80.1,
-    "projected": 121.56917502,
+    "pointsLive": 100.6,
+    "projected": 121.88928248,
     "teamId": 11
    },
    "week": 16,
@@ -509,7 +509,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4360310,
-      "points": 8.25,
+      "points": 16.05,
       "pos": "QB",
       "proj": 23.33,
       "slot": "QB"
@@ -656,8 +656,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 104.3,
-    "projected": 122.08614225,
+    "pointsLive": 112.1,
+    "projected": 112.1,
     "teamId": 13
    },
    "home": {
@@ -977,7 +977,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3916433,
-      "points": 9.4,
+      "points": 13.6,
       "pos": "WR",
       "proj": 9.4,
       "slot": "WR"
@@ -1110,8 +1110,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 78.1,
-    "projected": 85.2689942,
+    "pointsLive": 82.3,
+    "projected": 82.3,
     "teamId": 5
    },
    "home": {
@@ -1265,7 +1265,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4426354,
-      "points": 2.5,
+      "points": 26.3,
       "pos": "WR",
       "proj": 11.85,
       "slot": "FLEX"
@@ -1342,8 +1342,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 75.35,
-    "projected": 84.38036844,
+    "pointsLive": 99.15,
+    "projected": 99.15,
     "teamId": 7
    },
    "week": 16,
@@ -1417,7 +1417,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 2577417,
-      "points": -0.25,
+      "points": 24.75,
       "pos": "QB",
       "proj": 21.32,
       "slot": "QB"
@@ -1501,7 +1501,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4362619,
-      "points": 0.0,
+      "points": 0.3,
       "pos": "RB",
       "proj": 1.68,
       "slot": "BE"
@@ -1578,8 +1578,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 102.45,
-    "projected": 118.69919874,
+    "pointsLive": 127.45,
+    "projected": 127.45,
     "teamId": 1
    },
    "home": {
@@ -1587,13 +1587,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "CeeDee Lamb",
       "nfl": "DAL",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4241389,
-      "points": 1.3,
+      "points": 9.2,
       "pos": "WR",
       "proj": 16.03,
       "slot": "WR"
@@ -1733,7 +1733,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4430539,
-      "points": 2.2,
+      "points": 6.0,
       "pos": "TE",
       "proj": 5.61,
       "slot": "BE"
@@ -1810,8 +1810,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 57.1,
-    "projected": 93.55872224,
+    "pointsLive": 65.0,
+    "projected": 89.24238729,
     "teamId": 4
    },
    "week": 16,
@@ -1899,7 +1899,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4432620,
-      "points": 0.0,
+      "points": 1.4,
       "pos": "WR",
       "proj": 14.17,
       "slot": "WR"
@@ -1991,7 +1991,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Josh Cameron",
       "nfl": "JAX",
       "pctOwned": 0,
@@ -2046,8 +2046,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 90.35,
-    "projected": 101.15472162,
+    "pointsLive": 91.75,
+    "projected": 91.75,
     "teamId": 2
    },
    "home": {
@@ -2201,7 +2201,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4241985,
-      "points": 2.6,
+      "points": 9.4,
       "pos": "RB",
       "proj": 7.3,
       "slot": "BE"
@@ -2353,7 +2353,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3953687,
-      "points": 5.0,
+      "points": 8.0,
       "pos": "K",
       "proj": 8.37,
       "slot": "K"
@@ -2500,8 +2500,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 67.55,
-    "projected": 83.41158382,
+    "pointsLive": 70.55,
+    "projected": 80.03469608,
     "teamId": 6
    },
    "home": {

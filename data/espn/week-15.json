@@ -1401,7 +1401,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "CeeDee Lamb",
       "nfl": "DAL",
       "pctOwned": 0,
@@ -2709,7 +2709,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Josh Cameron",
       "nfl": "JAX",
       "pctOwned": 0,
