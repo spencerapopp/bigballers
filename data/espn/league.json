@@ -909,7 +909,7 @@
      "name": "Chris Rodriguez Jr.",
      "nfl": "JAX",
      "pctOwned": 25.9,
-     "pctStarted": 2.8,
+     "pctStarted": 2.7,
      "playerId": 4362619,
      "pos": "RB",
      "slot": "BE"
@@ -1513,7 +1513,7 @@
      "name": "Justin Jefferson",
      "nfl": "MIN",
      "pctOwned": 99.9,
-     "pctStarted": 97.8,
+     "pctStarted": 97.7,
      "playerId": 4262921,
      "pos": "WR",
      "slot": "WR"
@@ -1695,7 +1695,7 @@
      "name": "Christian McCaffrey",
      "nfl": "SF",
      "pctOwned": 99.9,
-     "pctStarted": 98.6,
+     "pctStarted": 98.5,
      "playerId": 3117251,
      "pos": "RB",
      "slot": "RB"
@@ -1948,8 +1948,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Jakobi Meyers",
      "nfl": "JAX",
-     "pctOwned": 80.9,
-     "pctStarted": 31.7,
+     "pctOwned": 80.8,
+     "pctStarted": 31.8,
      "playerId": 3916433,
      "pos": "WR",
      "slot": "WR"
@@ -2022,7 +2022,7 @@
      "injuryStatus": "ACTIVE",
      "name": "Samaje Perine",
      "nfl": "CIN",
-     "pctOwned": 37.5,
+     "pctOwned": 37.6,
      "pctStarted": 12.1,
      "playerId": 3116389,
      "pos": "RB",
@@ -2212,8 +2212,8 @@
     },
     {
      "acquisitionType": "ADD",
-     "injured": true,
-     "injuryStatus": "OUT",
+     "injured": false,
+     "injuryStatus": "QUESTIONABLE",
      "name": "Mike Washington Jr.",
      "nfl": "LV",
      "pctOwned": 12.4,
@@ -3003,7 +3003,7 @@
      "name": "Amon-Ra St. Brown",
      "nfl": "DET",
      "pctOwned": 99.9,
-     "pctStarted": 86.0,
+     "pctStarted": 85.8,
      "playerId": 4374302,
      "pos": "WR",
      "slot": "WR"
@@ -3076,8 +3076,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Jaguars D/ST",
      "nfl": "JAX",
-     "pctOwned": 59.3,
-     "pctStarted": 37.1,
+     "pctOwned": 59.2,
+     "pctStarted": 37.0,
      "playerId": -16030,
      "pos": "D/ST",
      "slot": "BE"
@@ -3149,7 +3149,7 @@
      "name": "Cam Little",
      "nfl": "JAX",
      "pctOwned": 95.0,
-     "pctStarted": 91.5,
+     "pctStarted": 91.4,
      "playerId": 4686361,
      "pos": "K",
      "slot": "K"
@@ -3160,8 +3160,8 @@
      "injuryStatus": "ACTIVE",
      "name": "Jared Goff",
      "nfl": "DET",
-     "pctOwned": 91.0,
-     "pctStarted": 48.9,
+     "pctOwned": 90.9,
+     "pctStarted": 48.8,
      "playerId": 3046779,
      "pos": "QB",
      "slot": "QB"

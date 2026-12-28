@@ -417,8 +417,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Travis Hunter",
       "nfl": "JAX",
       "pctOwned": 0,
@@ -593,8 +593,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Mike Washington Jr.",
       "nfl": "LV",
       "pctOwned": 0,
