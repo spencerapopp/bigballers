@@ -10065,7 +10065,7 @@
   },
   "4433970": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "J.J. McCarthy",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -11273,7 +11273,7 @@
   },
   "4683062": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Xavier Worthy",
    "nfl": "KC",
    "onTeamId": 4,

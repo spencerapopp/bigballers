@@ -30,7 +30,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 10.76,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -86,7 +86,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 17.59,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
@@ -100,7 +100,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 9.96,
-      "slot": "BE"
+      "slot": "K"
      },
      {
       "acquisitionType": null,
@@ -198,7 +198,7 @@
       "points": 0.0,
       "pos": "K",
       "proj": 8.95,
-      "slot": "K"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -217,7 +217,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 111.63522244,
+    "projected": 119.47603027,
     "teamId": 13
    },
    "home": {
@@ -2125,7 +2125,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Xavier Worthy",
       "nfl": "KC",
       "pctOwned": 0,
