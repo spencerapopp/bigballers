@@ -329,7 +329,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 3046779,
-      "points": 0.0,
+      "points": 13.25,
       "pos": "QB",
       "proj": 21.29,
       "slot": "QB"
@@ -434,8 +434,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 100.6,
-    "projected": 121.88928248,
+    "pointsLive": 113.85,
+    "projected": 114.40139242,
     "teamId": 11
    },
    "week": 16,
@@ -727,7 +727,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4430027,
-      "points": 0.0,
+      "points": 4.0,
       "pos": "TE",
       "proj": 7.99,
       "slot": "TE"
@@ -874,8 +874,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 88.4,
-    "projected": 96.39088715,
+    "pointsLive": 92.4,
+    "projected": 92.60696398,
     "teamId": 8
    },
    "week": 16,
@@ -1321,7 +1321,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4360516,
-      "points": 0.0,
+      "points": 4.8,
       "pos": "RB",
       "proj": 6.61,
       "slot": "BE"
@@ -1621,7 +1621,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4595348,
-      "points": 0.0,
+      "points": 5.1,
       "pos": "WR",
       "proj": 12.03,
       "slot": "WR"
@@ -1649,7 +1649,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4426388,
-      "points": 0.0,
+      "points": 13.0,
       "pos": "WR",
       "proj": 12.21,
       "slot": "FLEX"
@@ -1810,8 +1810,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 65.0,
-    "projected": 89.24238729,
+    "pointsLive": 83.1,
+    "projected": 83.72787783,
     "teamId": 4
    },
    "week": 16,
@@ -1836,8 +1836,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "ACTIVE",
       "name": "Chase Brown",
       "nfl": "CIN",
       "pctOwned": 0,
@@ -2055,13 +2055,13 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Amon-Ra St. Brown",
       "nfl": "DET",
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4374302,
-      "points": 0.0,
+      "points": 12.9,
       "pos": "WR",
       "proj": 12.33,
       "slot": "WR"
@@ -2131,7 +2131,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4361050,
-      "points": 0.0,
+      "points": 14.2,
       "pos": "TE",
       "proj": 11.06,
       "slot": "TE"
@@ -2278,8 +2278,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 98.25,
-    "projected": 121.6431481,
+    "pointsLive": 125.35,
+    "projected": 125.95588254,
     "teamId": 10
    },
    "week": 16,
@@ -2325,7 +2325,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4696981,
-      "points": 0.0,
+      "points": 3.3,
       "pos": "RB",
       "proj": 9.48,
       "slot": "RB"
@@ -2403,7 +2403,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Samaje Perine",
       "nfl": "CIN",
       "pctOwned": 0,
@@ -2500,8 +2500,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 70.55,
-    "projected": 80.03469608,
+    "pointsLive": 73.85,
+    "projected": 74.09565363,
     "teamId": 6
    },
    "home": {
@@ -2515,7 +2515,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4429795,
-      "points": 0.0,
+      "points": 21.4,
       "pos": "RB",
       "proj": 24.82,
       "slot": "RB"
@@ -2683,7 +2683,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4689936,
-      "points": 0.0,
+      "points": 4.0,
       "pos": "K",
       "proj": 9.59,
       "slot": "K"
@@ -2711,7 +2711,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16008,
-      "points": 0.0,
+      "points": 11.0,
       "pos": "D/ST",
       "proj": 10.76,
       "slot": "BE"
@@ -2732,8 +2732,8 @@
      }
     ],
     "points": 0.0,
-    "pointsLive": 79.45,
-    "projected": 113.85570019,
+    "pointsLive": 104.85,
+    "projected": 105.74110763,
     "teamId": 9
    },
    "week": 16,
