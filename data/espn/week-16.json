@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "games": [
   {
    "away": {
@@ -215,9 +215,9 @@
       "slot": "FLEX"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 83.2,
-    "projected": 83.2,
+    "points": 83.2,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 3
    },
    "home": {
@@ -392,8 +392,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,
@@ -433,13 +433,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 113.85,
-    "projected": 114.40139242,
+    "points": 113.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 11
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -655,17 +655,17 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 112.1,
-    "projected": 112.1,
+    "points": 112.1,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 13
    },
    "home": {
     "players": [
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Bijan Robinson",
       "nfl": "ATL",
       "pctOwned": 0,
@@ -762,8 +762,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Zach Charbonnet",
       "nfl": "SEA",
       "pctOwned": 0,
@@ -873,13 +873,13 @@
       "slot": "K"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 92.4,
-    "projected": 92.60696398,
+    "points": 92.4,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 8
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -942,8 +942,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Carnell Tate",
       "nfl": "TEN",
       "pctOwned": 0,
@@ -1109,9 +1109,9 @@
       "slot": "RB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 82.3,
-    "projected": 82.3,
+    "points": 82.3,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 5
    },
    "home": {
@@ -1132,8 +1132,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Drake London",
       "nfl": "ATL",
       "pctOwned": 0,
@@ -1341,13 +1341,13 @@
       "slot": "WR"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 99.15,
-    "projected": 99.15,
+    "points": 99.15,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 7
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -1577,9 +1577,9 @@
       "slot": "D/ST"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 127.45,
-    "projected": 127.45,
+    "points": 127.45,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 1
    },
    "home": {
@@ -1809,13 +1809,13 @@
       "slot": "K"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 83.1,
-    "projected": 83.72787783,
+    "points": 83.1,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 4
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "AWAY"
   },
   {
    "away": {
@@ -2032,8 +2032,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Treylon Burks",
       "nfl": "WSH",
       "pctOwned": 0,
@@ -2045,9 +2045,9 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 91.75,
-    "projected": 91.75,
+    "points": 91.75,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 2
    },
    "home": {
@@ -2131,7 +2131,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": 4361050,
-      "points": 14.2,
+      "points": 19.1,
       "pos": "TE",
       "proj": 11.06,
       "slot": "TE"
@@ -2277,13 +2277,13 @@
       "slot": "RB"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 125.35,
-    "projected": 125.95588254,
+    "points": 130.25,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 10
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "away": {
@@ -2499,9 +2499,9 @@
       "slot": "D/ST"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 73.85,
-    "projected": 74.09565363,
+    "points": 73.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 6
    },
    "home": {
@@ -2509,7 +2509,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Jahmyr Gibbs",
       "nfl": "DET",
       "pctOwned": 0,
@@ -2592,8 +2592,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": true,
-      "injuryStatus": "OUT",
+      "injured": false,
+      "injuryStatus": "QUESTIONABLE",
       "name": "Mike Evans",
       "nfl": "SF",
       "pctOwned": 0,
@@ -2711,7 +2711,7 @@
       "pctOwned": 0,
       "pctStarted": 0,
       "playerId": -16008,
-      "points": 11.0,
+      "points": 12.0,
       "pos": "D/ST",
       "proj": 10.76,
       "slot": "BE"
@@ -2731,13 +2731,13 @@
       "slot": "BE"
      }
     ],
-    "points": 0.0,
-    "pointsLive": 104.85,
-    "projected": 105.74110763,
+    "points": 104.85,
+    "pointsLive": null,
+    "projected": null,
     "teamId": 9
    },
    "week": 16,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   }
  ],
  "week": 16
