@@ -679,8 +679,8 @@ playoffTeams: 6,
 regularSeasonWeeks: 14,
 tiebreaker: "Total points for",
 tradeDeadline: "Dec 4",
-currentWeek: 15,
-updated: "Monday, Dec 28, 2026"
+currentWeek: 16,
+updated: "Tuesday, Dec 29, 2026"
 },
 teams: {
 SAP:  { name: "Saquon my Dak",              manager: "Spencer Popp", abbr: "SAP", color: "#2F6BCB",     note: "League manager" },
@@ -4126,58 +4126,288 @@ bench: [
 ["BE", "Packers D/ST", "GB", "D/ST", 11.23, 13],
 ["BE", "Jordan Addison", "MIN", "WR", 7.4, 20.1]] }
 }
+},
+16: {
+games: [["CHQ", "DB"], ["LHC", "BMD"], ["MAGA", "V3K"], ["SAP", "KRAM"], ["PNB", "DDT"], ["QSG", "ISA"]],
+/* Playoffs round 2. Games 1-2 are the winners bracket semifinals; game 3 is the winners consolation ladder (round-one losers); games 4-6 are ESPN's consolation ladder.
+NFL kickoff windows (Central time). Source: ESPN pro schedule (data/espn/nfl-schedule.json), Week 16. No NFL byes. */
+stage: ["Semifinal", "Semifinal", "Consolation", "Consolation", "Consolation", "Consolation"],
+windows: {
+order: ["THU", "FRI", "SAT", "SUN1", "SUN2", "SNF", "MNF"],
+labels: { THU: "Thu night", FRI: "Christmas", SAT: "Saturday", SUN1: "Sun noon", SUN2: "Sun afternoon", SNF: "Sun night", MNF: "Mon night" },
+detail: { THU: "Texans at Eagles", FRI: "Packers at Bears, 12:00 PM; Bills at Broncos, 3:30 PM; Rams at Seahawks, 7:15 PM", SAT: "Bengals at Colts, 3:30 PM; Commanders at Vikings, 7:00 PM", SUN1: "6 games, 12:00 PM", SUN2: "2 games, 3:05 and 3:25 PM", SNF: "Jaguars at Cowboys", MNF: "Giants at Lions" },
+nfl: { HOU:"THU", PHI:"THU", GB:"FRI", CHI:"FRI", BUF:"FRI", DEN:"FRI", LAR:"FRI", SEA:"FRI", CIN:"SAT", IND:"SAT", WSH:"SAT", MIN:"SAT", LAC:"SUN1", MIA:"SUN1", NE:"SUN1", NYJ:"SUN1", ARI:"SUN1", NO:"SUN1", CAR:"SUN1", PIT:"SUN1", TB:"SUN1", ATL:"SUN1", CLE:"SUN1", BAL:"SUN1", TEN:"SUN2", LV:"SUN2", SF:"SUN2", KC:"SUN2", JAX:"SNF", DAL:"SNF", NYG:"MNF", DET:"MNF" }
+},
+teams: {
+CHQ: { score: 83.2, full: true, proj: 124.65,
+starters: [
+["QB", "Caleb Williams", "CHI", "QB", 23.03, 7.1],
+["RB", "Bhayshul Tuten", "JAX", "RB", 17.4, 11.5],
+["RB", "Jaylen Warren", "PIT", "RB", 13.1, 4.1],
+["WR", "Justin Jefferson", "MIN", "WR", 15.95, 8.9],
+["WR", "Chris Olave", "NO", "WR", 12.88, 15.4],
+["TE", "Brock Bowers", "LV", "TE", 14.31, 14.5],
+["FLEX", "Elic Ayomanor", "TEN", "WR", 10.02, 5.7],
+["D/ST", "Bears D/ST", "CHI", "D/ST", 8.51, 13],
+["K", "Cairo Santos", "CHI", "K", 9.45, 3]],
+bench: [
+["BE", "Colston Loveland", "CHI", "TE", 7.96, 3.7],
+["BE", "Woody Marks", "HOU", "RB", 11.26, 8.9],
+["BE", "Fernando Mendoza", "LV", "QB", 25.12, 12.65],
+["BE", "Jacory Croskey-Merritt", "WSH", "RB", 9.24, 21.7],
+["BE", "Audric Estime", "NO", "RB", 5.6, 22.2],
+["BE", "Commanders D/ST", "WSH", "D/ST", 10.08, 16]] },
+DB: { score: 113.85, full: true, proj: 123.92,
+starters: [
+["QB", "Jared Goff", "DET", "QB", 21.29, 13.25],
+["RB", "D'Andre Swift", "CHI", "RB", 14.46, 21],
+["RB", "Kyle Monangai", "CHI", "RB", 10.77, 7.3],
+["WR", "Ja'Marr Chase", "CIN", "WR", 16.44, 11.5],
+["WR", "Tetairoa McMillan", "CAR", "WR", 11.27, 16.7],
+["TE", "Trey McBride", "ARI", "TE", 11.67, 4.7],
+["FLEX", "Javonte Williams", "DAL", "RB", 15.17, 5.4],
+["D/ST", "Buccaneers D/ST", "TB", "D/ST", 11.55, 16],
+["K", "Cam Little", "JAX", "K", 11.3, 18]],
+bench: [
+["BE", "Jordan Mason", "MIN", "RB", 7.64, 7.5],
+["BE", "Braelon Allen", "NYJ", "RB", 10.84, 20.5],
+["BE", "Kirk Cousins", "MIN", "QB", 17.79, 14.65],
+["BE", "Jaguars D/ST", "JAX", "D/ST", 8.5, 7],
+["BE", "Deebo Samuel Sr.", "SF", "WR", 0, 0],
+["BE", "Pat Bryant", "DEN", "WR", 10.27, 21.1]] },
+LHC: { score: 112.1, full: true, proj: 122.87,
+starters: [
+["QB", "Trevor Lawrence", "JAX", "QB", 23.33, 16.05],
+["RB", "James Cook III", "BUF", "RB", 15.71, 11.6],
+["RB", "Omarion Hampton", "LAC", "RB", 13.42, 9.8],
+["WR", "Zay Flowers", "BAL", "WR", 11.21, 8.4],
+["WR", "Christian Watson", "GB", "WR", 13.42, 8.15],
+["TE", "Gunnar Helm", "TEN", "TE", 7.98, 1.7],
+["FLEX", "Sean Tucker", "TB", "RB", 17.6, 21.4],
+["D/ST", "Saints D/ST", "NO", "D/ST", 12.04, 22],
+["K", "Evan McPherson", "CIN", "K", 8.16, 13]],
+bench: [
+["BE", "Blake Corum", "LAR", "RB", 15.8, 14],
+["BE", "Ka'imi Fairbairn", "HOU", "K", 9.36, 4],
+["BE", "Jonah Coleman", "DEN", "RB", 14.14, 6.7],
+["BE", "Anthony Richardson Sr.", "IND", "QB", 19.71, 17.95],
+["BE", "Harrison Wallace III", "ARI", "WR", 8.11, 7],
+["BE", "Tank Bigsby", "PHI", "RB", 10.98, 12.7]] },
+BMD: { score: 92.4, full: true, proj: 118.98,
+starters: [
+["QB", "Brock Purdy", "SF", "QB", 23.08, 1.2],
+["RB", "Kenneth Walker III", "KC", "RB", 18.21, 15.6],
+["RB", "RJ Harvey", "DEN", "RB", 10.15, 10.7],
+["WR", "Nico Collins", "HOU", "WR", 10.56, 2.8],
+["WR", "Denzel Boston", "CLE", "WR", 9.7, 16.4],
+["TE", "Sam LaPorta", "DET", "TE", 7.99, 4],
+["FLEX", "Chuba Hubbard", "CAR", "RB", 17.72, 15.7],
+["D/ST", "Ravens D/ST", "BAL", "D/ST", 10.92, 16],
+["K", "Matt Gay", "LV", "K", 10.65, 10]],
+bench: [
+["BE", "Bijan Robinson", "ATL", "RB", 0, 0],
+["BE", "Emeka Egbuka", "TB", "WR", 8.04, 18.9],
+["BE", "Zach Charbonnet", "SEA", "RB", 0, 0],
+["BE", "Justice Hill", "BAL", "RB", 8.56, 17.8],
+["BE", "Jordan Addison", "MIN", "WR", 9.24, 5.2],
+["BE", "Chiefs D/ST", "KC", "D/ST", 6.63, 21]] },
+MAGA: { score: 82.3, full: true, proj: 90.96,
+starters: [
+["QB", "Patrick Mahomes", "KC", "QB", 17.98, 17.3],
+["RB", "Josh Jacobs", "GB", "RB", 14.63, 4.6],
+["RB", "Rico Dowdle", "PIT", "RB", 9.12, 3.6],
+["WR", "Carnell Tate", "TEN", "WR", 0, 0],
+["WR", "Jakobi Meyers", "JAX", "WR", 9.4, 13.6],
+["TE", "Harold Fannin Jr.", "CLE", "TE", 8.96, 8.4],
+["FLEX", "Konata Mumpfield", "LAR", "WR", 7.09, 10.8],
+["D/ST", "Seahawks D/ST", "SEA", "D/ST", 11.2, 14],
+["K", "Jason Sanders", "NYJ", "K", 12.58, 10]],
+bench: [
+["BE", "Bucky Irving", "TB", "RB", 0, 0],
+["BE", "Jayden Daniels", "WSH", "QB", 15.27, 14.6],
+["BE", "Tre Tucker", "LV", "WR", 8.7, 1.3],
+["BE", "Vikings D/ST", "MIN", "D/ST", 10.83, 11],
+["BE", "Emanuel Wilson", "SEA", "RB", 12.72, 13.9],
+["BE", "Ted Hurst III", "TB", "WR", 8.66, 7.6]] },
+V3K: { score: 99.15, full: true, proj: 116.49,
+starters: [
+["QB", "Cam Ward", "TEN", "QB", 24.42, 6.75],
+["RB", "Quinshon Judkins", "CLE", "RB", 11.5, 4.5],
+["RB", "Brian Robinson Jr.", "ATL", "RB", 13.39, 4.2],
+["WR", "Jaxon Smith-Njigba", "SEA", "WR", 16.54, 22.7],
+["WR", "Xavier Restrepo", "TEN", "WR", 8.54, 5],
+["TE", "George Kittle", "SF", "TE", 10.77, 3.7],
+["FLEX", "George Pickens", "DAL", "WR", 11.85, 26.3],
+["D/ST", "Steelers D/ST", "PIT", "D/ST", 10.23, 20],
+["K", "Will Reichard", "MIN", "K", 9.25, 6]],
+bench: [
+["BE", "Drake London", "ATL", "WR", 0, 0],
+["BE", "Rashee Rice", "KC", "WR", 6.8, 15.6],
+["BE", "Luther Burden III", "CHI", "WR", 10.8, 3.7],
+["BE", "Mike Washington Jr.", "LV", "RB", 7.1, 3.2],
+["BE", "Raheim Sanders", "CLE", "RB", 0.45, 0.9],
+["BE", "Tyrone Tracy Jr.", "NYG", "RB", 6.61, 4.8]] },
+SAP: { score: 127.45, full: true, proj: 108.91,
+starters: [
+["QB", "Dak Prescott", "DAL", "QB", 21.32, 24.75],
+["RB", "Tony Pollard", "TEN", "RB", 20.92, 18],
+["RB", "Tyler Allgeier", "ARI", "RB", 8.43, 14.5],
+["WR", "DJ Moore", "BUF", "WR", 10.64, 11.5],
+["WR", "Stefon Diggs", "WSH", "WR", 8.05, 1.2],
+["TE", "Travis Kelce", "KC", "TE", 9.54, 9.5],
+["FLEX", "Jonathan Taylor", "IND", "RB", 16.2, 12],
+["D/ST", "Raiders D/ST", "LV", "D/ST", 5.95, 20],
+["K", "Chase McLaughlin", "TB", "K", 7.86, 16]],
+bench: [
+["BE", "Saquon Barkley", "PHI", "RB", 0, 0],
+["BE", "Dalton Kincaid", "BUF", "TE", 6.19, 14.6],
+["BE", "Chris Rodriguez Jr.", "JAX", "RB", 1.68, 0.3],
+["BE", "DK Metcalf", "PIT", "WR", 9.03, 6.7],
+["BE", "Josh Downs", "KC", "WR", 6.7, 5.2],
+["BE", "Joe Milton III", "PHI", "QB", 0, 0]] },
+KRAM: { score: 83.1, full: true, proj: 117.38,
+starters: [
+["QB", "Jordan Love", "GB", "QB", 21.7, 18.9],
+["RB", "Christian McCaffrey", "SF", "RB", 17.39, 7.2],
+["RB", "Aaron Jones Sr.", "MIN", "RB", 9.34, 11],
+["WR", "CeeDee Lamb", "DAL", "WR", 16.03, 9.2],
+["WR", "Malik Nabers", "NYG", "WR", 12.03, 5.1],
+["TE", "Juwan Johnson", "NO", "TE", 7.81, 10.7],
+["FLEX", "Jameson Williams", "DET", "WR", 12.21, 13],
+["D/ST", "Rams D/ST", "LAR", "D/ST", 11.01, 4],
+["K", "Spencer Shrader", "IND", "K", 9.86, 4]],
+bench: [
+["BE", "Kyren Williams", "LAR", "RB", 7.92, 7.6],
+["BE", "Xavier Worthy", "KC", "WR", 4.01, 0.2],
+["BE", "Kaelon Black", "SF", "RB", 5.33, 1],
+["BE", "Adonai Mitchell", "NYJ", "WR", 7.27, 0],
+["BE", "Brenton Strange", "JAX", "TE", 5.61, 6],
+["BE", "Eagles D/ST", "PHI", "D/ST", 8.32, 8]] },
+PNB: { score: 91.75, full: true, proj: 101.89,
+starters: [
+["QB", "Bo Nix", "DEN", "QB", 20.57, 22.55],
+["RB", "Ashton Jeanty", "LV", "RB", 16.85, 22.7],
+["RB", "Chase Brown", "CIN", "RB", 0, 0],
+["WR", "DeVonta Smith", "PHI", "WR", 12.4, 5.9],
+["WR", "Parker Washington", "JAX", "WR", 14.17, 1.4],
+["TE", "T.J. Hockenson", "MIN", "TE", 8.95, 5.4],
+["FLEX", "Tee Higgins", "CIN", "WR", 11.01, 6.8],
+["D/ST", "Bengals D/ST", "CIN", "D/ST", 8.83, 17],
+["K", "Jason Myers", "SEA", "K", 9.11, 10]],
+bench: [
+["BE", "Jonathon Brooks", "CAR", "RB", 4.26, 2.5],
+["BE", "Emmett Johnson", "KC", "RB", 4.23, 4.3],
+["BE", "49ers D/ST", "SF", "D/ST", 9.27, 9],
+["BE", "Josh Cameron", "JAX", "WR", 4.32, 0],
+["BE", "Sam Darnold", "SEA", "QB", 15.3, 13.45],
+["BE", "Treylon Burks", "WSH", "WR", 0, 0]] },
+DDT: { score: 130.25, full: true, proj: 103.15,
+starters: [
+["QB", "Joe Burrow", "CIN", "QB", 23.2, 26.15],
+["RB", "Travis Etienne Jr.", "NO", "RB", 14.02, 6.2],
+["RB", "Jaylen Wright", "MIA", "RB", 3.21, 1.3],
+["WR", "Amon-Ra St. Brown", "DET", "WR", 12.33, 12.9],
+["WR", "Garrett Wilson", "NYJ", "WR", 10.39, 22.1],
+["TE", "Isaiah Likely", "NYG", "TE", 11.06, 19.1],
+["FLEX", "Caleb Douglas", "MIA", "WR", 8.7, 22.5],
+["D/ST", "Texans D/ST", "HOU", "D/ST", 11.31, 15],
+["K", "Tyler Bass", "BUF", "K", 8.93, 5]],
+bench: [
+["BE", "Khalil Shakir", "BUF", "WR", 9.63, 18.8],
+["BE", "Jordyn Tyson", "NO", "WR", 6.55, 11.6],
+["BE", "C.J. Stroud", "HOU", "QB", 21.08, 17.2],
+["BE", "Ollie Gordon II", "MIA", "RB", 12.74, 13.3],
+["BE", "J.K. Dobbins", "JAX", "RB", 7.3, 9.4],
+["BE", "Austin Ekeler", "WSH", "RB", 5.35, 3]] },
+QSG: { score: 73.85, full: true, proj: 98.4,
+starters: [
+["QB", "Josh Allen", "BUF", "QB", 23.96, 32.05],
+["RB", "Derrick Henry", "BAL", "RB", 14.44, -0.6],
+["RB", "Cam Skattebo", "NYG", "RB", 9.48, 3.3],
+["WR", "Rome Odunze", "CHI", "WR", 10.44, 8.6],
+["WR", "KC Concepcion", "CLE", "WR", 8.72, 4],
+["TE", "Tommy Tremble", "CAR", "TE", 7.63, -0.1],
+["FLEX", "Seth McGowan", "IND", "RB", 4.38, 3.6],
+["D/ST", "Chargers D/ST", "LAC", "D/ST", 10.98, 15],
+["K", "Brandon Aubrey", "DAL", "K", 8.37, 8]],
+bench: [
+["BE", "Broncos D/ST", "DEN", "D/ST", 7.49, 12],
+["BE", "Jalen Coker", "CAR", "WR", 9.04, 12.3],
+["BE", "Samaje Perine", "CIN", "RB", 14.39, 31.1],
+["BE", "Tyler Higbee", "LAR", "TE", 4.46, 3.9],
+["BE", "Dalton Schultz", "HOU", "TE", 6.06, 0],
+["BE", "Shedeur Sanders", "CLE", "QB", 17.18, 12.5]] },
+ISA: { score: 104.85, full: true, proj: 117.85,
+starters: [
+["QB", "Matthew Stafford", "LAR", "QB", 12.78, 5.55],
+["RB", "Jahmyr Gibbs", "DET", "RB", 24.82, 21.4],
+["RB", "Breece Hall", "NYJ", "RB", 12, 6],
+["WR", "Ladd McConkey", "LAC", "WR", 10.83, 7.7],
+["WR", "Matthew Golden", "GB", "WR", 13.93, 14.5],
+["TE", "Tyler Warren", "IND", "TE", 7.93, 18.3],
+["FLEX", "Rhamondre Stevenson", "NE", "RB", 15.14, 6.4],
+["D/ST", "Browns D/ST", "CLE", "D/ST", 10.83, 21],
+["K", "Jake Bates", "DET", "K", 9.59, 4]],
+bench: [
+["BE", "Mike Evans", "SF", "WR", 0, 0],
+["BE", "Rachaad White", "WSH", "RB", 2.25, 2.7],
+["BE", "Bryce Young", "CAR", "QB", 17.96, 14.5],
+["BE", "Keenan Allen", "SF", "WR", 9.31, 11.4],
+["BE", "Lions D/ST", "DET", "D/ST", 10.76, 12],
+["BE", "AJ Barner", "SEA", "TE", 5.87, 8.8]] }
+}
 }
 },
-/* Week 16 (playoffs round 2): lineups and ESPN player projections from data/espn/week-16.json (ESPN refresh Tue 12/22, 6:48 AM CT); team totals = sum of starter projections.
-Games 1-2 are the winners bracket semifinals; game 3 is ESPN's fifth-place game; games 4-6 are the consolation ladder.
-Win chances are an estimate from those projections (normal model, SD 20.94 from Weeks 1-15 actual minus projected); ESPN's own win odds aren't in the data feed.
+/* Week 17 (playoffs round 3, the final): lineups and ESPN player projections from data/espn/week-17.json (ESPN refresh Tue 12/29, 6:49 AM CT); team totals = sum of starter projections.
+Game 1 is the championship; game 2 is the third-place game; game 3 is the winners consolation ladder (Verber and Garrett again); games 4-6 are the consolation ladder.
+Win chances are an estimate from those projections (normal model, SD 20.99 from Weeks 1-16 actual minus projected); ESPN's own win odds aren't in the data feed.
 Lineups can change before kickoff. [slot, name, team, pos, status, kickoff, ESPN proj] */
 preview: {
-week: 16,
-/* Waiver claim order (ESPN waiverRank, Tuesday morning, before Wednesday's run; the run has since processed). Rolling order; no FAAB. */
+week: 17,
+/* Waiver claim order (ESPN waiverRank, Tuesday morning, before Wednesday's run). Rolling order; no FAAB. */
 availableBy: "owned",
-waiverOrder: ["CHQ", "DDT", "ISA", "SAP", "PNB", "KRAM", "V3K", "BMD", "QSG", "DB", "MAGA", "LHC"],
+waiverOrder: ["CHQ", "DDT", "ISA", "SAP", "PNB", "QSG", "DB", "MAGA", "KRAM", "V3K", "BMD", "LHC"],
 /* Best available by ESPN ownership (data/espn/free-agents.json; projections for free agents aren't in the feed; IR and out players left out): [name, NFL team, pos, % rostered in ESPN leagues, tag] */
 available: [
-["Jaylen Waddle", "DEN", "WR", 78.8, ""],["Kyle Pitts Sr.", "ATL", "TE", 71.8, ""],["Spencer Shrader", "IND", "K", 70.5, ""],["Chig Okonkwo", "WSH", "TE", 54.4, ""],["Dallas Goedert", "PHI", "TE", 54.3, ""],["Marvin Harrison Jr.", "HOU", "WR", 53.0, ""],["Courtland Sutton", "DEN", "WR", 51.6, ""],["Bills D/ST", "BUF", "D/ST", 50.4, ""],["Chris Boswell", "PIT", "K", 49.6, "Q"],["Hunter Henry", "NE", "TE", 47.4, ""]
+["Jaylen Waddle", "DEN", "WR", 78.0, ""],["Kyle Pitts Sr.", "ATL", "TE", 71.6, ""],["Cameron Dicker", "LAC", "K", 55.2, ""],["Dallas Goedert", "PHI", "TE", 53.5, ""],["Marvin Harrison Jr.", "HOU", "WR", 53.1, ""],["Courtland Sutton", "DEN", "WR", 50.9, ""],["Chris Boswell", "PIT", "K", 48.3, ""],["Hunter Henry", "NE", "TE", 47.9, ""],["Bills D/ST", "BUF", "D/ST", 47.2, ""],["Chig Okonkwo", "WSH", "TE", 47.1, ""]
 ],
 /* No NFL byes in Weeks 15-17, so no byes block. */
-asOf: "ESPN, Mon 12/28, 7:47 AM",
-winNote: "Win chances are this page's estimate from those projections, using how far team scores have landed from their ESPN projections this season (standard deviation 20.94 points); ESPN's own odds aren't in the data feed.",
+asOf: "ESPN, Tue 12/29, 6:49 AM",
+winNote: "Win chances are this page's estimate from those projections, using how far team scores have landed from their ESPN projections this season (standard deviation 20.99 points); ESPN's own odds aren't in the data feed.",
 games: [
-{ away: "CHQ", home: "DB", proj: [124.19, 123.86], win: [51, 49],
+{ away: "LHC", home: "DB", proj: [111.64, 129.04], win: [20, 80],
 lineups: {
-CHQ: [["QB", "Caleb Williams", "CHI", "QB", "", "vs GB Fri 12:00", 23.03], ["RB", "Bhayshul Tuten", "JAX", "RB", "", "@ DAL Sun 7:20", 17.39], ["RB", "Jaylen Warren", "PIT", "RB", "", "vs CAR Sun 12:00", 13.07], ["WR", "Justin Jefferson", "MIN", "WR", "", "vs WSH Sat 7:00", 15.94], ["WR", "Chris Olave", "NO", "WR", "", "vs ARI Sun 12:00", 12.89], ["TE", "Brock Bowers", "LV", "TE", "", "vs TEN Sun 3:05", 13.81], ["FLEX", "Elic Ayomanor", "TEN", "WR", "", "@ LV Sun 3:05", 10.02], ["D/ST", "Bears D/ST", "CHI", "D/ST", "", "vs GB Fri 12:00", 8.59], ["K", "Cairo Santos", "CHI", "K", "", "vs GB Fri 12:00", 9.45]],
-DB: [["QB", "Jared Goff", "DET", "QB", "", "vs NYG Mon 7:15", 21.23], ["RB", "D'Andre Swift", "CHI", "RB", "", "vs GB Fri 12:00", 14.46], ["RB", "Kyle Monangai", "CHI", "RB", "", "vs GB Fri 12:00", 10.77], ["WR", "Ja'Marr Chase", "CIN", "WR", "", "@ IND Sat 3:30", 16.82], ["WR", "Tetairoa McMillan", "CAR", "WR", "", "@ PIT Sun 12:00", 11.2], ["TE", "Trey McBride", "ARI", "TE", "", "@ NO Sun 12:00", 11.68], ["FLEX", "Javonte Williams", "DAL", "RB", "", "vs JAX Sun 7:20", 15.21], ["D/ST", "Buccaneers D/ST", "TB", "D/ST", "", "@ ATL Sun 12:00", 11.19], ["K", "Cam Little", "JAX", "K", "", "@ DAL Sun 7:20", 11.3]]
+LHC: [["QB", "Trevor Lawrence", "JAX", "QB", "", "vs WSH Sat 3:30", 19.11], ["RB", "James Cook III", "BUF", "RB", "", "@ MIA Sun 12:00", 16.83], ["RB", "Omarion Hampton", "LAC", "RB", "", "vs KC Sat 7:00", 10.76], ["WR", "Zay Flowers", "BAL", "WR", "", "@ CIN Thu 7:15", 11.97], ["WR", "Christian Watson", "GB", "WR", "", "vs HOU Mon 7:15", 12.15], ["TE", "Gunnar Helm", "TEN", "TE", "", "vs PIT Sun 12:00", 4.87], ["FLEX", "Sean Tucker", "TB", "RB", "", "vs LAR Sun 12:00", 16.18], ["D/ST", "Saints D/ST", "NO", "D/ST", "", "@ ATL Sun 12:00", 10.82], ["K", "Evan McPherson", "CIN", "K", "", "vs BAL Thu 7:15", 8.95]],
+DB: [["QB", "Jared Goff", "DET", "QB", "", "@ CHI Sun 3:25", 19.57], ["RB", "Javonte Williams", "DAL", "RB", "", "vs NYG Sun 12:00", 16.35], ["RB", "D'Andre Swift", "CHI", "RB", "", "vs DET Sun 3:25", 18.08], ["WR", "Ja'Marr Chase", "CIN", "WR", "", "vs BAL Thu 7:15", 17.22], ["WR", "Tetairoa McMillan", "CAR", "WR", "", "vs SEA Sun 12:00", 12.24], ["TE", "Trey McBride", "ARI", "TE", "", "vs LV Sun 3:05", 11.84], ["FLEX", "Pat Bryant", "DEN", "WR", "", "@ NE Sun 7:20", 11.05], ["D/ST", "Jaguars D/ST", "JAX", "D/ST", "", "vs WSH Sat 3:30", 11.65], ["K", "Cam Little", "JAX", "K", "", "vs WSH Sat 3:30", 11.04]]
 } },
-{ away: "LHC", home: "BMD", proj: [124.08, 118.19], win: [61, 39],
+{ away: "CHQ", home: "BMD", proj: [108.32, 121.52], win: [26, 74],
 lineups: {
-LHC: [["QB", "Trevor Lawrence", "JAX", "QB", "", "@ DAL Sun 7:20", 23.33], ["RB", "James Cook III", "BUF", "RB", "", "@ DEN Fri 3:30", 15.71], ["RB", "Omarion Hampton", "LAC", "RB", "", "@ MIA Sun 12:00", 14.42], ["WR", "Zay Flowers", "BAL", "WR", "", "vs CLE Sun 12:00", 11.2], ["WR", "Christian Watson", "GB", "WR", "", "@ CHI Fri 12:00", 13.43], ["TE", "Gunnar Helm", "TEN", "TE", "", "@ LV Sun 3:05", 7.98], ["FLEX", "Sean Tucker", "TB", "RB", "", "@ ATL Sun 12:00", 17.6], ["D/ST", "Saints D/ST", "NO", "D/ST", "", "vs ARI Sun 12:00", 12.23], ["K", "Evan McPherson", "CIN", "K", "", "@ IND Sat 3:30", 8.16]],
-BMD: [["QB", "Brock Purdy", "SF", "QB", "", "@ KC Sun 3:25", 23.07], ["RB", "RJ Harvey", "DEN", "RB", "", "vs BUF Fri 3:30", 10.15], ["RB", "Kenneth Walker III", "KC", "RB", "", "vs SF Sun 3:25", 18.21], ["WR", "Nico Collins", "HOU", "WR", "", "@ PHI Thu 7:15", 10.13], ["WR", "Denzel Boston", "CLE", "WR", "", "@ BAL Sun 12:00", 9.68], ["TE", "Sam LaPorta", "DET", "TE", "", "vs NYG Mon 7:15", 8.01], ["FLEX", "Chuba Hubbard", "CAR", "RB", "", "@ PIT Sun 12:00", 17.69], ["D/ST", "Ravens D/ST", "BAL", "D/ST", "", "vs CLE Sun 12:00", 10.6], ["K", "Matt Gay", "LV", "K", "", "vs TEN Sun 3:05", 10.65]]
+CHQ: [["QB", "Caleb Williams", "CHI", "QB", "", "vs DET Sun 3:25", 21.68], ["RB", "Bhayshul Tuten", "JAX", "RB", "", "vs WSH Sat 3:30", 12.08], ["RB", "Jaylen Warren", "PIT", "RB", "", "@ TEN Sun 12:00", 12.87], ["WR", "Justin Jefferson", "MIN", "WR", "", "@ NYJ Sun 12:00", 14.88], ["WR", "Chris Olave", "NO", "WR", "", "@ ATL Sun 12:00", 12.08], ["TE", "Brock Bowers", "LV", "TE", "", "@ ARI Sun 3:05", 13.75], ["FLEX", "Elic Ayomanor", "TEN", "WR", "", "vs PIT Sun 12:00", 5.53], ["D/ST", "Bears D/ST", "CHI", "D/ST", "", "vs DET Sun 3:25", 7.01], ["K", "Cairo Santos", "CHI", "K", "", "vs DET Sun 3:25", 8.44]],
+BMD: [["QB", "Brock Purdy", "SF", "QB", "", "vs PHI Sun 3:25", 26.63], ["RB", "Kenneth Walker III", "KC", "RB", "", "@ LAC Sat 7:00", 20.11], ["RB", "RJ Harvey", "DEN", "RB", "", "@ NE Sun 7:20", 11.59], ["WR", "Nico Collins", "HOU", "WR", "", "@ GB Mon 7:15", 10.02], ["WR", "Denzel Boston", "CLE", "WR", "", "vs IND Sun 12:00", 10.14], ["TE", "Sam LaPorta", "DET", "TE", "", "@ CHI Sun 3:25", 7.76], ["FLEX", "Chuba Hubbard", "CAR", "RB", "", "vs SEA Sun 12:00", 17.75], ["D/ST", "Ravens D/ST", "BAL", "D/ST", "", "@ CIN Thu 7:15", 6.83], ["K", "Matt Gay", "LV", "K", "", "@ ARI Sun 3:05", 10.69]]
 } },
-{ away: "MAGA", home: "V3K", proj: [90.52, 115.95], win: [11, 89],
+{ away: "MAGA", home: "V3K", proj: [103.4, 99.85], win: [57, 43],
 lineups: {
-MAGA: [["QB", "Patrick Mahomes", "KC", "QB", "", "vs SF Sun 3:25", 17.98], ["RB", "Josh Jacobs", "GB", "RB", "", "@ CHI Fri 12:00", 14.63], ["RB", "Rico Dowdle", "PIT", "RB", "", "vs CAR Sun 12:00", 8.77], ["WR", "Carnell Tate", "TEN", "WR", "O", "@ LV Sun 3:05", 0], ["WR", "Jakobi Meyers", "JAX", "WR", "", "@ DAL Sun 7:20", 9.39], ["TE", "Harold Fannin Jr.", "CLE", "TE", "", "@ BAL Sun 12:00", 8.95], ["FLEX", "Konata Mumpfield", "LAR", "WR", "", "@ SEA Fri 7:15", 7.09], ["D/ST", "Seahawks D/ST", "SEA", "D/ST", "", "vs LAR Fri 7:15", 11.13], ["K", "Jason Sanders", "NYJ", "K", "", "vs NE Sun 12:00", 12.58]],
-V3K: [["QB", "Cam Ward", "TEN", "QB", "", "@ LV Sun 3:05", 24.47], ["RB", "Quinshon Judkins", "CLE", "RB", "", "@ BAL Sun 12:00", 11.5], ["RB", "Brian Robinson Jr.", "ATL", "RB", "", "vs TB Sun 12:00", 13.39], ["WR", "Jaxon Smith-Njigba", "SEA", "WR", "", "vs LAR Fri 7:15", 16.54], ["WR", "Xavier Restrepo", "TEN", "WR", "", "@ LV Sun 3:05", 8.54], ["TE", "George Kittle", "SF", "TE", "", "@ KC Sun 3:25", 10.11], ["FLEX", "George Pickens", "DAL", "WR", "", "vs JAX Sun 7:20", 11.85], ["D/ST", "Steelers D/ST", "PIT", "D/ST", "", "vs CAR Sun 12:00", 10.31], ["K", "Will Reichard", "MIN", "K", "", "vs WSH Sat 7:00", 9.25]]
+MAGA: [["QB", "Patrick Mahomes", "KC", "QB", "", "@ LAC Sat 7:00", 20.46], ["RB", "Josh Jacobs", "GB", "RB", "", "vs HOU Mon 7:15", 14.21], ["RB", "Rico Dowdle", "PIT", "RB", "", "@ TEN Sun 12:00", 8.49], ["WR", "Carnell Tate", "TEN", "WR", "Q", "vs PIT Sun 12:00", 12.22], ["WR", "Jakobi Meyers", "JAX", "WR", "", "vs WSH Sat 3:30", 8.43], ["TE", "Harold Fannin Jr.", "CLE", "TE", "", "vs IND Sun 12:00", 9.48], ["FLEX", "Konata Mumpfield", "LAR", "WR", "", "@ TB Sun 12:00", 9.12], ["D/ST", "Seahawks D/ST", "SEA", "D/ST", "", "@ CAR Sun 12:00", 9.3], ["K", "Jason Sanders", "NYJ", "K", "", "vs MIN Sun 12:00", 11.69]],
+V3K: [["QB", "Cam Ward", "TEN", "QB", "", "vs PIT Sun 12:00", 15.57], ["RB", "Quinshon Judkins", "CLE", "RB", "", "vs IND Sun 12:00", 11.67], ["RB", "Brian Robinson Jr.", "ATL", "RB", "", "vs NO Sun 12:00", 4.68], ["WR", "Jaxon Smith-Njigba", "SEA", "WR", "", "@ CAR Sun 12:00", 17.92], ["WR", "Xavier Restrepo", "TEN", "WR", "", "vs PIT Sun 12:00", 6.23], ["TE", "George Kittle", "SF", "TE", "", "vs PHI Sun 3:25", 10.37], ["FLEX", "George Pickens", "DAL", "WR", "", "vs NYG Sun 12:00", 13.65], ["D/ST", "Steelers D/ST", "PIT", "D/ST", "", "@ TEN Sun 12:00", 11.4], ["K", "Will Reichard", "MIN", "K", "", "@ NYJ Sun 12:00", 8.36]]
 } },
-{ away: "SAP", home: "KRAM", proj: [108.47, 115.93], win: [36, 64],
+{ away: "SAP", home: "DDT", proj: [111.79, 103.81], win: [65, 35],
 lineups: {
-SAP: [["QB", "Dak Prescott", "DAL", "QB", "", "vs JAX Sun 7:20", 21.33], ["RB", "Tony Pollard", "TEN", "RB", "", "@ LV Sun 3:05", 20.92], ["RB", "Tyler Allgeier", "ARI", "RB", "", "@ NO Sun 12:00", 7.86], ["WR", "DJ Moore", "BUF", "WR", "", "@ DEN Fri 3:30", 10.63], ["WR", "Stefon Diggs", "WSH", "WR", "", "@ MIN Sat 7:00", 8.05], ["TE", "Travis Kelce", "KC", "TE", "", "vs SF Sun 3:25", 9.54], ["FLEX", "Jonathan Taylor", "IND", "RB", "", "vs CIN Sat 3:30", 16.2], ["D/ST", "Raiders D/ST", "LV", "D/ST", "", "vs TEN Sun 3:05", 6.08], ["K", "Chase McLaughlin", "TB", "K", "", "@ ATL Sun 12:00", 7.86]],
-KRAM: [["QB", "Jordan Love", "GB", "QB", "", "@ CHI Fri 12:00", 21.67], ["RB", "Christian McCaffrey", "SF", "RB", "", "@ KC Sun 3:25", 17.08], ["RB", "Aaron Jones Sr.", "MIN", "RB", "", "vs WSH Sat 7:00", 9.34], ["WR", "CeeDee Lamb", "DAL", "WR", "", "vs JAX Sun 7:20", 16.03], ["WR", "Malik Nabers", "NYG", "WR", "", "@ DET Mon 7:15", 12.02], ["TE", "Juwan Johnson", "NO", "TE", "", "vs ARI Sun 12:00", 7.81], ["FLEX", "Jameson Williams", "DET", "WR", "", "vs NYG Mon 7:15", 11.11], ["D/ST", "Rams D/ST", "LAR", "D/ST", "", "@ SEA Fri 7:15", 11.01], ["K", "Spencer Shrader", "IND", "K", "", "vs CIN Sat 3:30", 9.86]]
+SAP: [["QB", "Dak Prescott", "DAL", "QB", "", "vs NYG Sun 12:00", 25.6], ["RB", "Tony Pollard", "TEN", "RB", "", "vs PIT Sun 12:00", 14.92], ["RB", "Tyler Allgeier", "ARI", "RB", "", "vs LV Sun 3:05", 7.57], ["WR", "DJ Moore", "BUF", "WR", "Q", "@ MIA Sun 12:00", 12.28], ["WR", "Stefon Diggs", "WSH", "WR", "", "@ JAX Sat 3:30", 6.98], ["TE", "Travis Kelce", "KC", "TE", "", "@ LAC Sat 7:00", 11.22], ["FLEX", "Jonathan Taylor", "IND", "RB", "", "@ CLE Sun 12:00", 13.46], ["D/ST", "Raiders D/ST", "LV", "D/ST", "", "@ ARI Sun 3:05", 11.34], ["K", "Chase McLaughlin", "TB", "K", "", "vs LAR Sun 12:00", 8.42]],
+DDT: [["QB", "Joe Burrow", "CIN", "QB", "", "vs BAL Thu 7:15", 24.77], ["RB", "Travis Etienne Jr.", "NO", "RB", "", "@ ATL Sun 12:00", 12.15], ["RB", "Jaylen Wright", "MIA", "RB", "", "vs BUF Sun 12:00", 1.6], ["WR", "Amon-Ra St. Brown", "DET", "WR", "", "@ CHI Sun 3:25", 14.55], ["WR", "Garrett Wilson", "NYJ", "WR", "", "vs MIN Sun 12:00", 10.53], ["TE", "Isaiah Likely", "NYG", "TE", "", "@ DAL Sun 12:00", 12.24], ["FLEX", "Caleb Douglas", "MIA", "WR", "", "vs BUF Sun 12:00", 10.17], ["D/ST", "Texans D/ST", "HOU", "D/ST", "", "@ GB Mon 7:15", 8.29], ["K", "Tyler Bass", "BUF", "K", "", "@ MIA Sun 12:00", 9.51]]
 } },
-{ away: "PNB", home: "DDT", proj: [102.15, 106.04], win: [43, 57],
+{ away: "ISA", home: "KRAM", proj: [111.11, 117.27], win: [38, 62],
 lineups: {
-PNB: [["QB", "Bo Nix", "DEN", "QB", "", "vs BUF Fri 3:30", 20.59], ["RB", "Ashton Jeanty", "LV", "RB", "", "vs TEN Sun 3:05", 16.87], ["RB", "Chase Brown", "CIN", "RB", "O", "@ IND Sat 3:30", 0], ["WR", "DeVonta Smith", "PHI", "WR", "", "vs HOU Thu 7:15", 12.4], ["WR", "Parker Washington", "JAX", "WR", "", "@ DAL Sun 7:20", 14.15], ["TE", "T.J. Hockenson", "MIN", "TE", "", "vs WSH Sat 7:00", 8.94], ["FLEX", "Tee Higgins", "CIN", "WR", "", "@ IND Sat 3:30", 11.26], ["D/ST", "Bengals D/ST", "CIN", "D/ST", "", "@ IND Sat 3:30", 8.83], ["K", "Jason Myers", "SEA", "K", "", "vs LAR Fri 7:15", 9.11]],
-DDT: [["QB", "Joe Burrow", "CIN", "QB", "", "@ IND Sat 3:30", 23.41], ["RB", "Travis Etienne Jr.", "NO", "RB", "", "vs ARI Sun 12:00", 14.02], ["RB", "Jaylen Wright", "MIA", "RB", "", "vs LAC Sun 12:00", 3.21], ["WR", "Amon-Ra St. Brown", "DET", "WR", "Q", "vs NYG Mon 7:15", 15.01], ["WR", "Garrett Wilson", "NYJ", "WR", "", "vs NE Sun 12:00", 10.39], ["TE", "Isaiah Likely", "NYG", "TE", "", "@ DET Mon 7:15", 11.06], ["FLEX", "Caleb Douglas", "MIA", "WR", "", "vs LAC Sun 12:00", 8.7], ["D/ST", "Texans D/ST", "HOU", "D/ST", "", "@ PHI Thu 7:15", 11.31], ["K", "Tyler Bass", "BUF", "K", "", "@ DEN Fri 3:30", 8.93]]
+ISA: [["QB", "Matthew Stafford", "LAR", "QB", "", "@ TB Sun 12:00", 14.45], ["RB", "Jahmyr Gibbs", "DET", "RB", "Q", "@ CHI Sun 3:25", 22.83], ["RB", "Breece Hall", "NYJ", "RB", "", "vs MIN Sun 12:00", 11.55], ["WR", "Ladd McConkey", "LAC", "WR", "", "vs KC Sat 7:00", 8.53], ["WR", "Matthew Golden", "GB", "WR", "", "vs HOU Mon 7:15", 12.61], ["TE", "Tyler Warren", "IND", "TE", "", "@ CLE Sun 12:00", 7.58], ["FLEX", "Rhamondre Stevenson", "NE", "RB", "", "vs DEN Sun 7:20", 13.87], ["D/ST", "Browns D/ST", "CLE", "D/ST", "", "vs IND Sun 12:00", 10.84], ["K", "Jake Bates", "DET", "K", "", "@ CHI Sun 3:25", 8.85]],
+KRAM: [["QB", "Jordan Love", "GB", "QB", "", "vs HOU Mon 7:15", 20.39], ["RB", "Christian McCaffrey", "SF", "RB", "", "vs PHI Sun 3:25", 20.33], ["RB", "Aaron Jones Sr.", "MIN", "RB", "", "@ NYJ Sun 12:00", 9.45], ["WR", "CeeDee Lamb", "DAL", "WR", "Q", "vs NYG Sun 12:00", 16.44], ["WR", "Malik Nabers", "NYG", "WR", "", "@ DAL Sun 12:00", 13.17], ["TE", "Juwan Johnson", "NO", "TE", "", "@ ATL Sun 12:00", 6.67], ["FLEX", "Jameson Williams", "DET", "WR", "", "@ CHI Sun 3:25", 10.68], ["D/ST", "Rams D/ST", "LAR", "D/ST", "", "@ TB Sun 12:00", 11.6], ["K", "Spencer Shrader", "IND", "K", "", "@ CLE Sun 12:00", 8.54]]
 } },
-{ away: "QSG", home: "ISA", proj: [96.17, 116.89], win: [16, 84],
+{ away: "QSG", home: "PNB", proj: [94.67, 114.33], win: [17, 83],
 lineups: {
-QSG: [["QB", "Josh Allen", "BUF", "QB", "", "@ DEN Fri 3:30", 23.94], ["RB", "Derrick Henry", "BAL", "RB", "", "vs CLE Sun 12:00", 14.43], ["RB", "Cam Skattebo", "NYG", "RB", "", "@ DET Mon 7:15", 9.32], ["WR", "Rome Odunze", "CHI", "WR", "", "vs GB Fri 12:00", 10.44], ["WR", "KC Concepcion", "CLE", "WR", "", "@ BAL Sun 12:00", 8.71], ["TE", "Tommy Tremble", "CAR", "TE", "", "@ PIT Sun 12:00", 5.31], ["FLEX", "Seth McGowan", "IND", "RB", "", "vs CIN Sat 3:30", 4.38], ["D/ST", "Chargers D/ST", "LAC", "D/ST", "", "@ MIA Sun 12:00", 11.27], ["K", "Brandon Aubrey", "DAL", "K", "", "vs JAX Sun 7:20", 8.37]],
-ISA: [["QB", "Matthew Stafford", "LAR", "QB", "", "@ SEA Fri 7:15", 12.81], ["RB", "Jahmyr Gibbs", "DET", "RB", "", "vs NYG Mon 7:15", 24.82], ["RB", "Breece Hall", "NYJ", "RB", "", "vs NE Sun 12:00", 12], ["WR", "Ladd McConkey", "LAC", "WR", "", "@ MIA Sun 12:00", 10.93], ["WR", "Matthew Golden", "GB", "WR", "", "@ CHI Fri 12:00", 13.94], ["TE", "Tyler Warren", "IND", "TE", "", "vs CIN Sat 3:30", 7.93], ["FLEX", "Rhamondre Stevenson", "NE", "RB", "Q", "@ NYJ Sun 12:00", 13.96], ["D/ST", "Browns D/ST", "CLE", "D/ST", "", "@ BAL Sun 12:00", 10.91], ["K", "Jake Bates", "DET", "K", "", "vs NYG Mon 7:15", 9.59]]
+QSG: [["QB", "Josh Allen", "BUF", "QB", "", "@ MIA Sun 12:00", 27.39], ["RB", "Derrick Henry", "BAL", "RB", "", "@ CIN Thu 7:15", 11.8], ["RB", "Cam Skattebo", "NYG", "RB", "", "@ DAL Sun 12:00", 11.8], ["WR", "Rome Odunze", "CHI", "WR", "", "vs DET Sun 3:25", 9.81], ["WR", "KC Concepcion", "CLE", "WR", "", "vs IND Sun 12:00", 8.15], ["TE", "Tommy Tremble", "CAR", "TE", "", "vs SEA Sun 12:00", 4.9], ["FLEX", "Seth McGowan", "IND", "RB", "", "@ CLE Sun 12:00", 4.22], ["D/ST", "Chargers D/ST", "LAC", "D/ST", "", "vs KC Sat 7:00", 7.54], ["K", "Brandon Aubrey", "DAL", "K", "", "vs NYG Sun 12:00", 9.06]],
+PNB: [["QB", "Bo Nix", "DEN", "QB", "", "@ NE Sun 7:20", 20.45], ["RB", "Ashton Jeanty", "LV", "RB", "", "@ ARI Sun 3:05", 17.19], ["RB", "Chase Brown", "CIN", "RB", "", "vs BAL Thu 7:15", 11.25], ["WR", "DeVonta Smith", "PHI", "WR", "", "@ SF Sun 3:25", 11.88], ["WR", "Parker Washington", "JAX", "WR", "", "vs WSH Sat 3:30", 12.84], ["TE", "T.J. Hockenson", "MIN", "TE", "", "@ NYJ Sun 12:00", 9.19], ["FLEX", "Tee Higgins", "CIN", "WR", "", "vs BAL Thu 7:15", 11.64], ["D/ST", "Bengals D/ST", "CIN", "D/ST", "", "vs BAL Thu 7:15", 10.47], ["K", "Jason Myers", "SEA", "K", "", "@ CAR Sun 12:00", 9.42]]
 } }
 ],
 /* Bench players ESPN projects higher than the weakest starter they could replace (healthy or questionable; top 3 by projection) */
-benchNotes: {"CHQ": ["Fernando Mendoza (LV QB, 25.10 proj) vs TEN Sun 3:05"], "DB": ["Braelon Allen (NYJ RB, 10.84 proj) vs NE Sun 12:00"], "LHC": ["Blake Corum (LAR RB, 15.80 proj) @ SEA Fri 7:15"], "MAGA": ["Emanuel Wilson (SEA RB, 12.72 proj) vs LAR Fri 7:15", "Ted Hurst III (TB WR, 8.66 proj) @ ATL Sun 12:00", "Tre Tucker (LV WR, 7.69 proj) vs TEN Sun 3:05"], "SAP": ["DK Metcalf (PIT WR, 9.08 proj) vs CAR Sun 12:00"], "PNB": ["49ers D/ST (SF D/ST, 9.29 proj) @ KC Sun 3:25"], "DDT": ["Ollie Gordon II (MIA RB, 12.74 proj, Q) vs LAC Sun 12:00", "Khalil Shakir (BUF WR, 9.63 proj) @ DEN Fri 3:30", "J.K. Dobbins (JAX RB, 6.66 proj) @ DAL Sun 7:20"], "QSG": ["Jalen Coker (CAR WR, 9.16 proj, Q) @ PIT Sun 12:00", "Samaje Perine (CIN RB, 6.34 proj) @ IND Sat 3:30", "Dalton Schultz (HOU TE, 6.11 proj) @ PHI Thu 7:15"], "ISA": ["Bryce Young (CAR QB, 17.96 proj) @ PIT Sun 12:00"]}
+benchNotes: {"LHC": ["Blake Corum (LAR RB, 17.59 proj) @ TB Sun 12:00", "Jonah Coleman (DEN RB, 11.90 proj) @ NE Sun 7:20", "Ka'imi Fairbairn (HOU K, 9.96 proj) @ GB Mon 7:15"], "DB": ["Deebo Samuel Sr. (SF WR, 11.46 proj, Q) vs PHI Sun 3:25"], "CHQ": ["Fernando Mendoza (LV QB, 22.82 proj) @ ARI Sun 3:05", "Audric Estime (NO RB, 10.01 proj) @ ATL Sun 12:00", "Woody Marks (HOU RB, 9.08 proj) @ GB Mon 7:15"], "BMD": ["Bijan Robinson (ATL RB, 16.69 proj, Q) vs NO Sun 12:00", "Zach Charbonnet (SEA RB, 15.54 proj, Q) @ CAR Sun 12:00", "Chiefs D/ST (KC D/ST, 12.63 proj) @ LAC Sat 7:00"], "MAGA": ["Vikings D/ST (MIN D/ST, 9.93 proj) @ NYJ Sun 12:00", "Ted Hurst III (TB WR, 8.50 proj) vs LAR Sun 12:00"], "V3K": ["Drake London (ATL WR, 12.10 proj, Q) vs NO Sun 12:00", "Luther Burden III (CHI WR, 10.46 proj) vs DET Sun 3:25", "Rashee Rice (KC WR, 8.38 proj) @ LAC Sat 7:00"], "SAP": ["DK Metcalf (PIT WR, 9.91 proj) @ TEN Sun 12:00"], "DDT": ["Khalil Shakir (BUF WR, 11.15 proj) @ MIA Sun 12:00", "Ollie Gordon II (MIA RB, 11.12 proj) vs BUF Sun 12:00", "J.K. Dobbins (JAX RB, 6.69 proj) vs WSH Sat 3:30"], "ISA": ["Bryce Young (CAR QB, 18.62 proj) vs SEA Sun 12:00", "Mike Evans (SF WR, 11.10 proj, Q) vs PHI Sun 3:25"], "QSG": ["Broncos D/ST (DEN D/ST, 10.99 proj) @ NE Sun 7:20", "Jalen Coker (CAR WR, 9.28 proj) vs SEA Sun 12:00", "Samaje Perine (CIN RB, 7.98 proj, Q) vs BAL Thu 7:15"], "PNB": ["49ers D/ST (SF D/ST, 12.28 proj) vs PHI Sun 3:25"]}
 },
 /* League history from ESPN History + season standings pages.
 Records are regular season. 2017–2020 seasons were 13 games; 14 since 2021. */
@@ -4235,16 +4465,16 @@ records: [
 /* ============================================================
 WEEKLY COPY — trash talk, but every number is real.
 Style rules: every sentence is a fact or a judgment tied to a number on this page.
-Week 16 lineups are described as "as of Tuesday morning"; nothing has kicked off.
-Week 15 recap / Week 16 preview. ESPN data pulled Tue 12/22, 6:48 AM CT.
+Week 17 lineups are described as "as of Tuesday morning"; nothing has kicked off.
+Week 16 recap / Week 17 preview. ESPN data pulled Tue 12/29, 6:49 AM CT.
 ============================================================ */
 DATA.copy = {
 stories: [
-{"title": "Verber's Three-Peat Is Dead, and His Best Lineup Wouldn't Have Saved It", "body": "The two-time defending champ is out in round one, 115.95 to 96.95. Rodrick took the lead on Saturday night and never gave it back: Caleb Williams scored 34.45 in Buffalo. Verber's 96.95 was 19.92 under his projection. Drake London went into the concussion protocol in the second quarter without a catch (Falcons Wire via Yahoo): 0.0 at receiver. Luther Burden III scored 18.2 on the bench. Verber's best possible lineup, 115.35, still loses by 0.60. Someone other than Verber wins the title for the first time since 2023."},
-{"title": "Rodrick Won by 19.00 and Benched 57.00 in Two Players", "body": "Fernando Mendoza scored 34.7 on Rodrick's bench, 0.25 more than the starter, and Audric Estime scored 22.3 there while Jacory Croskey-Merritt started and scored 0.4. Rodrick left 30.35 points on the bench, the third-most this week, and won anyway. The 5 seed now goes to the 1 seed, and ESPN's projections make Rodrick a slight favorite at Rohan."},
-{"title": "Phil Trailed by 44.80 and Won With a Minus-8 Defense", "body": "After the Sunday noon games Bagwell led 104.20 to 59.40. Josh Allen had scored 38.0 on Saturday, a week after scoring 40.7 on Bagwell's bench, and Cam Skattebo added 19.7. Phil's noon slate included the Bengals D/ST at -8.0; the 49ers D/ST scored 15.0 on his bench. Then Bo Nix scored 27.3 and Ashton Jeanty 19.5 in Las Vegas, and T.J. Hockenson's 12.2 on Sunday night made it 118.40 to 115.20. It was a consolation game."},
-{"title": "Bonifield Benched Bryce Young for 42.9 and Lost by 10.25", "body": "Bryce Young scored 39.3 for Bonifield in Week 14. In Week 15 Bonifield started Matthew Stafford (18.8) and Young scored 42.9 on the bench, with the Lions D/ST's 21.0 sitting next to him. His best lineup was 157.50, which would have been the week's high score by 22.50. Jahmyr Gibbs scored 34.7 on Sunday night and he lost to Spencer, 117.25 to 107.00. He's started Stafford again for Week 16."},
-{"title": "Garrett Scored 80.75 and Patrick Mahomes Scored 6.55", "body": "Kyle beat the 6 seed by 35.40, the week's biggest margin. Garrett's 80.75 was the low score, 30.35 under projection. Mahomes went 13 of 27 for 109 yards on Monday night in a 23-20 loss to New England (NFL.com). Jakobi Meyers had no catches on five targets (NBC Sports), Carnell Tate left in the first quarter with an ankle sprain after 3.6, and Jayden Daniels scored 16.7 on the bench. Garrett's best lineup, 104.90, still loses by 11.25. Kyle goes to David in the semifinal."}
+{"title": "Rodrick Benched 85.15 and Lost a Semifinal by 30.65", "body": "Rodrick's bench scored 85.15, the most in the league: Audric Estime 22.2, Jacory Croskey-Merritt 21.7, the Commanders D/ST 16.0 and Fernando Mendoza 12.65. In his lineup, Caleb Williams scored 7.1, Elic Ayomanor 5.7 at flex and Jaylen Warren 4.1. He swapped the Commanders D/ST out for the Bears D/ST (13.0) on Christmas morning. His best lineup was 125.85, which beats Rohan's 113.85 by 12.00. Last week he won a quarterfinal with 57.00 on the bench. This week the bench sent the bill."},
+{"title": "Brock Purdy Scored 1.2 and David Is Playing for Third", "body": "ESPN projected Purdy for 23.08 at Kansas City. He scored 1.2, and the Chiefs D/ST scored 21.0 on David's bench in the same game. Emeka Egbuka (18.9) and Justice Hill (17.8) sat there too. David's best lineup, 120.60, beats Kyle by 8.50. Kyle's Wednesday claims did the opposite: the Saints D/ST scored 22.0, Sean Tucker 21.4, and Evan McPherson, swapped in for Ka'imi Fairbairn on Thursday evening, kicked 13.0 to Fairbairn's 4.0."},
+{"title": "The Final: Kyle at Rohan", "body": "The 3 seed at the 1 seed. Kyle won the title in 2023, Rohan in 2018. ESPN's projections as of Tuesday have Rohan at 129.04 and Kyle at 111.64, 80% Rohan by this page's estimate. Kyle starts Omarion Hampton (10.76) with Blake Corum (17.59) on the bench; Corum in is 31%. Rohan already benched Kyle Monangai (D, MCL sprain) for Pat Bryant. The title game starts Thursday night: Ja'Marr Chase for Rohan against Zay Flowers and Evan McPherson for Kyle in Ravens at Bengals."},
+{"title": "Darren Scored 130.25 in a Consolation Game", "body": "The week's high score belongs to a team that missed the playoffs. Joe Burrow scored 26.15, Caleb Douglas 22.5, Garrett Wilson 22.1 and Isaiah Likely 19.1 on Monday night, and Darren beat Phil by 38.50. He left 73.30 on his bench and Jeremiyah Love scored 12.3 sitting in his IR slot without an injury tag. Phil started Chase Brown, inactive Saturday (NBC Sports), at 0.0."},
+{"title": "Bagwell Benched Samaje Perine's 31.1", "body": "Perine got Cincinnati's backfield on Saturday with Chase Brown out (NBC Sports) and scored 31.1, the second-best score by any player this week, on Bagwell's bench. Seth McGowan started at flex and scored 3.6. Derrick Henry scored -0.6 and Tommy Tremble -0.1. Josh Allen's 32.05 was the top score of the week, and Bagwell still finished last at 73.85. His best lineup, 118.55, beats Bonifield by 13.70."}
 ],
 recaps: {
 1: ["Caleb Williams (40.95), Justin Jefferson (27.2) and Chris Olave (23.2) combined for 91.35. McDonkey Bhalls got 31.1 from Jahmyr Gibbs and 5.65 from Matthew Stafford. The 119.15 total would have beaten six other teams. It lost anyway.", "Week 1's high score. Kenneth Walker III (38.6), Lamar Jackson (32.2) and Bijan Robinson (25.3) did the damage, with Brock Purdy (26.15) and Chuba Hubbard (22.2) left on the bench. Jalen Hurts led Kramer with 30.25, and Kramer's lineup was within a point of perfect (110.55 of a possible 111.55). He just ran into the week's high score.", "Josh Allen (41.0) and Derrick Henry (35.8) scored 76.8 of the 123.2. Jalen Coker scored 29.8 on the bench while Kyle Pitts Sr. (0.0) and Brandon Aubrey (1.0) started. Bagwell, a rookie, won anyway with 1.0 point from those two starters. Ashton Jeanty led Phil with 30.7, and Phil's lineup was perfect: nothing on his bench would have helped.", "The two-time defending champion lost by 32.6. Steelers D/ST (26.0) and Jaxon Smith-Njigba (22.2) scored 48.2; the starting running backs scored 9.7 combined. D'Andre Swift led Delhi Belly with 32.9, and Rohan won by 32.6 with Tyler Shough (25.8) and Kyle Monangai (25.4) sitting on his bench.", "Week 1's low score. Patrick Mahomes scored 24.5 on the bench while Jayden Daniels started, and Browns D/ST scored exactly zero. Darren benched Jaxson Dart's 29.9 for Joe Burrow's 17.2 and won by 41.3 anyway, behind David Montgomery (27.4), Amon-Ra St. Brown (23.7) and Isaiah Likely (22.8).", "Chargers D/ST scored 0, Terry McLaurin 2.4 and Davante Adams 4.1. Jonathan Taylor (22.6) was Spencer's top scorer. Kyle started Jaylen Waddle (0.7) with Christian Watson's 29.7 on the bench and still won by 19.4, thanks to Trevor Lawrence (32.05), Zay Flowers (23.5) and Seahawks D/ST (20.0)."],
@@ -4261,173 +4491,162 @@ recaps: {
 12: ["Matthew Stafford (3.5) and Matthew Golden (4.4) opened Wednesday night and Bonifield led 7.90 to 0. Thanksgiving noon was Bears at Lions, and Jahmyr Gibbs ran for 205 yards and three touchdowns (Lions.com), 52.7, against Caleb Williams' 29.75 and Colston Loveland's −2.0 before he was carted off. Bonifield led 69.60 to 35.75. Rodrick chipped back: Chris Olave 16.4 and Justin Jefferson 11.4 at noon Sunday, then the Patriots D/ST's 19.0 in the afternoon, and Rodrick led 99.65 to 91.40 with nobody left. The Browns D/ST scored 13.0 against the Raiders on Sunday night and Bonifield won by 4.75. Rhamondre Stevenson (40.0) and Bryce Young (24.2) sat on his bench; his best lineup, 162.80, wins by 63.15.", "Kyren Williams (14.5) and the Rams D/ST (19.0) put Kramer up 33.50 to 0 on Wednesday night, and CeeDee Lamb's 16.9 on Thanksgiving made it 61.40 to 22.40 by Friday. Bijan Robinson scored 26.3 at noon Sunday and Mac Jones 20.55 in the afternoon, but Kramer's Sunday (J.J. McCarthy 14.8, Spencer Shrader 14.0, Christian McCaffrey 16.6) got him to 123.80 with nobody left. David was at 90.95 and needed 32.85 from three Panthers-Buccaneers players. Chuba Hubbard ran for 198 yards and three touchdowns (ABC News), 43.0, Emeka Egbuka scored 16.9 and the Panthers D/ST 14.0. David won by 41.05. Kramer's best lineup, 132.80, still loses by 32.05.", "Rome Odunze scored 23.7 on Thanksgiving and Brandon Aubrey 9.5; Josh Allen threw for 81 yards and two interceptions in the rain that night (ESPN), 3.35. Phil's Thursday was Emmett Johnson 17.6 and Harrison Butker 3.0, and the Broncos D/ST scored 14.0 for Bagwell Friday while Bo Nix scored 0.65 for Phil in the same game. Bagwell led 83.45 to 50.45 after the noon games. The 49ers D/ST's 22.0 in the afternoon and Ashton Jeanty's 12.3 on Sunday night got Phil to 84.75; KC Concepcion's 8.8 in the same game kept Bagwell ahead, 92.25. DeVonta Smith's 37.5 sat on Phil's bench. Both lineups were under 75% efficient; Phil's best, 135.60, wins by 43.35.", "Rohan's Thanksgiving was Jared Goff 18.45, D'Andre Swift 25.7 and Javonte Williams 32.8: 76.95 to Verber's 9.20. The Steelers D/ST scored 32.0 on Friday with two defensive touchdowns (ESPN). Rohan's noon Sunday added 35.00, with Ja'Marr Chase at 2.0; Verber's added 45.25 (Cam Ward 26.95, Drake London 14.3). Jaxon Smith-Njigba (23.3) and George Kittle (12.5) against Trey McBride (16.2) made it 122.25 to 128.15, and Quinshon Judkins' 7.6 on Sunday night put Verber up 129.85 to 128.15. Monday night: Tetairoa McMillan 9.7, Kenny Gainwell 4.3 before a shoulder injury. Rohan by 3.70. Verber's lineup was perfect.", "Amon-Ra St. Brown scored 18.1 on Thanksgiving and Tyler Bass 11.0 that night, against Patrick Mahomes' 6.4 in the rain at Buffalo, and Darren led 29.10 to 6.40. Darren's noon Sunday finished him at 93.65: Joe Burrow 20.55, Ollie Gordon II 14.8, the Texans D/ST 2.0. Garrett's noon games went for 53.10, Carnell Tate 18.1 and the Vikings D/ST 26.0, and Kimani Vidal (5.4, MCL sprain), Chad Ryland (5.0), Harold Fannin Jr. (7.9) and Tre Tucker (2.9) got him to 80.70. Garrett needed 12.95 from Bucky Irving on Monday night. Irving ran for 144 yards and two touchdowns (ABC News), 33.7, and Garrett won by 20.75. C.J. Stroud scored 25.0 on Darren's bench; Darren's best lineup, 99.10, still loses.", "Blake Corum's 28.5 and Christian Watson's 14.5 on Wednesday night put Kyle up 43.00 to 0. Dak Prescott scored 28.95 on Thanksgiving, but Saquon Barkley left with a stinger after five carries (Forbes), 0.7, and DJ Moore scored 2.5 that night. Kyle led 74.20 to 41.25 going into Sunday. Jonathan Taylor (32.4), Chris Rodriguez Jr. (21.8) and the Giants D/ST (7.0) gave Spencer 61.20 at noon; Kyle's noon games went for 55.00 (Zay Flowers 19.5, Trevor Lawrence 18.5, Ka'imi Fairbairn 17.0). Then the Commanders D/ST scored 31.0 on six takeaways at Arizona (The Score 1260), and Kyle finished at 165.00. Chase McLaughlin scored 0.0 on Monday night. Kyle by 52.45."],
 13: ["Kenneth Walker III scored 17.5 on Thursday night and David led 17.50 to 0. At noon Brock Purdy threw four touchdowns at the Giants (The Fantasy Footballers), 33.9, and the Packers D/ST scored 18.0; Rodrick answered with Caleb Williams (30.0) and the Bears D/ST (24.0), and David led 91.60 to 87.90. Then Vikings-Panthers: Justin Jefferson 34.9 for Rodrick, Chuba Hubbard 11.2 for David, and Rodrick led 122.80 to 102.80. Jaylen Warren's 10.2 on Sunday night against Nico Collins (3.0) and Chris Boswell (7.0) finished it, 133.00 to 112.80. Sam Roush started at tight end and scored 0.0. Zach Charbonnet scored 25.5 on David's bench; his best lineup, 128.20, still loses.", "Nobody played Thursday. Bonifield's noon games went for 88.70: Matthew Golden 22.6, Jahmyr Gibbs 21.0, the Lions D/ST 16.0, Ladd McConkey 14.7. Bagwell's went for 48.00, Rome Odunze 27.4 and KC Concepcion 15.9, with Cam Skattebo (out) at 0.0 and Samaje Perine at 4.7. Josh Allen's 31.35 and the Broncos D/ST's 13.0 got Bagwell to 93.85 in the afternoon, but Bryce Young (23.25) and Rhamondre Stevenson (13.6) made it 125.55. Dalton Schultz scored 1.0 on Sunday night, Brandon Aubrey 4.0 and AJ Barner 16.1 on Monday. Bonifield by 42.80. Baker Mayfield (22.7) and DeMario Douglas (10.1) sat on Bagwell's bench; his best lineup, 112.45, still loses.", "Kyren Williams scored 2.0 on Thursday while Blake Corum ran 19 times for 107 yards (Rams.com). At noon Cam Ward threw for 285 yards and ran for a third touchdown against Washington (AP via ABC News), 35.45, with Drake London (18.8) and George Kittle (13.3) behind him; Jordan Love threw for 344 yards and three touchdowns at New Orleans (AP via ABC News), 34.2, and Christian McCaffrey added 22.3. Verber led 84.85 to 78.30. Will Reichard (13.0) matched the Eagles D/ST (14.0), the Steelers D/ST scored 12.0 on Sunday night, and Kramer needed 17.56 from CeeDee Lamb on Monday. Lamb scored 18.4, but Jaxon Smith-Njigba (4.2) and George Pickens (3.8) covered it: 117.85 to 110.70. Aaron Jones Sr. scored 15.8 on Kramer's bench while Malik Nabers (4.2), Jameson Williams (2.9) and Tucker Kraft (2.7) started. His best lineup, 128.60, wins. Kramer is eliminated.", "Patrick Mahomes scored 16.35 on Thursday to Emmett Johnson's 5.0. Garrett's noon games went for 68.40: Carnell Tate 27.7 off an 83-yard touchdown on the first snap (AP via ABC News), Bucky Irving 19.3, Jakobi Meyers 12.8, Harold Fannin Jr. 8.6. Phil's went for 27.90, with Josh Cameron at 2.0. Garrett led 84.75 to 32.90. The afternoon was Chad Ryland (16.0) and the Vikings D/ST (10.0) against DeVonta Smith (14.5) and T.J. Hockenson (8.8): 110.75 to 56.20. On Monday night Emanuel Wilson scored 10.7; Sam Darnold scored 7.15 and Jason Myers 12.0. Garrett by 46.10, the biggest margin of the week, with Kimani Vidal (out) starting at 0.00. Bo Nix scored 27.5 on Phil's bench; his best lineup, 95.70, still loses.", "Travis Kelce scored 5.4 on Thursday and Spencer led 5.40 to 0. Rohan's noon games went for 63.10: Ja'Marr Chase 23.7 on 12 catches for 172 yards (Bleacher Report), Jared Goff 17.9, the Buccaneers D/ST 16.0. Spencer's went for 29.40: Tony Pollard 12.2, Chase McLaughlin 10.0, Stefon Diggs 4.5, Chris Rodriguez Jr. 2.7. In the afternoon Tyler Allgeier ran 29 times for 141 yards (Eagles.com), 21.3, against Tetairoa McMillan (19.9), Jordan Mason (11.5) and Trey McBride (10.9), and Rohan led 105.40 to 66.60. Saquon Barkley scored 26.3 in that same Eagles-Cardinals game, on Spencer's bench. Dak Prescott (13.75) and Javonte Williams (6.1) played each other Monday night. Rohan by 31.15 with Kirk Cousins (31.5) on his bench. Spencer's best lineup, 121.65, wins by 10.15.", "Blake Corum scored 13.0 on Thursday and Kyle led 13.00 to 0. At noon Trevor Lawrence threw three interceptions at Chicago (Jaguars.com), 9.55, the Commanders D/ST scored 0.0, and Christian Watson's 18.3 was most of a 33.45-point window. Darren's went for 51.50: Isaiah Likely 17.7, Travis Etienne Jr. 13.9, Joe Burrow 10.8, Amon-Ra St. Brown 9.1. Darren led 51.50 to 46.45. Khalil Shakir (17.5), Tyler Bass (7.0) and Ollie Gordon II (4.6, ankle) against Jonah Coleman (15.8) and James Cook III (13.3) made it 80.60 to 75.55. Sunday night was Texans at Steelers: the Texans D/ST 8.0 and David Montgomery 5.9 for Darren, Ka'imi Fairbairn 3.0 for Kyle. Darren by 15.95. C.J. Stroud scored 15.2 on his bench. Kyle's best lineup, 83.25, still loses."],
 14: ["Justin Jefferson scored 12.3 on Thursday and Rodrick led 12.30 to 0. Bagwell's noon games went for 87.55: Tommy Tremble 23.2 on two touchdowns (Athlon Sports), Shedeur Sanders 18.55, Jalen Coker 13.0, KC Concepcion 12.4, Derrick Henry 8.6. Rodrick's went for 77.60: Caleb Williams 25.6, Chris Olave 24.1, Jacory Croskey-Merritt 14.9, Cairo Santos 13.0, the Bears D/ST 0.0. Cam Skattebo (5.7) and Cameron Dicker (5.0) against Brock Bowers (7.0) made it 98.25 to 96.90, Bagwell, with his side finished. On Monday night Jaylen Warren scored 7.9 and Bhayshul Tuten 13.9 with a touchdown (Jaguars.com). Rodrick by 20.45. Josh Allen scored 40.7 on Bagwell's bench; his best lineup, 120.40, wins.", "Will Reichard kicked 6.0 on Thursday. At noon Chuba Hubbard ran for 174 yards and three touchdowns at New Orleans (NBC Sports), 39.5, and David led 88.90 to 73.00 despite Kenneth Walker III (9.0) and Sam LaPorta (4.3). Verber's noon: Cam Ward 23.1, Drake London 22.6, Luther Burden III 13.1, Isiah Pacheco 8.2. Then Giants at Seahawks: Jaxon Smith-Njigba 38.6 on 171 yards and three touchdowns (AP via KPTV) and George Kittle 9.5 against Brock Purdy's 23.15 at San Francisco. Verber led 121.10 to 112.05 into Monday night. Chris Boswell kicked 11.0 for David; the Steelers D/ST scored 7.0 for Verber and Ameer Abdullah 0.0. Verber by 5.05. Zach Charbonnet scored 15.9 on David's bench; David's best lineup, 131.55, wins.", "The Vikings D/ST scored 18.0 on Thursday and Rhamondre Stevenson 5.5 for Bonifield. At noon Bryce Young threw for 312 yards and four touchdowns against New Orleans (Athlon Sports), 39.3; Garrett answered with Carnell Tate (20.2), Jason Sanders (18.0), Patrick Mahomes (15.35) and Harold Fannin Jr. (13.5), and led 92.85 to 76.80. Ladd McConkey (15.0) and Mike Evans (2.3) against Emanuel Wilson (7.2) made it 100.05 to 94.10. Sunday night was Bills at Packers: Matthew Golden caught two touchdowns (PFT), 23.4, Josh Jacobs scored 16.6, and Bonifield led 117.50 to 116.65 with his lineup done. Jakobi Meyers scored 19.3 on Monday night. Garrett by 18.45 and into the playoffs. The Seahawks D/ST scored 24.0 on Garrett's bench; Bonifield's Jahmyr Gibbs (ankle) didn't play.", "Aaron Jones Sr. scored 8.2 on Thursday. Jameson Williams caught a touchdown and ran for another against Tennessee (Detroit Lions), 28.5, but Spencer's noon games went for 78.85 to Kramer's 45.00: Tony Pollard 22.3, Jonathan Taylor 21.5, Travis Kelce 19.5, and Joe Milton III 1.15 on 69 passing yards in a 27-0 loss to the Colts (Eagles.com). Christian McCaffrey (12.1), Malik Nabers (10.1) and Kyren Williams (3.5) against the Raiders D/ST (2.0) made it 80.85 to 78.90, Spencer. Sunday night: Jordan Love 35.1 on 282 yards and three touchdowns (PFT), Tucker Kraft 6.7 before the MCL tear, DJ Moore 15.5. Kramer by 24.35. Spencer's best lineup, 101.35, still loses.", "T.J. Hockenson scored 7.8 on Thursday. Phil's noon games went for 25.10: Chase Brown 19.0, Tee Higgins 6.1, DeVonta Smith 0.0. Kyle's went for 56.40: Zay Flowers 14.8, Ka'imi Fairbairn 15.0, Jonah Coleman 10.4, and Sione Vaki 5.4 before he left with rib and neck injuries (ESPN). Then Sam Darnold threw five touchdowns on 18 passes against the Giants (AP via KPTV): 40.7, with the 49ers D/ST at 16.0 and Ashton Jeanty at 10.55, and Phil led 108.15 to 56.40. James Cook III (25.2) and Christian Watson (13.8) got Kyle to 95.40 on Sunday night. On Monday Trevor Lawrence scored 11.45 and Josh Cameron 7.4. Phil by 8.70. Dylan Sampson (13.1), Omarion Hampton (12.4) and Blake Corum (11.6) sat on Kyle's bench; his best lineup, 116.55, wins.", "Jordan Mason scored 10.5 on Thursday. At noon Jared Goff threw two touchdowns and ran for another against Tennessee (Detroit Lions), 30.2, and Rohan's window went for 85.70 with Tetairoa McMillan (15.6) and Kyle Monangai (15.7). Darren's went for 84.65: Amon-Ra St. Brown 20.2, Joe Burrow 14.85, Travis Etienne Jr. 13.4, Jaylen Wright 13.2. Isaiah Likely scored 16.6 in the afternoon and Tyler Bass 2.0 on Sunday night, and Darren led 103.25 to 96.20 with nothing left. On Monday night the Jaguars D/ST scored 15.0 on three sacks and an interception (Jaguars.com) and Cam Little kicked 9.0. Rohan by 16.95. Khalil Shakir (17.3) and C.J. Stroud (16.8) sat on Darren's bench; his best lineup, 115.40, still loses."],
-15: ["George Kittle's 11.8 on Thursday put Verber up 11.80 to 0. Saturday flipped it: Caleb Williams scored 34.45 against Jaxon Smith-Njigba's 15.0, and Rodrick led 37.45 to 26.80. At noon Chris Olave (17.9), Bhayshul Tuten (13.4) and the Commanders D/ST (12.0) beat Cam Ward (20.25), the Steelers D/ST (14.0) and Raheim Sanders (11.2); Drake London left with a concussion before catching a ball and scored 0.0. Brock Bowers (15.5) and Justin Jefferson (15.4) closed it out. Rodrick by 19.00 with Fernando Mendoza's 34.7 on his bench.", "Kyle led 12.50 to 11.00 after Saturday. Kyle's noon games went for 42.05 to Garrett's 40.30, then Blake Corum (23.4), the Jets D/ST (17.0) and Jonah Coleman (16.2) scored 61.60 in the afternoon to Garrett's 22.90. Garrett needed 41.95 from Patrick Mahomes on Monday night and got 6.55. Jakobi Meyers 0.0, Carnell Tate 3.6. Kyle by 35.40.", "Christian McCaffrey's 24.7 on Thursday put Kramer up for good. Jordan Love scored 30.45 and Malik Nabers 18.4 at noon; Darren's noon starters went for 56.85, 22.25 of it from Joe Burrow. Amon-Ra St. Brown scored 4.9 on Sunday night after the rib injury. Khalil Shakir's 22.5 sat on Darren's bench. Kramer by 24.30 with his kicker going on IR the next day.", "Ladd McConkey's 1.8 on Thursday was Bonifield's only lead. DJ Moore scored 26.8 on Saturday, and by the end of Sunday afternoon Spencer led 108.55 to 46.90 behind Dak Prescott (26.35) and Tony Pollard (17.8). Jahmyr Gibbs scored 34.7 on Sunday night and Rhamondre Stevenson 14.4 on Monday, and Bonifield finished at 107.00. Bryce Young's 42.9 on his bench was 24.10 more than his starter. Spencer by 10.25.", "Josh Allen scored 38.0 on Saturday and Bagwell led 50.70 to 32.90, then 104.20 to 59.40 after the noon games, with the Bengals D/ST at -8.0 for Phil. Bo Nix (27.3) and Ashton Jeanty (19.5) went for 46.80 in the afternoon against 11.00 from Bagwell's D/ST and kicker, and T.J. Hockenson's 12.2 on Sunday night won it. Phil by 3.20, from 44.80 down."]
+15: ["George Kittle's 11.8 on Thursday put Verber up 11.80 to 0. Saturday flipped it: Caleb Williams scored 34.45 against Jaxon Smith-Njigba's 15.0, and Rodrick led 37.45 to 26.80. At noon Chris Olave (17.9), Bhayshul Tuten (13.4) and the Commanders D/ST (12.0) beat Cam Ward (20.25), the Steelers D/ST (14.0) and Raheim Sanders (11.2); Drake London left with a concussion before catching a ball and scored 0.0. Brock Bowers (15.5) and Justin Jefferson (15.4) closed it out. Rodrick by 19.00 with Fernando Mendoza's 34.7 on his bench.", "Kyle led 12.50 to 11.00 after Saturday. Kyle's noon games went for 42.05 to Garrett's 40.30, then Blake Corum (23.4), the Jets D/ST (17.0) and Jonah Coleman (16.2) scored 61.60 in the afternoon to Garrett's 22.90. Garrett needed 41.95 from Patrick Mahomes on Monday night and got 6.55. Jakobi Meyers 0.0, Carnell Tate 3.6. Kyle by 35.40.", "Christian McCaffrey's 24.7 on Thursday put Kramer up for good. Jordan Love scored 30.45 and Malik Nabers 18.4 at noon; Darren's noon starters went for 56.85, 22.25 of it from Joe Burrow. Amon-Ra St. Brown scored 4.9 on Sunday night after the rib injury. Khalil Shakir's 22.5 sat on Darren's bench. Kramer by 24.30 with his kicker going on IR the next day.", "Ladd McConkey's 1.8 on Thursday was Bonifield's only lead. DJ Moore scored 26.8 on Saturday, and by the end of Sunday afternoon Spencer led 108.55 to 46.90 behind Dak Prescott (26.35) and Tony Pollard (17.8). Jahmyr Gibbs scored 34.7 on Sunday night and Rhamondre Stevenson 14.4 on Monday, and Bonifield finished at 107.00. Bryce Young's 42.9 on his bench was 24.10 more than his starter. Spencer by 10.25.", "Josh Allen scored 38.0 on Saturday and Bagwell led 50.70 to 32.90, then 104.20 to 59.40 after the noon games, with the Bengals D/ST at -8.0 for Phil. Bo Nix (27.3) and Ashton Jeanty (19.5) went for 46.80 in the afternoon against 11.00 from Bagwell's D/ST and kicker, and T.J. Hockenson's 12.2 on Sunday night won it. Phil by 3.20, from 44.80 down."],
+16: ["Nobody played Thursday. On Christmas, Rohan's Bears backs beat Rodrick's Bears: D'Andre Swift 21.0 and Kyle Monangai 7.3 before an MCL sprain (4for4), against Caleb Williams' 7.1, the Bears D/ST's 13.0 and Cairo Santos' 3.0 in the same game. Rohan led 28.30 to 23.10. Ja'Marr Chase (11.5) and Justin Jefferson (8.9) split Saturday, then Rohan's noon games went for 37.40 (Tetairoa McMillan 16.7, the Buccaneers D/ST 16.0) to Rodrick's 19.50, and it was 77.20 to 51.50. Brock Bowers (14.5) got Rodrick to 71.70 after the afternoon. Cam Little kicked 18.0 on Sunday night against Bhayshul Tuten's 11.5, and Jared Goff added 13.25 on Monday. Rohan by 30.65. Audric Estime (22.2), Jacory Croskey-Merritt (21.7) and the Commanders D/ST (16.0) sat on Rodrick's bench; his best lineup, 125.85, wins by 12.00.", "Nico Collins scored 2.8 on Thursday. On Christmas James Cook III (11.6) and Christian Watson (8.15) outscored RJ Harvey (10.7), and Evan McPherson's 13.0 on Saturday made it 32.75 to 13.50, with Ka'imi Fairbairn, benched Thursday evening, at 4.0. Kyle's noon games went for 61.60: the Saints D/ST 22.0, Sean Tucker 21.4, Omarion Hampton 9.8, Zay Flowers 8.4. David's went for 48.10 (Denzel Boston 16.4, the Ravens D/ST 16.0, Chuba Hubbard 15.7). Then Brock Purdy scored 1.2 at Kansas City on a 23.08 projection, Kenneth Walker III 15.6 and Matt Gay 10.0, and it was 96.05 to 88.40. Trevor Lawrence's 16.05 on Sunday night settled it, and Sam LaPorta's 4.0 on Monday finished David at 92.40. Kyle by 19.70. The Chiefs D/ST scored 21.0 on David's bench, Emeka Egbuka 18.9 and Justice Hill 17.8; his best lineup, 120.60, wins by 8.50.", "Jaxon Smith-Njigba scored 22.7 on Christmas night against Garrett's Seahawks D/ST (14.0), and with Josh Jacobs (4.6) and Konata Mumpfield (10.8) Garrett led 29.40 to 22.70. Will Reichard's 6.0 on Saturday and the Steelers D/ST's 20.0 at noon put Verber up 57.40 to 51.40, with Quinshon Judkins (4.5) and Brian Robinson Jr. (4.2) barely there. Cam Ward scored 6.75 in Las Vegas, and Carnell Tate, ruled out Friday (ESPN) and left in Garrett's lineup, scored 0.0 in the same game. Patrick Mahomes' 17.3 made it 68.70 to 72.85. Sunday night was Jakobi Meyers (13.6) against George Pickens (26.3). Verber by 16.85. Emanuel Wilson scored 13.9 on Garrett's bench; his best lineup, 100.20, still loses.", "Jordan Love scored 18.9 on Christmas and Kramer led 22.90 to 11.50 over DJ Moore. After Saturday it was 37.90 to 24.70. Then Spencer's noon games went for 30.50 (Chase McLaughlin 16.0, Tyler Allgeier 14.5) to Kramer's 10.70, and his afternoon for 47.50: the Raiders D/ST 20.0 on a 5.95 projection, Tony Pollard 18.0, Travis Kelce 9.5. Christian McCaffrey scored 7.2 in that window. Dak Prescott scored 24.75 on Sunday night against CeeDee Lamb's 9.2 and a trip to the concussion protocol (Yahoo), and Jameson Williams (13.0) and Malik Nabers (5.1) got Kramer to 83.10 on Monday. Spencer by 44.35, the biggest margin of the week. Dalton Kincaid scored 14.6 on Spencer's bench; Kramer's best lineup, 89.60, still loses.", "The Texans D/ST scored 15.0 on Thursday against DeVonta Smith's 5.9. Bo Nix (22.55) and Jason Myers (10.0) put Phil up 38.45 to 20.00 on Christmas. Saturday was Bengals at Colts: Joe Burrow 26.15 for Darren; the Bengals D/ST 17.0, Tee Higgins 6.8 and Chase Brown, inactive (NBC Sports), a locked 0.0 for Phil. Phil led 67.65 to 46.15. Darren's noon games went for 52.10, Caleb Douglas 22.5 and Garrett Wilson 22.1. Ashton Jeanty's 22.7 got Phil to 90.35 and Parker Washington's 1.4 on Sunday night finished him at 91.75, 6.50 behind. Darren had Isaiah Likely and Amon-Ra St. Brown, playing with a broken rib (ESPN), on Monday night: 19.1 and 12.9. Darren by 38.50 with the week's high score, 130.25, and 73.30 on his bench.", "Josh Allen scored 32.05 on Christmas and Bagwell led 40.65 to 20.05; Matthew Stafford scored 5.55 that night with Bryce Young (14.5) on Bonifield's bench. Tyler Warren's 18.3 on Saturday cut it to 44.25 to 38.35. Same day, Samaje Perine got Cincinnati's backfield with Chase Brown out (NBC Sports) and scored 31.1 on Bagwell's bench while Seth McGowan scored 3.6 at flex. At noon Derrick Henry scored -0.6 and Tommy Tremble -0.1, the Browns D/ST scored 21.0, and Bonifield led 79.45 to 62.55. Jahmyr Gibbs scored two touchdowns on Monday night (ESPN), 21.4. Bonifield by 31.00. Bagwell's 73.85 was the low score of the week; his best lineup, 118.55, wins by 13.70."]
 },
 power: {
-DB: "Bye, 135.00, which would have been the high score. Hosts Rodrick in the semifinal.",
-BMD: "Bye, 112.25, with a kicker who was ruled out before kickoff. Hosts Kyle.",
-LHC: "Beat Garrett by 35.40, the week's biggest margin. At David.",
-CHQ: "Ended Verber's run with Mendoza and Estime's 57.00 on the bench. At Rohan, slight favorite.",
-V3K: "Two-time champ out in round one; even his best lineup lost. Plays for fifth.",
-MAGA: "Low score, 80.75. Mahomes 6.55. Plays for fifth.",
-KRAM: "Beat Darren by 24.30, then lost his kicker to IR.",
-SAP: "Beat Bonifield 117.25 to 107.00. DJ Moore 26.8.",
-ISA: "Bryce Young 42.9 on the bench. Lost by 10.25.",
-PNB: "Came back from 44.80 down with a minus-8 defense.",
-QSG: "Josh Allen started and scored 38.0. Blew a 44.80 lead.",
-DDT: "85.45, second-lowest. St. Brown 4.9, Shakir 22.5 on the bench."
+DB: "Beat Rodrick 113.85 to 83.20. Hosts Kyle in the final, 80% by Tuesday's projections.",
+LHC: "Beat David by 19.70; McPherson over Fairbairn was worth 9.00. At Rohan in the final.",
+BMD: "Purdy 1.2, Chiefs D/ST 21.0 on the bench. Hosts Rodrick for third.",
+CHQ: "Benched 85.15 and lost by 30.65. At David for third.",
+DDT: "130.25, the week's high score, in the consolation bracket.",
+SAP: "127.45 and the week's biggest margin. Raiders D/ST 20.0.",
+V3K: "Beat Garrett by 16.85 on Pickens' 26.3. Gets Garrett again.",
+ISA: "Beat Bagwell by 31.00 with Stafford at 5.55.",
+PNB: "Chase Brown's locked 0.0. Lost by 38.50.",
+MAGA: "Started Carnell Tate after he was ruled out. 82.30.",
+KRAM: "83.10. McCaffrey 7.2, Lamb concussed.",
+QSG: "Low score, 73.85, with Perine's 31.1 on the bench."
 },
 preview: [
-"Semifinal, 5 seed at 1 seed. Rodrick is at 125.11, Rohan at 122.23: 55% Rodrick. Rodrick starts Caleb Williams (23.03) with Fernando Mendoza (25.10) on the bench after Mendoza outscored him on the bench last week; Mendoza in, 127.18 and 59%. Colston Loveland (D) is still in the IR slot. Rohan starts Jared Goff (21.23) over Kirk Cousins (17.77) and Javonte Williams at flex; Deebo Samuel Sr. (Q, 10.34) is on the bench. Williams, Santos, Swift and Monangai all play Christmas Day, Bears vs Packers at noon. Wednesday: Rodrick moved Bhayshul Tuten to running back and put Travis Hunter (7.12) at flex over Jacory Croskey-Merritt (9.23). That cost him 2.11 projected points and the lead: 123.04 to 123.71, 49% Rodrick. Mendoza is still on the bench; Mendoza in, 125.11 and 53%. Wednesday night: Woody Marks (9.18) replaced Hunter (Q, thumb, no practice Wednesday per ClutchPoints) at flex; Bowers (Q) was limited and is expected to play (FantasyPros). 125.10 to 123.73, 53% Rodrick. Thursday: Rodrick cut Travis Hunter and Quentin Johnston, added Elic Ayomanor (10.02) and starts him at flex over Marks; Colston Loveland is off IR to the bench. 125.94 to 123.73, 54% Rodrick. Thursday evening: Bowers's Q tag is gone. 125.83 to 123.86, 54% Rodrick. Friday: Rodrick benched the Commanders D/ST (10.23) for the Bears D/ST (8.59) before the noon kickoff. Deebo Samuel Sr. (Rohan's bench) is out Sunday (49ers.com). 124.19 to 123.86, 51% Rodrick.",
-"Semifinal, 3 seed at 2 seed. David is at 119.82, Kyle at 114.91: 59% David. Kyle starts Anthony Richardson Sr. (19.69) with Trevor Lawrence (Q, 23.33) on the bench; Lawrence is still in the protocol, but Coen expects him to practice this week (Sporting News via Yahoo). Sean Tucker (17.62) is on the bench behind Jonah Coleman (14.14). Both in: 122.03 and 54% Kyle. David's Bijan Robinson (Q, 17.65) has no structural damage in the knee and is day-to-day (TSN); Chris Boswell (Q, 9.83) was ruled out last week with a back injury (TSN) and is still David's kicker. Without Bijan, Justice Hill (8.55) is the healthy bench back: 110.72, 58% Kyle. Wednesday: waivers flipped it. Kyle dropped Brandon McManus for Harrison Wallace III and has nobody in his kicker slot, with Ka'imi Fairbairn (10.13) on the bench. He swapped the Jets D/ST for the Saints D/ST (12.23) and Sean Tucker (17.62) for Blake Corum at flex. Christian Watson (Q) was limited with a quad Tuesday (NBC Sports). David claimed Matt Gay (10.65) for Chris Boswell and the Ravens D/ST for the Packers D/ST, and starts Denzel Boston over Emeka Egbuka. As set: David 125.85, Kyle 110.53, 77% David. Fairbairn and Lawrence in: 124.29, 47% Kyle. Wednesday night: Kyle did it. Lawrence (full practice Wednesday, ClutchPoints) starts and Fairbairn kicks; he dropped Cade Otton for Gunnar Helm at tight end and added Evan McPherson and Tank Bigsby. Charbonnet (concussion, David's bench) is projected 0.00. 125.77 to 125.85, 50%. Thursday evening: Kyle benched Fairbairn (9.36), who kicks tonight, for McPherson (8.16) on Saturday. Lawrence and Watson lost their Q tags; Watson is off the final Packers report (NBC Sports). Charbonnet is ruled out (NBC Sports). 123.78 to 125.34, 53% David; Fairbairn back in, 124.98 and 49%. Friday morning: Kyle benched Jonah Coleman (14.14, Broncos vs Bills today at 3:30) for Omarion Hampton (14.42, Sunday at Miami). Coleman has no designation on Denver's final report (SI). Blake Corum (15.80) is still on the bench. 124.08 to 125.34, 52% David. Friday afternoon: Atlanta ruled Bijan out (Falcons.com). David benched him for RJ Harvey (10.15) in the 3:30 game against Buffalo, ahead of Justice Hill (8.56). 124.08 to 118.19, 61% Kyle.",
-"Fifth place, 6 seed at 4 seed. Verber is at 102.69, Garrett at 89.92: 73% Verber. Garrett starts Carnell Tate (Q, 0.00), who has a low ankle sprain (The Fantasy Footballers); Ted Hurst III (8.66) is the bench fix: 98.58 and 42%. Verber starts Raheim Sanders (0.45) at running back with Mike Washington Jr. (7.10) and Quinshon Judkins (Q, 11.50) on the bench, and Drake London (Q, 12.77) is in the concussion protocol (Falcons Wire via Yahoo). Both fixed: 109.34 to 98.58, 70% Verber. Wednesday: Verber claimed Brian Robinson Jr. (4.83, bench) and dropped Drake Maye, and Raheim Sanders (0.45) still starts. 101.99 to 88.38, 74% Verber. Wednesday night: Verber dropped Isiah Pacheco for Tyrone Tracy Jr. and now starts Judkins (Q, 11.49) and Robinson (4.84) over Sanders and Josh Williams. Bucky Irving is doubtful (SI); Emanuel Wilson (12.72) is on Garrett's bench behind Konata Mumpfield (7.09). 110.99 to 90.52, 84% Verber. Thursday night: Verber dropped Josh Williams for Xavier Restrepo (8.54), who goes to the bench. Lineup unchanged, 110.88 to 90.52. Friday: Drake London is out (Falcons.com) and still in Verber's lineup at 0.00; Xavier Restrepo (8.54, Sunday at Las Vegas) is the bench fix. Bijan is out too, so ESPN now has Brian Robinson Jr. at 13.39. Carnell Tate is out (ESPN) and still starts for Garrett; Ted Hurst III (8.66) is the fix. Judkins's tag is gone. As set: 107.41 to 90.52, 79% Verber. Both fixed: 115.95 to 99.18, 79% Verber.",
-"Consolation. Spencer is at 112.01, Kramer at 103.50: 66% Spencer. Kramer's kicker, Drew Stevens, is on IR (ESPN) and still in the lineup at 0.00. Saquon Barkley (Q, 11.83) didn't practice Monday after his third diagnosed stinger (CBS Sports) and plays Thursday night; Tyler Allgeier (7.87) is the bench back. Joe Milton III (D) has a high ankle sprain (SI) and sits behind Dak Prescott. Wednesday: Barkley sat out Tuesday too and Inside the Iggles expects him to miss Thursday; Allgeier for Barkley is 108.39, 59%. Stefon Diggs (Q) didn't practice Tuesday with knee and foot injuries (NBC Sports). Kramer's waiver claim was Juwan Johnson, a tight end for his bench. Stevens is still the kicker, and Aaron Jones Sr. (Q, knee) was limited Tuesday (FantasyPros). 112.36 to 103.85, 66% Spencer. Wednesday night: Barkley and Milton went on IR (SI) and Allgeier is in. 108.39 to 103.87, 59% Spencer. Thursday: Kramer dropped Stevens for Spencer Shrader (9.86) and starts Juwan Johnson (7.81) over Strange. Diggs and Jones have no designation on the final Commanders-Vikings report (Vikings.com). 108.47 to 115.93, 64% Kramer.",
-"Consolation. Phil is at 115.26, Darren at 106.29: 67% Phil. Darren starts Jaylen Wright (Q, 3.20), who hurt his shoulder Sunday and returned (RotoBaller), with Ollie Gordon II (Q, 12.74) on the bench after two straight inactives. Gordon for Wright, if he plays: 115.83, 49%. Amon-Ra St. Brown (Q, 15.01) plays Monday night. Phil has Chase Brown (Q, ankle; The Fantasy Footballers) and DeVonta Smith (Q) in the lineup. Wednesday: ESPN now projects Chase Brown at 0.00 after Rapoport reported him in real doubt; he was limited in Tuesday's walkthrough (NBC Sports). T.J. Hockenson is tagged Q with a chest injury (Vikings.com), Smith's tag is gone, and Joe Burrow is tagged Q. 105.84 to 101.71, 58% Darren. Emmett Johnson (4.23) for Brown: 105.94, 50%. Wednesday night: ESPN put Brown back at 13.13 and Hockenson's tag is gone. 115.95 to 106.10, 68% Phil. Thursday: Burrow's tag is gone; Burks (Phil's bench) is out (Vikings.com). 115.28 to 106.04, 67% Phil. Friday: Jaylen Wright and Ollie Gordon II lost their Q tags. Saturday: Chase Brown (ankle) was inactive at Indianapolis, Samaje Perine got the backfield (NBC Sports), and he was still in Phil's RB slot at kickoff. Emmett Johnson (4.23) sat on the bench. That locks a 0.00 in. 102.15 to 106.04, 57% Darren.",
-"Consolation. Bonifield is at 116.30, Bagwell at 97.71: 81% Bonifield. Bonifield starts Matthew Stafford (12.81) again with Bryce Young (17.94) on the bench. Young in: 121.43, 87%. Josh Allen (23.94) is actually starting for Bagwell this time. Wednesday night: Bagwell dropped Cameron Dicker for the Chargers D/ST and benched Jalen Coker (9.16) for Seth McGowan (4.38) at flex. Rhamondre Stevenson (Q) is Bonifield's flex. 96.17 to 116.89, 84% Bonifield; Coker in, 100.95 and 78%. Thursday: Coker is now tagged Q. Friday: Concepcion's tag is gone; Mike Evans (Bonifield's bench) is out (49ers.com)."
+"The final, 3 seed at 1 seed. Rohan is at 129.04, Kyle at 111.64: 80% Rohan. Kyle starts Omarion Hampton (10.76) at running back with Blake Corum (17.59) on the bench; Corum in, 118.47 and 31%. Trevor Lawrence (19.11) starts over Anthony Richardson Sr. (16.80), and Gunnar Helm (4.87) is still the only tight end. Rohan already moved Kyle Monangai (D; MCL sprain, two to four weeks per 4for4) to the bench for Pat Bryant (11.05) and starts the Jaguars D/ST over the Buccaneers. Deebo Samuel Sr. (Q, 11.46) is on Rohan's bench; Shanahan wouldn't rule him out but he needs on-field work by Friday (CBS Sports). Thursday night, Ravens at Bengals: Ja'Marr Chase for Rohan, Zay Flowers and Evan McPherson for Kyle. Sunday afternoon Rohan's Jared Goff and D'Andre Swift play each other in Lions at Bears.",
+"Third place, 5 seed at 2 seed. David is at 121.52, Rodrick at 108.32: 74% David. Rodrick starts Caleb Williams (21.68) with Fernando Mendoza (22.82) on the bench again, and Elic Ayomanor (5.53) at flex with Audric Estime (10.01) and Woody Marks (9.08) on the bench. Mendoza and Estime in: 113.94 and 36%. David starts RJ Harvey (11.59) with Bijan Robinson (Q, 16.69, knee) and Zach Charbonnet (Q, 15.54, concussion) on the bench (Yahoo), and the Ravens D/ST (6.83) over the Chiefs D/ST (12.63). Brock Purdy is projected for 26.63 after scoring 1.2.",
+"Verber and Garrett again: ESPN has the round-one losers playing each other in Week 17 as well. Garrett is at 103.40, Verber at 99.85: 57% Garrett. Carnell Tate (Q, 12.22, ankle) starts for Garrett after sitting in his lineup at 0.0 last week; 4for4 projects a Week 17 or 18 return. Verber starts Xavier Restrepo (6.23) with Drake London (Q, 12.10) on the bench; London is still in the concussion protocol and Yahoo expects him back against the Saints. London for Restrepo: 105.72 and 54% Verber. Brian Robinson Jr. (4.68) starts at running back with Bijan possibly back.",
+"Consolation. Spencer is at 111.79, Darren at 103.81: 65% Spencer. DJ Moore (Q, 12.28, knee; Yahoo) starts for Spencer, with DK Metcalf (9.91) on the bench. Darren starts Jaylen Wright (1.60) at running back with Ollie Gordon II (11.12) on the bench and Jeremiyah Love (12.36), healthy, in the IR slot. Love for Wright, which takes a drop: 114.57 and 55% Darren.",
+"Consolation. Kramer is at 117.27, Bonifield at 111.11: 62% Kramer. CeeDee Lamb (Q, 16.44) starts for Kramer; Yahoo has him in the concussion protocol and 4for4 reports a possible shoulder sprain. Bonifield starts Matthew Stafford (14.45) over Bryce Young (18.62) for the third straight week; Young in: 115.28 and 46%. Jahmyr Gibbs is tagged Q after 24 carries and two touchdowns Monday; the AP recap reports no injury (ESPN).",
+"Consolation. Phil is at 114.33, Bagwell at 94.67: 83% Phil. Chase Brown (11.25) is back in Phil's lineup and expected back Thursday night (The Big Lead). Samaje Perine (Q, 7.98) is on Bagwell's bench after his 31.1. Bagwell starts Seth McGowan (4.22) at flex with Jalen Coker (9.28) on the bench and the Chargers D/ST (7.54) over the Broncos D/ST (10.99). Both fixed: 103.18 and 30%."
 ],
-thursday: "Week 16 opens Thursday night, Christmas Eve, Texans at Eagles, 7:15 PM. In that game as of Wednesday evening: Saquon Barkley (IR, Spencer's bench; season over), DeVonta Smith (Phil, starting; full Tuesday, tag cleared), Nico Collins (David, starting), the Texans D/ST (Darren, starting), C.J. Stroud, Woody Marks (Rodrick, benched Thursday morning for Elic Ayomanor), Joe Milton III (IR), the Eagles D/ST and Dalton Schultz on benches, and Ka'imi Fairbairn on Kyle's bench (benched Thursday evening for Evan McPherson). Christmas Day: Packers at Bears at noon, Bills at Broncos at 3:30, Rams at Seahawks at 7:15. Saturday: Bengals at Colts, 3:30, and Commanders at Vikings, 7:00.",
+thursday: "Week 17 opens Thursday night, New Year's Eve, Ravens at Bengals, 7:15 PM. In that game as of Tuesday: Ja'Marr Chase (Rohan, starting) against Zay Flowers and Evan McPherson (Kyle, starting) in the title game; Joe Burrow (Darren); Chase Brown, Tee Higgins and the Bengals D/ST (Phil); Derrick Henry (Bagwell); the Ravens D/ST (David, starting) and Justice Hill (David's bench); Samaje Perine (Bagwell's bench). Saturday: Commanders at Jaguars, 3:30 PM, and Chiefs at Chargers, 7:00 PM. Monday night: Texans at Packers.",
 week: {
-kicker: "Week 15 in Review",
-headline: "Rodrick Ended Verber's Three-Peat, Kyle Ran Over Garrett, and the Semis Are Rodrick at Rohan and Kyle at David",
-deck: "League average 109.18 with the byes counted, down 6.19 from Week 14. Rohan's 135.00 on a bye was the best score of the week and didn't count; Garrett's 80.75 was the low. Rodrick beat Verber 115.95 to 96.95 with Fernando Mendoza and Audric Estime's 57.00 on his bench, and Verber's best lineup would have lost too. Kyle beat Garrett by 35.40. In the consolation bracket Phil came back from 44.80 down and Bonifield benched Bryce Young's 42.9."
+kicker: "Week 16 in Review",
+headline: "Rohan Beat Rodrick's Bench, Kyle Beat Brock Purdy's 1.2, and the Final Is Kyle at Rohan",
+deck: "League average 99.52, the lowest of the season and 9.66 below Week 15. Darren's 130.25 was the high score, in a consolation game; Bagwell's 73.85 was the low, with Samaje Perine's 31.1 on his bench. Rohan beat Rodrick 113.85 to 83.20 while Rodrick left 85.15 on the bench. Kyle beat David 112.10 to 92.40. Spencer beat Kramer by 44.35, the week's biggest margin."
 },
 teams: {
-CHQ: {"grade": "A-", "title": "Beat the Champ, Benched Mendoza and Estime", "body": "115.95, fifth this week and a 19.00-point quarterfinal win over the two-time defending champion. Caleb Williams scored 34.45 on Saturday, Chris Olave 17.9, Brock Bowers 15.5 and Justin Jefferson 15.4. The bench had Fernando Mendoza (34.7) and Audric Estime (22.3) while Jacory Croskey-Merritt started and scored 0.4; the best lineup was 146.30, and Rodrick played at 79.3% efficiency. The Commanders D/ST, added Wednesday, scored 12.0 and the Bears D/ST he benched scored 2.0. That part he got right.", "working": "Caleb Williams (34.45), Olave (17.9), Bowers (15.5), Jefferson (15.4).", "broken": "Croskey-Merritt 0.4, Warren 3.9. Mendoza 34.7 on the bench.", "call": "55% (estimate) at Rohan as it stands, 125.11 to 122.23. Mendoza (25.10) over Williams (23.03): 127.18 and 59%."},
-LHC: {"grade": "A-", "title": "Won by 35.40 Without His Real Quarterback", "body": "116.15, fourth, and the week's biggest margin. Anthony Richardson Sr., claimed Wednesday for the Panthers D/ST, started for the concussed Trevor Lawrence and scored 15.85. Blake Corum scored 23.4, the Jets D/ST 17.0 and Jonah Coleman 16.2. Kyle was 14.35 under projection and still never needed it: Garrett was done at 80.75. Sean Tucker, another Wednesday claim, scored 21.3 on the bench; best lineup 125.95.", "working": "Corum (23.4), Jets D/ST (17.0), Coleman (16.2), Richardson (15.85).", "broken": "Otton 4.2 at tight end, McManus 5.0. Tucker 21.3 on the bench.", "call": "41% (estimate) at David as it stands, 114.91 to 119.82. Lawrence (Q, 23.33) and Tucker (17.62) in: 122.03 and 54%. If Bijan sits and David plays Justice Hill, 58% as it stands."},
-DB: {"grade": "B+", "title": "135.00 on a Bye", "body": "Rohan had the week off and scored 135.00 anyway, which would have been the high score by 16.60 and wins five of the five real games. Tetairoa McMillan scored 31.6 and Ja'Marr Chase 23.1. The bench was better: Braelon Allen 19.6, the Jaguars D/ST 20.0 and Pat Bryant 17.9, claimed Wednesday for Mike Gesicki. The best lineup was 170.20. None of it counts. Next it does.", "working": "McMillan (31.6), Chase (23.1), Cousins (20.9).", "broken": "Nothing that mattered. Buccaneers D/ST 6.0 with the Jaguars' 20.0 on the bench.", "call": "45% (estimate) at home against Rodrick, 122.23 to 125.11. Goff (21.23) starts over Cousins (17.77)."},
-BMD: {"grade": "B-", "title": "Bye Week, With a Kicker Who Wasn't Playing", "body": "112.25 on a bye, 15.64 under projection. Brock Purdy scored 31.85, Chuba Hubbard 25.5 and Kenneth Walker III 25.3. David started Chris Boswell, who was downgraded to out two hours before kickoff with a back injury (TSN), and scored 0.0 at kicker; Jordan Addison scored 20.1 on the bench. Bijan Robinson scored 9.0 and left late with a knee injury. Imaging showed no structural damage and he's day-to-day (TSN).", "working": "Purdy (31.85), Hubbard (25.5), Walker (25.3).", "broken": "Boswell 0.0, LaPorta 3.8, Egbuka 3.6. Bijan's knee.", "call": "59% (estimate) at home against Kyle, 119.82 to 114.91. Bijan (Q) and Boswell (Q) both start. Hill for Bijan: 42%."},
-SAP: {"grade": "B+", "title": "Beat Bonifield, Again Thanks to Bonifield", "body": "117.25, third, 7.01 over projection and a 10.25-point consolation win. DJ Moore scored 26.8 on Saturday, Dak Prescott 26.35 and Tony Pollard 17.8. Spencer played at 95.2% efficiency, the best in the league this week; Joe Milton III's 29.15 on the bench came before a high ankle sprain (SI).", "working": "Moore (26.8), Prescott (26.35), Pollard (17.8).", "broken": "Barkley 6.6 and a third stinger. Taylor 7.1 at flex.", "call": "66% (estimate) at Kramer, 112.01 to 103.50. Barkley (Q) plays Thursday night; Allgeier (7.87) is the backup."},
-PNB: {"grade": "B", "title": "44.80 Down, Won by 3.20", "body": "118.40, the best score among teams that played, and the comeback of the week. Phil trailed by 44.80 after the Sunday noon games with the Bengals D/ST at -8.0. Bo Nix scored 27.3, Ashton Jeanty 19.5, Tee Higgins 18.6 and DeVonta Smith 17.9. The 49ers D/ST scored 15.0 on his bench, a 23.00-point swing he left there; best lineup 146.50.", "working": "Nix (27.3), Jeanty (19.5), Higgins (18.6), Smith (17.9), Myers (15.0).", "broken": "Bengals D/ST -8.0. Parker Washington 5.8.", "call": "67% (estimate) at Darren, 115.26 to 106.29. Chase Brown (Q) and DeVonta Smith (Q) start."},
-KRAM: {"grade": "B", "title": "Won by 24.30, Then Lost His Kicker", "body": "109.75 and a consolation win over Darren. Jordan Love scored 30.45, Christian McCaffrey 24.7 and Malik Nabers 18.4. CeeDee Lamb scored 3.1. Drew Stevens kicked 2.0 and went on IR the next day with a strained hamstring (ESPN). He's still in Kramer's lineup.", "working": "Love (30.45), McCaffrey (24.7), Nabers (18.4).", "broken": "Lamb 3.1, Stevens 2.0, Strange 3.0.", "call": "34% (estimate) against Spencer, 103.50 to 112.01, with 0.00 at kicker. Spencer Shrader is the most-rostered free-agent kicker (73.3%)."},
-QSG: {"grade": "C", "title": "Started Josh Allen, Blew a 44.80 Lead", "body": "115.20, sixth, 9.69 over projection, and a loss. Bagwell finally started Josh Allen: 38.0, the top score by any starter this week. Cam Skattebo scored 19.7 and Tommy Tremble 14.0, and Bagwell led 104.20 to 59.40 after the noon games. His afternoon players, the Broncos D/ST and Brandon Aubrey, scored 11.00. Seth McGowan scored 16.5 on the bench.", "working": "Allen (38.0), Skattebo (19.7), Tremble (14.0).", "broken": "Coker 3.3, Concepcion 4.6, Aubrey 5.0.", "call": "19% (estimate) at Bonifield, 97.71 to 116.30. Allen starts again."},
-ISA: {"grade": "D-", "title": "Bryce Young Scored 42.9 on the Bench", "body": "107.00 and a 10.25-point loss to Spencer. Bonifield benched Bryce Young a week after his 39.3 and started Matthew Stafford (18.8); Young scored 42.9. The Lions D/ST scored 21.0 on the bench too, and Mike Evans 13.1. Best lineup 157.50, 67.9% efficiency, the worst in the league this week. Jahmyr Gibbs scored 34.7 and it didn't matter.", "working": "Gibbs (34.7), Stafford (18.8), Stevenson (14.4).", "broken": "The quarterback decision. McConkey 1.8, Hall 4.4.", "call": "81% (estimate) against Bagwell, 116.30 to 97.71. Stafford (12.81) starts again over Young (17.94); swap them, 87%."},
-V3K: {"grade": "D", "title": "Out in Round One", "body": "96.95, 19.92 under projection, and a 19.00-point quarterfinal loss. The back-to-back champion's season ends without a third. Drake London scored 0.0 after a second-quarter concussion (Falcons Wire via Yahoo), Josh Williams 6.2 and Will Reichard 7.0. Luther Burden III scored 18.2 on the bench, but the best possible lineup, 115.35, still loses by 0.60. Cam Ward scored 20.25.", "working": "Ward (20.25), Smith-Njigba (15.0), Steelers D/ST (14.0).", "broken": "London 0.0, Josh Williams 6.2, Reichard 7.0.", "call": "73% (estimate) against Garrett for fifth, 102.69 to 89.92. Raheim Sanders (0.45) starts; Washington in, 109.34."},
-DDT: {"grade": "D", "title": "85.45 and a Shakir on the Bench", "body": "85.45, second-lowest, 22.85 under projection. Amon-Ra St. Brown scored 4.9 in his first game back from the rib injury, Isaiah Likely 3.0, Caleb Douglas 3.1 and Jaylen Wright 3.6. Khalil Shakir scored 22.5 on the bench. Joe Burrow scored 22.25 and Garrett Wilson 15.7. Lost to Kramer by 24.30.", "working": "Burrow (22.25), Wilson (15.7), Etienne (12.9).", "broken": "St. Brown 4.9, Likely 3.0, Douglas 3.1, Wright 3.6.", "call": "33% (estimate) against Phil, 106.29 to 115.26. Wright (Q, 3.20) starts; Gordon (Q, 12.74) for him, 49%."},
-MAGA: {"grade": "F", "title": "80.75, Season Over", "body": "The low score, 30.35 under projection, and a 35.40-point quarterfinal loss. Patrick Mahomes went 13 of 27 for 109 yards on Monday night (NFL.com): 6.55. Jakobi Meyers had no catches on five targets (NBC Sports), and Carnell Tate left early with an ankle sprain after 3.6. Jayden Daniels scored 16.7 on the bench. The best lineup, 104.90, loses too. Garrett got in on the last game of the regular season and went out the first week.", "working": "Jacobs (17.0), Fannin (15.4), Mumpfield (13.9).", "broken": "Mahomes 6.55, Meyers 0.0, Tate 3.6, Dowdle 4.3.", "call": "27% (estimate) at Verber for fifth, 89.92 to 102.69. Tate (Q, 0.00) starts; Hurst for him, 42%."}
+DB: {"grade": "B+", "title": "Into the Final With 70.75 on the Bench", "body": "113.85, third-best this week, and a 30.65-point semifinal win. D'Andre Swift scored 21.0 on Christmas, Cam Little 18.0, Tetairoa McMillan 16.7 and the Buccaneers D/ST 16.0, and Jared Goff added 13.25 on Monday night. Pat Bryant (21.1) and Braelon Allen (20.5) sat on the bench while Javonte Williams scored 5.4 at flex and Trey McBride 4.7. Kyle Monangai scored 7.3 and sprained his MCL (4for4). Best lineup 144.15, 79.0% efficiency. Rohan goes for his second title; the first was 2018.", "working": "Swift (21.0), Little (18.0), McMillan (16.7), Buccaneers D/ST (16.0).", "broken": "McBride 4.7, Javonte Williams 5.4. Bryant 21.1 and Allen 20.5 on the bench.", "call": "80% (estimate) at home against Kyle, 129.04 to 111.64. Monangai (D) is already benched for Bryant."},
+LHC: {"grade": "A", "title": "Brock Purdy Scored 1.2 and Kyle Is in the Final", "body": "112.10, fourth this week, 10.77 under projection, and a 19.70-point win at the 2 seed. Wednesday's moves carried it: the Saints D/ST scored 22.0, Sean Tucker 21.4, and Evan McPherson, who replaced Ka'imi Fairbairn on Thursday evening, kicked 13.0 to Fairbairn's 4.0. Trevor Lawrence scored 16.05 on Sunday night to close it. Gunnar Helm, the other Wednesday pickup, scored 1.7 at tight end. 94.0% efficiency, best of the four semifinalists. Kyle goes for his second title; the first was 2023.", "working": "Saints D/ST (22.0), Tucker (21.4), Lawrence (16.05), McPherson (13.0).", "broken": "Helm 1.7, Watson 8.15, Flowers 8.4.", "call": "20% (estimate) at Rohan, 111.64 to 129.04. Corum (17.59) for Hampton (10.76): 118.47 and 31%."},
+BMD: {"grade": "D", "title": "The 2 Seed Went Out on a 1.2 at Quarterback", "body": "92.40, 26.58 under projection, and a 19.70-point semifinal loss. Brock Purdy scored 1.2 at Kansas City on a 23.08 projection, Nico Collins 2.8 and Sam LaPorta 4.0. The Chiefs D/ST scored 21.0 on David's bench in Purdy's game, Emeka Egbuka 18.9 and Justice Hill 17.8. The best lineup was 120.60 and wins by 8.50. Bijan Robinson and Zach Charbonnet both sat. Denzel Boston (16.4), Chuba Hubbard (15.7) and Kenneth Walker III (15.6) did their part.", "working": "Boston (16.4), Ravens D/ST (16.0), Hubbard (15.7), Walker (15.6).", "broken": "Purdy 1.2, Collins 2.8, LaPorta 4.0. Chiefs D/ST 21.0 on the bench.", "call": "74% (estimate) at home against Rodrick for third, 121.52 to 108.32. Chiefs D/ST (12.63) for the Ravens (6.83): 127.32."},
+CHQ: {"grade": "F", "title": "Benched 85.15, Lost by 30.65", "body": "83.20, 41.45 under projection, the biggest miss in the league, and a 30.65-point semifinal loss. The bench scored 85.15, also the most in the league: Audric Estime 22.2, Jacory Croskey-Merritt 21.7, the Commanders D/ST 16.0 (benched Christmas morning for the Bears D/ST, who scored 13.0) and Fernando Mendoza 12.65, 5.55 more than Caleb Williams. Elic Ayomanor, added Wednesday night, scored 5.7 at flex. Best lineup 125.85, which beats Rohan by 12.00. 66.1% efficiency. Last week the bench didn't matter. This week it was the whole story.", "working": "Olave (15.4), Bowers (14.5), Bears D/ST (13.0).", "broken": "Caleb Williams 7.1, Warren 4.1, Ayomanor 5.7, Santos 3.0.", "call": "26% (estimate) at David for third, 108.32 to 121.52. Mendoza (22.82) for Williams and Estime (10.01) for Ayomanor: 113.94 and 36%."},
+DDT: {"grade": "A-", "title": "130.25 in a Consolation Game", "body": "The week's high score, 27.10 over projection, and a 38.50-point win over Phil. Joe Burrow scored 26.15, Caleb Douglas 22.5, Garrett Wilson 22.1 and Isaiah Likely 19.1 on Monday night. Amon-Ra St. Brown played with a broken rib (ESPN) and scored 12.9. The bench had 73.30 more, Khalil Shakir 18.8 and C.J. Stroud 17.2, and Jeremiyah Love scored 12.3 in the IR slot with no injury tag. Jaylen Wright scored 1.3 at running back. Best lineup 151.35.", "working": "Burrow (26.15), Douglas (22.5), Wilson (22.1), Likely (19.1).", "broken": "Wright 1.3, Etienne 6.2. Love's 12.3 in the IR slot.", "call": "35% (estimate) against Spencer, 103.81 to 111.79. Love (12.36) for Wright (1.60), which takes a drop: 114.57 and 55%."},
+SAP: {"grade": "A", "title": "Raiders D/ST 20.0 on a 5.95 Projection", "body": "127.45, second-best this week, 18.54 over projection, and a 44.35-point consolation win, the biggest margin of the week. The Raiders D/ST scored 20.0, Chase McLaughlin 16.0, Dak Prescott 24.75, Tony Pollard 18.0 and Tyler Allgeier, starting for the injured Barkley, 14.5. Stefon Diggs scored 1.2 and Dalton Kincaid 14.6 on the bench. 92.3% efficiency. The league manager found his best week in the consolation bracket.", "working": "Prescott (24.75), Raiders D/ST (20.0), Pollard (18.0), McLaughlin (16.0).", "broken": "Diggs 1.2. Kincaid 14.6 on the bench.", "call": "65% (estimate) at Darren, 111.79 to 103.81. DJ Moore (Q, knee) starts."},
+V3K: {"grade": "B", "title": "Beat Garrett, Gets Garrett Again", "body": "99.15, 17.34 under projection, and a 16.85-point win over the 6 seed. George Pickens scored 26.3 on Sunday night, Jaxon Smith-Njigba 22.7 on Christmas and the Steelers D/ST 20.0. Cam Ward scored 6.75 on a 24.42 projection and George Kittle 3.7, and Verber's backs, Quinshon Judkins and the newly claimed Brian Robinson Jr., scored 8.7 combined. Rashee Rice scored 15.6 on the bench. 89.9% efficiency.", "working": "Pickens (26.3), Smith-Njigba (22.7), Steelers D/ST (20.0).", "broken": "Ward 6.75, Kittle 3.7, Judkins 4.5, Robinson 4.2.", "call": "43% (estimate) against Garrett, 99.85 to 103.40. London (Q, 12.10) for Restrepo (6.23): 54%."},
+ISA: {"grade": "B-", "title": "Won With Stafford at 5.55, Again", "body": "104.85 and a 31.00-point consolation win. Matthew Stafford scored 5.55 on Christmas night with Bryce Young (14.5) on the bench, the second straight week Bonifield benched the better quarterback. It didn't matter: the Browns D/ST scored 21.0, Jahmyr Gibbs 21.4 with two touchdowns on Monday night (ESPN), Tyler Warren 18.3 and Matthew Golden 14.5. Keenan Allen scored 11.4 on the bench. 87.2% efficiency.", "working": "Gibbs (21.4), Browns D/ST (21.0), Warren (18.3), Golden (14.5).", "broken": "Stafford 5.55, Hall 6.0, Stevenson 6.4.", "call": "38% (estimate) at Kramer, 111.11 to 117.27. Young (18.62) for Stafford (14.45): 46%."},
+PNB: {"grade": "C-", "title": "A Locked Zero at Running Back", "body": "91.75 and a 38.50-point loss. Chase Brown was inactive Saturday (NBC Sports) and in Phil's RB slot at kickoff; Emmett Johnson scored 4.3 on the bench. Bo Nix scored 22.55, Ashton Jeanty 22.7 and the Bengals D/ST 17.0. Parker Washington scored 1.4 on Sunday night and DeVonta Smith 5.9. The best lineup, 97.15, still loses by 33.10.", "working": "Jeanty (22.7), Nix (22.55), Bengals D/ST (17.0).", "broken": "Chase Brown 0.0 (inactive), Washington 1.4, Hockenson 5.4.", "call": "83% (estimate) at home against Bagwell, 114.33 to 94.67. Brown (11.25) is back in the lineup for Thursday night."},
+MAGA: {"grade": "D-", "title": "Started a Receiver Who Was Ruled Out", "body": "82.30, 8.66 under projection, and a 16.85-point loss to Verber. Carnell Tate was ruled out Friday (ESPN) and stayed in Garrett's lineup: 0.0. Ted Hurst III (7.6) was the bench fix flagged here all week. Josh Jacobs scored 4.6 and Rico Dowdle 3.6, and Emanuel Wilson scored 13.9 on the bench behind Konata Mumpfield's 10.8. Patrick Mahomes scored 17.3. The best lineup, 100.20, still loses, so the Tate decision didn't cost him the game. The roster did.", "working": "Mahomes (17.3), Seahawks D/ST (14.0), Meyers (13.6).", "broken": "Tate 0.0 (ruled out), Dowdle 3.6, Jacobs 4.6.", "call": "57% (estimate) at Verber, 103.40 to 99.85. Tate (Q, 12.22) starts again."},
+KRAM: {"grade": "D", "title": "83.10 and a Concussed Lamb", "body": "83.10, 34.28 under projection, and a 44.35-point consolation loss. Christian McCaffrey scored 7.2 on a 17.39 projection, Malik Nabers 5.1, the Rams D/ST 4.0 and Spencer Shrader, last week's replacement kicker, 4.0. CeeDee Lamb scored 9.2 and went into the concussion protocol (Yahoo). Jordan Love scored 18.9. The best lineup, 89.60, loses by 37.85; nothing on the bench was coming.", "working": "Love (18.9), Jameson Williams (13.0), Jones (11.0), Juwan Johnson (10.7).", "broken": "McCaffrey 7.2, Nabers 5.1, Rams D/ST 4.0, Shrader 4.0.", "call": "62% (estimate) at home against Bonifield, 117.27 to 111.11. Lamb (Q) starts."},
+QSG: {"grade": "F", "title": "Samaje Perine Scored 31.1 on the Bench", "body": "73.85, the low score of the week, and a 31.00-point loss. Samaje Perine got the Bengals' backfield with Chase Brown out (NBC Sports) and scored 31.1 on Bagwell's bench, the second-best score by any player this week, while Seth McGowan started at flex and scored 3.6. Derrick Henry scored -0.6 and Tommy Tremble -0.1. Josh Allen scored 32.05, the top score of the week; the other eight starters scored 41.80. Best lineup 118.55, which wins by 13.70. 62.3% efficiency, worst in the league.", "working": "Allen (32.05), Chargers D/ST (15.0).", "broken": "Henry -0.6, Tremble -0.1, McGowan 3.6, Skattebo 3.3.", "call": "17% (estimate) at Phil, 94.67 to 114.33. Coker for McGowan and the Broncos D/ST for the Chargers: 103.18 and 30%."}
 },
 needs: [
-["MAGA", "Wide receiver", "Carnell Tate (Q, 0.00) has a low ankle sprain (The Fantasy Footballers) and starts. Ted Hurst III (8.66) and Tre Tucker (7.69) are on the bench, and Emanuel Wilson (12.72) sits behind Konata Mumpfield (7.09) at flex. Thursday: Seattle ruled out Charbonnet, so Wilson starts (NBC Sports)."],
-["QSG", "Flex", "Seth McGowan (4.38) starts at flex with Jalen Coker (Q, 9.16) on the bench."]
+["LHC", "Tight end", "Gunnar Helm (4.87) is Kyle's only tight end for the final after scoring 1.7. Kyle Pitts Sr. (71.6% rostered) and Dallas Goedert (53.5%) are free agents; RotoBaller lists Hunter Henry and Goedert as Week 17 tight end adds."],
+["DDT", "Running back", "Jaylen Wright (1.60) starts. Jeremiyah Love (12.36) is healthy and in the IR slot, and Ollie Gordon II (11.12) is on the bench."],
+["QSG", "Flex", "Seth McGowan (4.22) starts at flex with Jalen Coker (9.28) on the bench."]
 ],
 receipts: [
-["LHC", "Claimed Anthony Richardson Sr. for the Panthers D/ST: 15.85 at quarterback, started."],
-["LHC", "Claimed Sean Tucker for Sione Vaki: 21.3, on the bench."],
-["LHC", "Claimed Cade Otton for Kyle Pitts Sr.: 4.2 at tight end, started."],
-["LHC", "Added Brandon McManus for Jaylen Waddle: 5.0 at kicker, with Fairbairn's 6.0 on the bench."],
-["CHQ", "Added the Commanders D/ST: 12.0, started over the Bears D/ST (2.0)."],
-["CHQ", "Added Quentin Johnston: 9.2, on the bench."],
-["V3K", "Added Raheim Sanders for Ameer Abdullah: 11.2, started."],
-["V3K", "Added Josh Williams for Corey Kiner: 6.2, started."],
-["MAGA", "Claimed Konata Mumpfield for Wan'Dale Robinson: 13.9 at flex."],
-["MAGA", "Claimed Rico Dowdle for Chad Ryland: 4.3, started."],
-["MAGA", "Claimed Ted Hurst III for Nate Carter: 1.4, on the bench."],
-["DB", "Claimed Pat Bryant for Mike Gesicki: 17.9, on the bench, on a bye."]
+["LHC", "Claimed the Saints D/ST for the Jets D/ST: 22.0, started."],
+["LHC", "Added Evan McPherson for Malachi Fields: 13.0 at kicker, with Fairbairn's 4.0 on the bench."],
+["LHC", "Added Gunnar Helm for Cade Otton: 1.7 at tight end, started."],
+["LHC", "Added Tank Bigsby for Dylan Sampson: 12.7, on the bench."],
+["LHC", "Claimed Harrison Wallace III for Brandon McManus: 7.0, on the bench."],
+["BMD", "Claimed Matt Gay for Chris Boswell: 10.0, started."],
+["BMD", "Claimed the Ravens D/ST for the Packers D/ST: 16.0, started, with the Chiefs D/ST's 21.0 on the bench."],
+["CHQ", "Added Elic Ayomanor: 5.7 at flex, with Estime (22.2) and Croskey-Merritt (21.7) on the bench."],
+["V3K", "Claimed Brian Robinson Jr. for Drake Maye: 4.2, started."],
+["V3K", "Added Xavier Restrepo for Josh Williams: 5.0, started."],
+["V3K", "Added Tyrone Tracy Jr. for Isiah Pacheco: 4.8, on the bench."],
+["KRAM", "Claimed Juwan Johnson: 10.7 at tight end, started."],
+["KRAM", "Added Spencer Shrader for Drew Stevens: 4.0, started."],
+["QSG", "Added the Chargers D/ST for Cameron Dicker: 15.0, started."]
 ]
 };
 DATA.copy.feature = {
 "kicker": "Game of the Week",
-"headline": "Phil Was Down 44.80 With a Minus-8 Defense. He Won by 3.20.",
-"deck": "A consolation game with nothing on it but pride. Josh Allen scored 38.0 on Saturday, the best starter of the week, and after the Sunday noon games Bagwell led 104.20 to 59.40; Phil's Bengals D/ST had scored -8.0 with the 49ers D/ST's 15.0 on his bench. Bo Nix (27.3) and Ashton Jeanty (19.5) scored 46.80 in Las Vegas against 11.00 from Bagwell's afternoon, and T.J. Hockenson's 12.2 on Sunday night finished it, 118.40 to 115.20.",
+"headline": "Rodrick Had 125.85 on His Roster. He Started 83.20.",
+"deck": "A semifinal that this page had at 51% Rodrick by Christmas morning. Caleb Williams scored 7.1 on Christmas with Fernando Mendoza (12.65) on the bench, after Rodrick swapped the Commanders D/ST (16.0) out for the Bears D/ST (13.0) that morning. Audric Estime (22.2) and Jacory Croskey-Merritt (21.7) sat while Elic Ayomanor scored 5.7 at flex and Jaylen Warren 4.1. Rohan left 70.75 on his own bench and still won by 30.65.",
 "game": {
-"week": 15,
-"index": 4
+"week": 16,
+"index": 0
 }
 };
-/* ---------- Injury news, Tuesday Dec 22 (paraphrased from reports; see sources) ----------
-[player, NFL team, pos, fantasy owner, ESPN tag, Week 16 role, note, source #] */
+/* ---------- Injury news, Tuesday Dec 29 (paraphrased from reports; see sources) ----------
+[player, NFL team, pos, fantasy owner, ESPN tag, Week 17 role, note, source #] */
 DATA.news = {
-asOf: "Monday, Dec 28, 7:47 AM CT",
+asOf: "Tuesday, Dec 29, 6:49 AM CT",
 sources: [
-["Bijan Robinson", "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers"],
-["Drake London", "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers"],
-["Carnell Tate", "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"],
+["CeeDee Lamb", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Jahmyr Gibbs", "https://www.espn.com/nfl/recap/_/gameId/401873155"],
+["DJ Moore", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Carnell Tate", "https://www.4for4.com/2026/w17/week-16-injury-report-mcl-madness"],
+["Kyle Monangai", "https://www.4for4.com/2026/w17/week-16-injury-report-mcl-madness"],
+["Deebo Samuel Sr.", "https://www.cbssports.com/fantasy/football/news/49ers-deebo-samuel-status-for-week-17-uncertain/"],
+["Bijan Robinson", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Zach Charbonnet", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Drake London", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Mike Washington Jr.", "https://www.4for4.com/2026/w17/week-16-injury-report-mcl-madness"],
+["Mike Evans", "https://www.cbssports.com/fantasy/football/news/49ers-deebo-samuel-status-for-week-17-uncertain/"],
+["Dalton Kincaid", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Josh Cameron", "https://www.4for4.com/2026/w17/week-16-injury-report-mcl-madness"],
+["Bucky Irving", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
 ["Saquon Barkley", "https://www.si.com/nfl/eagles-place-saquon-barkley-joe-milton-iii-on-injured-reserve"],
 ["Joe Milton III", "https://www.si.com/nfl/eagles-place-saquon-barkley-joe-milton-iii-on-injured-reserve"],
-["Chase Brown", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/chase-brown-ankle-ruled-out-for-week-16"],
-["Amon-Ra St. Brown", "https://www.tsn.ca/nfl/article/report-lions-wr-st-brown-gets-good-news-on-injury-has-chance-to-face-giants-n1-50852208/"],
-["Zach Charbonnet", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/seahawks-rule-out-zach-charbonnet-concussion"],
-["Bucky Irving", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-25/bucky-irving-ankle-personal-ruled-out-week-16"],
-["Treylon Burks", "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"],
-["Mike Evans", "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"],
-["Deebo Samuel Sr.", "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"],
-["DJ Moore", "https://www.espn.co.uk/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td"],
-["Tucker Kraft", "https://www.profootballrumors.com/2026/12/packers-te-tucker-kraft-suffers-mcl-tear"],
-["Davante Adams", "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-adams-014325075.html"],
+["Davante Adams", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["TreVeyon Henderson", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
 ["Puka Nacua", "https://bleacherreport.com/articles/25535705-puka-nacua-has-knee-surgery-injury-return-timeline-updated-rams-sean-mcvay"],
 ["A.J. Brown", "https://www.rotowire.com/football/headlines/aj-brown-injury-may-be-done-for-season-651171"],
 ["Tyler Shough", "https://bleacherreport.com/articles/25540093-tyler-shough-injured-latest-rumors-significant-setback-and-timeline-saints-qb"],
-["Kyle Monangai", "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury"],
-["Mike Washington Jr.", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/mike-washington-concussion-ruled-out-in-week-16"],
-["CeeDee Lamb", "https://fieldlevelmedia.com/news/cowboys-wr-ceedee-lamb-in-concussion-protocol/"]
+["Tucker Kraft", "https://www.profootballrumors.com/2026/12/packers-te-tucker-kraft-suffers-mcl-tear"]
 ],
 experts: [
-["Patriots 23, Chiefs 20: what we learned (NFL.com)", "https://www.nfl.com/news/patriots-chiefs-on-monday-night-football-what-we-learned-from-new-england-s-23-20-win"],
-["Week 15 exits: London, Tate, Bijan (Yahoo)", "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"],
-["Stefanski on London and Bijan (Falcons Wire via Yahoo)", "https://sports.yahoo.com/nfl/articles/kevin-stefanski-gives-injury-updates-203039135.html"],
-["Bijan Robinson day-to-day (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/bijan-robinson-day-to-day-with-knee-injury"],
-["London's concussion makes Jahan Dotson a Week 16 waiver target (Yahoo)", "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-drake-londons-233000229.html"],
-["Coen: Lawrence still in concussion protocol (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/coen-trevor-lawrence-still-in-concussion-protocol"],
-["Meyers blanked on five targets (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/meyers-bagels-on-five-targets-against-texans"],
-["Eagles' pre-Week 16 injury report: Barkley, Milton, Goedert (SI)", "https://www.si.com/nfl/eagles/onsi/breaking-down-eagles-pre-week-16-injury-report-christmas-eve-clash-texans-looms-01ma8xfsr7tw"],
-["Eagles' second injury report: Barkley likely out, Milton ruled out (Inside the Iggles)", "https://insidetheiggles.com/eagles-2nd-injury-report-saquon-barkley-might-miss-game-joe-milton-ruled-out"],
-["Chase Brown in doubt for Week 16 (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/chase-brown-ankle-in-doubt-for-week-16"],
-["Eagles put Barkley and Milton on IR (SI)", "https://www.si.com/nfl/eagles-place-saquon-barkley-joe-milton-iii-on-injured-reserve"],
-["Lawrence full at Wednesday practice (ClutchPoints)", "https://clutchpoints.com/nfl/jacksonville-jaguars/jaguars-news-trevor-lawrence-good-news-week-16-cowboys"],
-["Week 16 Wednesday practice: Adams out, Bijan sits (CBS Sports)", "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"],
-["Watson and Jacobs off the Packers' final report (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/christian-watson-josh-jacobs-good-to-go-in-wk-16"],
-["Final Commanders-Vikings report: Burks out, Diggs and Jones no designation (Vikings.com)", "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"],
-["Seahawks rule out Charbonnet (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/seahawks-rule-out-zach-charbonnet-concussion"],
-["Falcons rule out Bijan and London (Falcons.com)", "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers"],
-["49ers rule out Evans and Samuel (49ers.com)", "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"],
-["Titans rule out Carnell Tate (ESPN)", "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"],
-["Tuten off the Jaguars' injury report (RotoBaller)", "https://www.rotoballer.com/player-news/bhayshul-tuten-off-the-injury-report-will-play-in-week-16/2030972"],
-["Chase Brown questionable, trending toward playing (ESPN)", "https://www.espn.co.uk/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"],
-["DJ Moore returns from knee scare for the winning TD (ESPN)", "https://www.espn.co.uk/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td"],
+["Week 17 injury report: Lamb, Bijan, Charbonnet, London (Yahoo)", "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"],
+["Shanahan won't rule out Samuel or Evans for Week 17 (CBS Sports)", "https://www.cbssports.com/fantasy/football/news/49ers-deebo-samuel-status-for-week-17-uncertain/"],
+["Injury tracker: Monangai two to four weeks, Lamb, Cameron (4for4)", "https://www.4for4.com/2026/w17/week-16-injury-report-mcl-madness"],
+["Week 17 PPR rankings: Walker, Hubbard, Bowers (The Big Lead)", "https://www.thebiglead.com/fantasy-football-week-17-ppr-rankings-kenneth-walker-chuba-hubbard-brock-bowers/"],
+["Week 17 waiver adds: Perine, Estime, Harrison Jr. (RotoBaller)", "https://www.rotoballer.com/waiver-wire-express-week-17-fantasy-football-pickups-adds-2026/2032446"],
+["Lions 17, Giants 10: Gibbs scores twice, St. Brown plays with a broken rib (ESPN)", "https://www.espn.com/nfl/recap/_/gameId/401873155"],
+["Lions recap: St. Brown 104 yards (Detroit Lions)", "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff"],
 ["Chase Brown inactive at Indianapolis; Perine leads the backfield (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/chase-brown-ankle-ruled-out-for-week-16"],
-["Monangai: sprained MCL, ACL and meniscus intact (ESPN)", "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury"],
-["Mike Washington Jr. out with a concussion vs. Titans (NBC Sports)", "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/mike-washington-concussion-ruled-out-in-week-16"],
-["Lamb in concussion protocol after Jaguars loss (Field Level Media)", "https://fieldlevelmedia.com/news/cowboys-wr-ceedee-lamb-in-concussion-protocol/"],
-["St. Brown officially questionable for Monday night (Heavy)", "https://heavy.com/sports/nfl/detroit-lions/lions-giants-monday-night-injury-update"]
+["Titans rule out Carnell Tate for Week 16 (ESPN)", "https://www.espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"]
 ],
 injuries: [
-["Bijan Robinson", "ATL", "RB", "BMD", "O", "Bench", "Knee. Ruled out Friday after missing every practice; no structural damage per Stefanski, and Brian Robinson Jr. takes the backfield (Falcons.com). David benched him for RJ Harvey.", 0],
-["Drake London", "ATL", "WR", "V3K", "O", "Bench", "Concussion. Ruled out Friday; still in the protocol after limited practices (Falcons.com). Verber finally benched him for Xavier Restrepo.", 1],
-["Carnell Tate", "TEN", "WR", "MAGA", "O", "Starting", "Low ankle sprain. Ruled out Friday for Sunday at Las Vegas; Elic Ayomanor likely starts in his place (ESPN). Still in Garrett's lineup.", 2],
-["Saquon Barkley", "PHI", "RB", "SAP", "IR", "Bench", "Neck stingers. The Eagles put him on IR Wednesday, ending his season after specialists advised him to sit (SI). Spencer moved Tyler Allgeier (7.86) into the RB slot.", 3],
-["Joe Milton III", "PHI", "QB", "SAP", "IR", "Bench", "High ankle sprain. Placed on IR Wednesday with Barkley; Tanner McKee starts Thursday (SI). On Spencer's bench.", 4],
-["Chase Brown", "CIN", "RB", "PNB", "O", "Starting", "Ankle. Inactive Saturday at Indianapolis after a week of questionable tags; Samaje Perine took over the backfield (NBC Sports). Still in Phil's RB slot at kickoff, so it's a locked 0.00.", 5],
-["Amon-Ra St. Brown", "DET", "WR", "DDT", "Q", "Starting", "Ribs. Played Sunday after testing showed no long-term injury (TSN) and scored 4.9. Officially questionable for the Giants tonight; Campbell says it may go to just before kickoff (Heavy).", 6],
-["Zach Charbonnet", "SEA", "RB", "BMD", "O", "Bench", "Concussion. Ruled out for Friday at the Rams after not practicing all week; Emanuel Wilson starts for Seattle (NBC Sports). On David's bench.", 7],
-["Bucky Irving", "TB", "RB", "MAGA", "O", "Bench", "Ankle/personal. Ruled out for Sunday at Atlanta (NBC Sports). On Garrett's bench.", 8],
-["Treylon Burks", "WSH", "WR", "PNB", "O", "Bench", "Quad. Ruled out on Washington's final report for Saturday at Minnesota (Vikings.com). On Phil's bench.", 9],
-["Mike Evans", "SF", "WR", "ISA", "O", "Bench", "Left Achilles tendinitis. Ruled out Friday for Sunday at Kansas City (49ers.com). On Bonifield's bench.", 10],
-["Deebo Samuel Sr.", "SF", "WR", "DB", "O", "Bench", "Shoulder. Ruled out Friday for Sunday at Kansas City (49ers.com). On Rohan's bench.", 11],
-["DJ Moore", "BUF", "WR", "SAP", "Q", "Starting", "Knee. Went down in the third quarter Friday, came back after about ten minutes and caught the 46-yard winner in Buffalo's 24-20 win at Denver (ESPN). ESPN now tags him questionable. His 11.5 already counts for Spencer.", 12],
-["Tucker Kraft", "GB", "TE", "KRAM", "IR", "IR slot", "Torn MCL, no return in 2026 (PFR).", 13],
-["Davante Adams", "LAR", "WR", "SAP", "IR", "IR slot", "Hamstring. Limited Tuesday in his first practice back (Rams Wire via Yahoo), but still on IR; the Rams ruled him out for Week 16 (CBS Sports).", 14],
-["Puka Nacua", "LAR", "WR", "MAGA", "IR", "IR slot", "MCL surgery; McVay said a couple of months (Bleacher Report).", 15],
-["A.J. Brown", "NE", "WR", "ISA", "IR", "IR slot", "Hamstring, second IR stint (RotoWire).", 16],
-["Tyler Shough", "NO", "QB", "PNB", "O", "IR slot", "Throwing-shoulder AC joint, out indefinitely (Bleacher Report).", 17],
-["Kyle Monangai", "CHI", "RB", "DB", "D", "Starting", "Sprained left MCL from Zaire Franklin's leg grab on Christmas; ACL and meniscus intact, no return date, Bears hopeful for the playoffs (ESPN). ESPN now tags him doubtful. His 7.3 already counts for Rohan; Week 17 is the problem.", 18],
-["Mike Washington Jr.", "LV", "RB", "V3K", "Q", "Bench", "Concussion. Hit his head late in the first half against Tennessee and was ruled out (NBC Sports). ESPN has since moved the tag from out to questionable. Scored 3.2 on Verber's bench.", 19],
-["CeeDee Lamb", "DAL", "WR", "KRAM", "Q", "Starting", "Concussion protocol, per Schottenheimer, after a hard landing on a deep ball with about three minutes left in the 30-24 loss to Jacksonville (Field Level Media). ESPN tags him questionable. His 9.2 already counts for Kramer; Week 17 is the question.", 20]
+["CeeDee Lamb", "DAL", "WR", "KRAM", "Q", "Starting", "Concussion protocol after a hit in the end zone Sunday night against Jacksonville (Yahoo); 4for4 also reports a possible shoulder AC sprain. Starts for Kramer.", 0],
+["Jahmyr Gibbs", "DET", "RB", "ISA", "Q", "Starting", "ESPN tags him questionable, but he carried 24 times and scored twice Monday night with no injury in the AP recap (ESPN). Starts for Bonifield.", 1],
+["DJ Moore", "BUF", "WR", "SAP", "Q", "Starting", "Knee, from the Christmas game at Denver; on Yahoo's Week 17 list without detail. Starts for Spencer.", 2],
+["Carnell Tate", "TEN", "WR", "MAGA", "Q", "Starting", "Ankle. Missed Week 16; 4for4 rates it mild to moderate with a Week 17 or 18 return. Starts for Garrett.", 3],
+["Kyle Monangai", "CHI", "RB", "DB", "D", "Bench", "Lower-grade MCL sprain, two to four weeks (4for4). Rohan benched him for Pat Bryant.", 4],
+["Deebo Samuel Sr.", "SF", "WR", "DB", "Q", "Bench", "Aggravated shoulder. Shanahan wouldn't rule him out for the Eagles, but he likely needs on-field work by Friday (CBS Sports). On Rohan's bench.", 5],
+["Bijan Robinson", "ATL", "RB", "BMD", "Q", "Bench", "Knee. Missed Week 16 (Yahoo); 4for4 rates it mild with a Week 17 return. On David's bench.", 6],
+["Zach Charbonnet", "SEA", "RB", "BMD", "Q", "Bench", "Concussion. Missed all three practices and the Week 16 game; Emanuel Wilson starts if he sits again (Yahoo). On David's bench.", 7],
+["Drake London", "ATL", "WR", "V3K", "Q", "Bench", "Concussion. Not yet cleared after three limited practices last week; Yahoo expects him back against the Saints. On Verber's bench.", 8],
+["Mike Washington Jr.", "LV", "RB", "V3K", "Q", "Bench", "Concussion protocol since Week 16; 4for4 projects a Week 17 or 18 return. On Verber's bench.", 9],
+["Mike Evans", "SF", "WR", "ISA", "Q", "Bench", "Achilles. Didn't practice last week; same Friday deadline as Samuel (CBS Sports). On Bonifield's bench.", 10],
+["Dalton Kincaid", "BUF", "TE", "SAP", "Q", "Bench", "Hip, on Yahoo's Week 17 list. On Spencer's bench.", 11],
+["Josh Cameron", "JAX", "WR", "PNB", "Q", "Bench", "Neck/shoulder stinger Sunday night; Week 17 or 18 per 4for4. On Phil's bench.", 12],
+["Bucky Irving", "TB", "RB", "MAGA", "O", "Bench", "Ankle/personal. Reports say he won't return in 2026, and he posted that he won't play for Tampa Bay again (Yahoo). On Garrett's bench.", 13],
+["Saquon Barkley", "PHI", "RB", "SAP", "IR", "Bench", "Neck stingers; season over (SI). On Spencer's bench.", 14],
+["Joe Milton III", "PHI", "QB", "SAP", "IR", "Bench", "High ankle sprain, on IR (SI). On Spencer's bench.", 15],
+["Davante Adams", "LAR", "WR", "SAP", "IR", "IR slot", "Hamstring. Still on IR with his practice window open (Yahoo).", 16],
+["TreVeyon Henderson", "NE", "RB", "V3K", "IR", "IR slot", "Illness. On IR with his practice window open (Yahoo).", 17],
+["Puka Nacua", "LAR", "WR", "MAGA", "IR", "IR slot", "MCL surgery; McVay said a couple of months (Bleacher Report).", 18],
+["A.J. Brown", "NE", "WR", "ISA", "IR", "IR slot", "Hamstring, second IR stint (RotoWire).", 19],
+["Tyler Shough", "NO", "QB", "PNB", "O", "IR slot", "Throwing-shoulder AC joint, out indefinitely (Bleacher Report).", 20],
+["Tucker Kraft", "GB", "TE", "KRAM", "IR", "IR slot", "Torn MCL, no return in 2026 (PFR).", 21]
 ],
 alsoTagged: [
-["TreVeyon Henderson", "V3K", "IR", "IR"],
-["Dalton Kincaid", "SAP", "Q", "Bench"],
-["Josh Cameron", "PNB", "Q", "Bench"]
+["Samaje Perine", "QSG", "Q", "Bench"],
+["Treylon Burks", "PNB", "Q", "Bench"]
 ]
 };
 /* Daily note: the critical flags of the day, top of the overview. Quick updates rewrite this.
    items: [level ("out" | "watch" | "info"), team key or null, text] */
 DATA.daily = {
-date: "Monday, Dec 28",
-asOf: "ESPN 7:47 AM CT",
+date: "Tuesday, Dec 29",
+asOf: "ESPN 6:49 AM CT",
 items: [
-["watch", "DDT", "Amon-Ra St. Brown (ribs) is officially questionable for Giants at Lions tonight, and Dan Campbell says it may not be settled until shortly before kickoff (Heavy). He's in the WR slot; check the inactives before the 8:15 ET lock."],
-["watch", "KRAM", "CeeDee Lamb is in the concussion protocol after a hard landing late in Dallas' 30-24 loss to Jacksonville (Field Level Media). ESPN tags him questionable. His 9.2 already counts; whether he clears for Week 17 won't be known for days."],
-["watch", "DB", "Kyle Monangai stays doubtful with a sprained left MCL, no return date (ESPN). His 7.3 already counts; if Rohan advances he needs another RB for Week 17."],
-["info", null, "Still to play: Giants at Lions tonight. Goff (Rohan), Gibbs, Bates and the Lions D (Bonifield), Nabers and Jameson Williams (Kramer), LaPorta (David), Likely and St. Brown (Darren), Skattebo (Bagwell). Josh Cameron (Phil's bench) picked up a questionable tag Sunday night."]
+["watch", "LHC", "Final: Blake Corum (17.59) is on Kyle's bench behind Omarion Hampton (10.76). Corum in moves this page's estimate from 20% to 31%. Zay Flowers and Evan McPherson play Thursday night, against Rohan's Ja'Marr Chase."],
+["watch", "DDT", "Jeremiyah Love (12.36) is healthy and sitting in Darren's IR slot, where he scored 12.3 for nothing last week, while Jaylen Wright (1.60) starts at running back. Moving Love back takes a drop."],
+["watch", "KRAM", "CeeDee Lamb (Q) starts. Yahoo has him in the concussion protocol; 4for4 reports a possible shoulder sprain. Kramer's bench receivers are projected under 5."],
+["watch", "BMD", "Bijan Robinson (Q, knee) and Zach Charbonnet (Q, concussion) are on David's bench for the third-place game (Yahoo); RJ Harvey (11.59) starts."],
+["watch", "MAGA", "Carnell Tate (Q, ankle) starts again, a week after sitting in Garrett's lineup at 0.0 while ruled out. 4for4 projects a Week 17 or 18 return."],
+["info", null, "Waivers run Wednesday. Rodrick has the top claim, then Darren and Bonifield. Kyle Pitts Sr. (71.6%) and Dallas Goedert (53.5%) are the most-rostered free-agent tight ends."]
 ]
 };
 
@@ -4448,17 +4667,17 @@ proj: { week: 13, teams: { SAP: 112.3, ... } } (copy from DATA.preview.games[].p
 /* Hand-written playoff copy. Every number must match what the Playoff Race tab shows for this DATA; rewrite it whenever DATA.playoffs.live or DATA.weeks changes. */
 copy: {
 for: "W14",
-kicker: "Regular season final, plus round one",
+kicker: "Regular season final, plus the bracket",
 headline: "Rohan Is the 1 Seed, Garrett Got the Last Spot on Monday Night, and Darren and Spencer Are Out",
-deck: "Rohan and David finished 9-5; Rohan's 1,793.65 points made him the 1 seed and both had Week 15 off. Kyle, Verber, Rodrick and Garrett finished 8-6 and were seeded 3 through 6 by points. Darren (7-7) was in at Monday-night kickoff in Week 14 and finished seventh. In round one Rodrick ended Verber's three-peat bid and Kyle beat Garrett; the semifinals are Rodrick at Rohan and Kyle at David, and Verber and Garrett play for fifth.",
-teaser: "Round one is done: Rodrick beat Verber 115.95 to 96.95 and Kyle beat Garrett 116.15 to 80.75. Week 16 semifinals: Rodrick at Rohan, Kyle at David.",
+deck: "Rohan and David finished 9-5; Rohan's 1,793.65 points made him the 1 seed and both had Week 15 off. Kyle, Verber, Rodrick and Garrett finished 8-6 and were seeded 3 through 6 by points. Darren (7-7) finished seventh. Round one: Rodrick beat Verber and Kyle beat Garrett. Semifinals: Rohan beat Rodrick 113.85 to 83.20 and Kyle beat David 112.10 to 92.40. The final is Kyle at Rohan in Week 17, and Rodrick plays at David for third.",
+teaser: "The final is set: Kyle (3 seed) at Rohan (1 seed) in Week 17. In the semifinals Rohan beat Rodrick 113.85 to 83.20 and Kyle beat David 112.10 to 92.40.",
 teams: {
-"DB": "1 seed, 9-5 with the most points in the league, 1,793.65. Bye in round one (135.00, not counted). Hosts Rodrick in the Week 16 semifinal.",
-"BMD": "2 seed, 9-5. Bye in round one (112.25, not counted). Hosts Kyle in the Week 16 semifinal.",
-"LHC": "3 seed, 8-6. Beat Garrett 116.15 to 80.75 in round one. At David in the semifinal.",
-"V3K": "4 seed, 8-6. Lost to Rodrick 115.95 to 96.95 in round one; the two-time champ plays Garrett for fifth.",
-"CHQ": "5 seed, 8-6. Beat Verber 115.95 to 96.95 in round one. At Rohan in the semifinal.",
-"MAGA": "6 seed, 8-6 with the fewest points of the six. Lost to Kyle 116.15 to 80.75 in round one. At Verber for fifth.",
+"DB": "1 seed, 9-5 with the most points in the league, 1,793.65. Bye in round one, then beat Rodrick 113.85 to 83.20 in the semifinal. Hosts Kyle in the final.",
+"BMD": "2 seed, 9-5. Bye in round one, then lost to Kyle 112.10 to 92.40 in the semifinal. Hosts Rodrick for third.",
+"LHC": "3 seed, 8-6. Beat Garrett 116.15 to 80.75 and David 112.10 to 92.40. At Rohan in the final.",
+"V3K": "4 seed, 8-6. Lost to Rodrick in round one, beat Garrett 99.15 to 82.30 in Week 16, and plays him again in Week 17.",
+"CHQ": "5 seed, 8-6. Beat Verber in round one, lost at Rohan 113.85 to 83.20 in the semifinal. At David for third.",
+"MAGA": "6 seed, 8-6 with the fewest points of the six. Lost to Kyle in round one and to Verber 99.15 to 82.30 in Week 16; Verber again in Week 17.",
 "DDT": "Eliminated at 7-7. He needed his own win and a Garrett or Rodrick loss, and lost all three on Monday night.",
 "SAP": "Eliminated at 6-8. Needed to beat Kramer and scored 96.35.",
 "KRAM": "Eliminated at 6-8 with 1,621.70 points, the fourth-most in the league.",
