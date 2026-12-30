@@ -2802,7 +2802,7 @@
   },
   "17372": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Chris Boswell",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -3854,7 +3854,7 @@
   },
   "3116389": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Samaje Perine",
    "nfl": "CIN",
    "onTeamId": 6,
@@ -4847,7 +4847,7 @@
   },
   "3930086": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Dawson Knox",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -5291,7 +5291,7 @@
   },
   "4040655": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Darnell Mooney",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -5606,7 +5606,7 @@
   },
   "4240391": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tommy DeVito",
    "nfl": "NE",
    "onTeamId": 0,
@@ -5656,7 +5656,7 @@
   },
   "4240631": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "DeeJay Dallas",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -5915,7 +5915,7 @@
   },
   "4241478": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "DeVonta Smith",
    "nfl": "PHI",
    "onTeamId": 2,
@@ -6654,7 +6654,7 @@
   },
   "4360248": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -6829,7 +6829,7 @@
   },
   "4360689": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Tyler Shough",
    "nfl": "NO",
    "onTeamId": 2,
@@ -7074,7 +7074,7 @@
   },
   "4361307": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Trey McBride",
    "nfl": "ARI",
    "onTeamId": 11,
@@ -7249,7 +7249,7 @@
   },
   "4361529": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Isiah Pacheco",
    "nfl": "DET",
    "onTeamId": 0,
@@ -7516,7 +7516,7 @@
   },
   "4362619": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Rodriguez Jr.",
    "nfl": "JAX",
    "onTeamId": 1,
@@ -9054,7 +9054,7 @@
   },
   "4429676": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Tyler Goodson",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -9102,7 +9102,7 @@
   },
   "4429795": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Jahmyr Gibbs",
    "nfl": "DET",
    "onTeamId": 9,
@@ -9297,7 +9297,7 @@
   },
   "4430807": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Bijan Robinson",
    "nfl": "ATL",
    "onTeamId": 8,
@@ -10365,7 +10365,7 @@
   },
   "4569173": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Rhamondre Stevenson",
    "nfl": "NE",
    "onTeamId": 9,
@@ -10515,7 +10515,7 @@
   },
   "4569682": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Audric Estime",
    "nfl": "NO",
    "onTeamId": 3,
@@ -11613,7 +11613,7 @@
   },
   "4685504": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Sam Roush",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -11713,7 +11713,7 @@
   },
   "4686248": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Nate Boerkircher",
    "nfl": "JAX",
    "onTeamId": 0,
@@ -12066,7 +12066,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Mitchell Tinsley",
-   "nfl": "CIN",
+   "nfl": "FA",
    "onTeamId": 0,
    "pos": "WR",
    "weeks": {
@@ -12402,7 +12402,7 @@
   },
   "4698597": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Barion Brown",
    "nfl": "NO",
    "onTeamId": 0,
@@ -12617,7 +12617,7 @@
   },
   "4711533": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -13514,7 +13514,7 @@
   },
   "4912274": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Sione Vaki",
    "nfl": "DET",
    "onTeamId": 0,
