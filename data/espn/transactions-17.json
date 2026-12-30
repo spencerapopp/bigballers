@@ -1,4 +1,89 @@
 {
- "transactions": [],
+ "transactions": [
+  {
+   "bid": 0,
+   "date": "2026-12-30T08:26:06.030000+00:00",
+   "id": "5acf7f4f-06aa-4ae1-8fed-0133c2df3b1e",
+   "items": [
+    {
+     "from": 0,
+     "playerId": -16002,
+     "to": 11,
+     "type": "ADD"
+    },
+    {
+     "from": 11,
+     "playerId": -16027,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 11,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-30T08:26:06.047000+00:00",
+   "id": "63b3fc4f-8b2c-4b4f-ac44-e09ce854922d",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 3046439,
+     "to": 13,
+     "type": "ADD"
+    },
+    {
+     "from": 13,
+     "playerId": 4686728,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 13,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-30T08:26:06.047000+00:00",
+   "id": "e2fd614f-f1d5-48ba-a222-abdefc0eacc3",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 4360967,
+     "to": 11,
+     "type": "ADD"
+    },
+    {
+     "from": 11,
+     "playerId": 4608686,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 11,
+   "type": "WAIVER"
+  },
+  {
+   "bid": 0,
+   "date": "2026-12-30T08:26:06.048000+00:00",
+   "id": "7fd588cb-e700-4962-b7eb-a4c0a2c18f3e",
+   "items": [
+    {
+     "from": 0,
+     "playerId": 2969939,
+     "to": 11,
+     "type": "ADD"
+    },
+    {
+     "from": 11,
+     "playerId": 14880,
+     "to": 0,
+     "type": "DROP"
+    }
+   ],
+   "teamId": 11,
+   "type": "WAIVER"
+  }
+ ],
  "week": 17
 }

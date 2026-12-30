@@ -1654,7 +1654,7 @@
    "injuryStatus": null,
    "name": "Bills D/ST",
    "nfl": "BUF",
-   "onTeamId": 0,
+   "onTeamId": 11,
    "pos": "D/ST",
    "weeks": {
     "1": 9.0,
@@ -2279,7 +2279,7 @@
    "injuryStatus": null,
    "name": "Buccaneers D/ST",
    "nfl": "TB",
-   "onTeamId": 11,
+   "onTeamId": 0,
    "pos": "D/ST",
    "weeks": {
     "1": 9.0,
@@ -2519,7 +2519,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Kirk Cousins",
    "nfl": "MIN",
-   "onTeamId": 11,
+   "onTeamId": 0,
    "pos": "QB",
    "weeks": {
     "1": 18.4,
@@ -3075,7 +3075,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Jameis Winston",
    "nfl": "NYG",
-   "onTeamId": 0,
+   "onTeamId": 11,
    "pos": "QB",
    "weeks": {
     "1": 0,
@@ -3487,7 +3487,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Hunter Henry",
    "nfl": "NE",
-   "onTeamId": 0,
+   "onTeamId": 13,
    "pos": "TE",
    "weeks": {
     "1": 4.1,
@@ -7002,7 +7002,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Brevyn Spann-Ford",
    "nfl": "DAL",
-   "onTeamId": 0,
+   "onTeamId": 11,
    "pos": "TE",
    "weeks": {
     "1": 2.9,
@@ -11026,7 +11026,7 @@
    "injuryStatus": "OUT",
    "name": "Kyle Monangai",
    "nfl": "CHI",
-   "onTeamId": 11,
+   "onTeamId": 0,
    "pos": "RB",
    "weeks": {
     "1": 25.4,
@@ -11891,7 +11891,7 @@
    "injuryStatus": "ACTIVE",
    "name": "Gunnar Helm",
    "nfl": "TEN",
-   "onTeamId": 13,
+   "onTeamId": 0,
    "pos": "TE",
    "weeks": {
     "1": 4.8,
