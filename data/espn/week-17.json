@@ -92,20 +92,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Ka'imi Fairbairn",
-      "nfl": "HOU",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 2971573,
-      "points": 0.0,
-      "pos": "K",
-      "proj": 9.97,
-      "slot": "K"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Jonah Coleman",
       "nfl": "DEN",
       "pctOwned": 0,
@@ -213,11 +199,25 @@
       "pos": "TE",
       "proj": 6.27,
       "slot": "TE"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Andre Szmyt",
+      "nfl": "CLE",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4258620,
+      "points": 0.0,
+      "pos": "K",
+      "proj": 9.28,
+      "slot": "K"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 120.81392252,
+    "projected": 120.12836859,
     "teamId": 13
    },
    "home": {
@@ -318,7 +318,7 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 19.01,
-      "slot": "QB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -430,12 +430,12 @@
       "points": 0.0,
       "pos": "QB",
       "proj": 19.77,
-      "slot": "BE"
+      "slot": "QB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 128.16638799,
+    "projected": 128.9200207,
     "teamId": 11
    },
    "week": 17,
@@ -1274,20 +1274,6 @@
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Cam Ward",
-      "nfl": "TEN",
-      "pctOwned": 0,
-      "pctStarted": 0,
-      "playerId": 4688380,
-      "points": 0.0,
-      "pos": "QB",
-      "proj": 15.59,
-      "slot": "QB"
-     },
-     {
-      "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "ACTIVE",
       "name": "Raheim Sanders",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -1310,7 +1296,7 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 4.67,
-      "slot": "RB"
+      "slot": "BE"
      },
      {
       "acquisitionType": null,
@@ -1324,26 +1310,40 @@
       "points": 0.0,
       "pos": "RB",
       "proj": 9.0,
-      "slot": "BE"
+      "slot": "RB"
      },
      {
       "acquisitionType": null,
       "injured": false,
       "injuryStatus": "ACTIVE",
-      "name": "Xavier Restrepo",
-      "nfl": "TEN",
+      "name": "Antonio Williams",
+      "nfl": "WSH",
       "pctOwned": 0,
       "pctStarted": 0,
-      "playerId": 4431353,
+      "playerId": 5081432,
       "points": 0.0,
       "pos": "WR",
-      "proj": 6.25,
+      "proj": 8.27,
       "slot": "WR"
+     },
+     {
+      "acquisitionType": null,
+      "injured": false,
+      "injuryStatus": "ACTIVE",
+      "name": "Spencer Rattler",
+      "nfl": "NO",
+      "pctOwned": 0,
+      "pctStarted": 0,
+      "playerId": 4426339,
+      "points": 0.0,
+      "pos": "QB",
+      "proj": 18.5,
+      "slot": "QB"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 99.75662764,
+    "projected": 109.01158648,
     "teamId": 7
    },
    "week": 17,
