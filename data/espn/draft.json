@@ -3172,7 +3172,7 @@
   },
   "2976212": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Stefon Diggs",
    "nfl": "WSH",
    "onTeamId": 1,
@@ -6130,7 +6130,7 @@
   },
   "4242512": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Malik Willis",
    "nfl": "MIA",
    "onTeamId": 0,
@@ -7516,7 +7516,7 @@
   },
   "4362619": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Chris Rodriguez Jr.",
    "nfl": "JAX",
    "onTeamId": 1,
@@ -8854,7 +8854,7 @@
   },
   "4429086": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Michael Mayer",
    "nfl": "LV",
    "onTeamId": 0,
@@ -10065,7 +10065,7 @@
   },
   "4433970": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "J.J. McCarthy",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -11023,7 +11023,7 @@
   },
   "4608686": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Kyle Monangai",
    "nfl": "CHI",
    "onTeamId": 11,
