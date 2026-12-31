@@ -2032,8 +2032,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Treylon Burks",
       "nfl": "WSH",
       "pctOwned": 0,
