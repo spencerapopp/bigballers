@@ -2879,7 +2879,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Carson Wentz",
-   "nfl": "MIN",
+   "nfl": "FA",
    "onTeamId": 0,
    "pos": "QB",
    "weeks": {
@@ -3904,7 +3904,7 @@
   },
   "3117251": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "DOUBTFUL",
    "name": "Christian McCaffrey",
    "nfl": "SF",
    "onTeamId": 4,
@@ -5291,7 +5291,7 @@
   },
   "4040655": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Darnell Mooney",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -5391,7 +5391,7 @@
   },
   "4047365": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Josh Jacobs",
    "nfl": "GB",
    "onTeamId": 5,
@@ -7856,7 +7856,7 @@
   },
   "4372096": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "Luke Schoonmaker",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -8804,7 +8804,7 @@
   },
   "4429059": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Woody Marks",
    "nfl": "HOU",
    "onTeamId": 3,
@@ -9102,7 +9102,7 @@
   },
   "4429795": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jahmyr Gibbs",
    "nfl": "DET",
    "onTeamId": 9,
@@ -10015,7 +10015,7 @@
   },
   "4432773": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Brian Thomas Jr.",
    "nfl": "JAX",
    "onTeamId": 0,
@@ -11123,7 +11123,7 @@
   },
   "4613202": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Kyle Williams",
    "nfl": "NE",
    "onTeamId": 0,
@@ -11273,7 +11273,7 @@
   },
   "4683062": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Xavier Worthy",
    "nfl": "KC",
    "onTeamId": 4,
@@ -11713,7 +11713,7 @@
   },
   "4686248": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Nate Boerkircher",
    "nfl": "JAX",
    "onTeamId": 0,
@@ -12617,7 +12617,7 @@
   },
   "4711533": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Ollie Gordon II",
    "nfl": "MIA",
    "onTeamId": 10,
@@ -12839,7 +12839,7 @@
   },
   "4832800": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Denzel Boston",
    "nfl": "CLE",
    "onTeamId": 8,
@@ -13239,7 +13239,7 @@
   },
   "4879194": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Josh Cameron",
    "nfl": "JAX",
    "onTeamId": 2,

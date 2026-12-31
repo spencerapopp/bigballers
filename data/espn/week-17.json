@@ -217,7 +217,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 120.14311743,
+    "projected": 120.14330802,
     "teamId": 13
    },
    "home": {
@@ -373,7 +373,7 @@
       "playerId": 3126486,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.48,
+      "proj": 11.74,
       "slot": "BE"
      },
      {
@@ -435,7 +435,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 128.92430634,
+    "projected": 128.92436537,
     "teamId": 11
    },
    "week": 17,
@@ -545,7 +545,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Woody Marks",
       "nfl": "HOU",
       "pctOwned": 0,
@@ -609,7 +609,7 @@
       "playerId": 4575131,
       "points": 0.0,
       "pos": "RB",
-      "proj": 8.99,
+      "proj": 9.04,
       "slot": "BE"
      },
      {
@@ -657,7 +657,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 108.53741088,
+    "projected": 108.53716892,
     "teamId": 3
    },
    "home": {
@@ -687,7 +687,7 @@
       "playerId": 4567048,
       "points": 0.0,
       "pos": "RB",
-      "proj": 20.13,
+      "proj": 20.14,
       "slot": "RB"
      },
      {
@@ -743,7 +743,7 @@
       "playerId": 4361741,
       "points": 0.0,
       "pos": "QB",
-      "proj": 26.67,
+      "proj": 26.97,
       "slot": "QB"
      },
      {
@@ -777,7 +777,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Denzel Boston",
       "nfl": "CLE",
       "pctOwned": 0,
@@ -841,7 +841,7 @@
       "playerId": -16012,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 12.58,
+      "proj": 12.6,
       "slot": "D/ST"
      },
      {
@@ -875,7 +875,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 132.39000702,
+    "projected": 132.72670394,
     "teamId": 8
    },
    "week": 17,
@@ -901,7 +901,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Josh Jacobs",
       "nfl": "GB",
       "pctOwned": 0,
@@ -979,7 +979,7 @@
       "playerId": 3916433,
       "points": 0.0,
       "pos": "WR",
-      "proj": 8.43,
+      "proj": 8.45,
       "slot": "WR"
      },
      {
@@ -993,7 +993,7 @@
       "playerId": 3139477,
       "points": 0.0,
       "pos": "QB",
-      "proj": 20.5,
+      "proj": 20.51,
       "slot": "QB"
      },
      {
@@ -1111,7 +1111,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 103.09294848,
+    "projected": 103.12254671,
     "teamId": 5
    },
    "home": {
@@ -1155,7 +1155,7 @@
       "playerId": 4428331,
       "points": 0.0,
       "pos": "WR",
-      "proj": 8.39,
+      "proj": 8.4,
       "slot": "BE"
      },
      {
@@ -1211,7 +1211,7 @@
       "playerId": 3040151,
       "points": 0.0,
       "pos": "TE",
-      "proj": 10.37,
+      "proj": 11.06,
       "slot": "TE"
      },
      {
@@ -1323,7 +1323,7 @@
       "playerId": 5081432,
       "points": 0.0,
       "pos": "WR",
-      "proj": 8.27,
+      "proj": 8.45,
       "slot": "WR"
      },
      {
@@ -1343,7 +1343,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 108.99196758,
+    "projected": 109.85594866,
     "teamId": 7
    },
    "week": 17,
@@ -1461,7 +1461,7 @@
       "playerId": 2976212,
       "points": 0.0,
       "pos": "WR",
-      "proj": 6.99,
+      "proj": 7.16,
       "slot": "WR"
      },
      {
@@ -1531,7 +1531,7 @@
       "playerId": 4688813,
       "points": 0.0,
       "pos": "WR",
-      "proj": 6.17,
+      "proj": 6.63,
       "slot": "BE"
      },
      {
@@ -1579,7 +1579,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 111.77273573,
+    "projected": 111.95165759,
     "teamId": 1
    },
    "home": {
@@ -1713,7 +1713,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Ollie Gordon II",
       "nfl": "MIA",
       "pctOwned": 0,
@@ -1791,7 +1791,7 @@
       "playerId": 3068267,
       "points": 0.0,
       "pos": "RB",
-      "proj": 4.72,
+      "proj": 4.79,
       "slot": "BE"
      },
      {
@@ -1811,7 +1811,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 104.92594719,
+    "projected": 104.92589408,
     "teamId": 10
    },
    "week": 17,
@@ -1823,7 +1823,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "QUESTIONABLE",
       "name": "Jahmyr Gibbs",
       "nfl": "DET",
       "pctOwned": 0,
@@ -1915,7 +1915,7 @@
       "playerId": 16737,
       "points": 0.0,
       "pos": "WR",
-      "proj": 11.11,
+      "proj": 11.21,
       "slot": "BE"
      },
      {
@@ -1957,7 +1957,7 @@
       "playerId": 4697815,
       "points": 0.0,
       "pos": "RB",
-      "proj": 2.65,
+      "proj": 2.74,
       "slot": "BE"
      },
      {
@@ -2013,7 +2013,7 @@
       "playerId": 15818,
       "points": 0.0,
       "pos": "WR",
-      "proj": 5.42,
+      "proj": 7.02,
       "slot": "BE"
      },
      {
@@ -2047,7 +2047,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 110.4863803,
+    "projected": 110.4860203,
     "teamId": 9
    },
    "home": {
@@ -2069,7 +2069,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "DOUBTFUL",
       "name": "Christian McCaffrey",
       "nfl": "SF",
       "pctOwned": 0,
@@ -2077,7 +2077,7 @@
       "playerId": 3117251,
       "points": 0.0,
       "pos": "RB",
-      "proj": 19.75,
+      "proj": 0.0,
       "slot": "RB"
      },
      {
@@ -2124,8 +2124,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Xavier Worthy",
       "nfl": "KC",
       "pctOwned": 0,
@@ -2133,7 +2133,7 @@
       "playerId": 4683062,
       "points": 0.0,
       "pos": "WR",
-      "proj": 3.97,
+      "proj": 0.0,
       "slot": "BE"
      },
      {
@@ -2161,7 +2161,7 @@
       "playerId": 4696044,
       "points": 0.0,
       "pos": "RB",
-      "proj": 6.12,
+      "proj": 14.96,
       "slot": "BE"
      },
      {
@@ -2203,7 +2203,7 @@
       "playerId": 4430539,
       "points": 0.0,
       "pos": "TE",
-      "proj": 4.8,
+      "proj": 4.79,
       "slot": "BE"
      },
      {
@@ -2231,7 +2231,7 @@
       "playerId": -16021,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 5.49,
+      "proj": 5.42,
       "slot": "BE"
      },
      {
@@ -2279,7 +2279,7 @@
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 116.05704049,
+    "projected": 96.31094037,
     "teamId": 4
    },
    "week": 17,
@@ -2495,13 +2495,13 @@
       "playerId": -16024,
       "points": 0.0,
       "pos": "D/ST",
-      "proj": 7.49,
+      "proj": 7.39,
       "slot": "D/ST"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 92.0261462,
+    "projected": 91.92468707,
     "teamId": 6
    },
    "home": {
@@ -2587,7 +2587,7 @@
       "playerId": 4432620,
       "points": 0.0,
       "pos": "WR",
-      "proj": 12.84,
+      "proj": 12.88,
       "slot": "WR"
      },
      {
@@ -2677,7 +2677,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Josh Cameron",
       "nfl": "JAX",
       "pctOwned": 0,
@@ -2685,7 +2685,7 @@
       "playerId": 4879194,
       "points": 0.0,
       "pos": "WR",
-      "proj": 3.37,
+      "proj": 5.98,
       "slot": "BE"
      },
      {
@@ -2727,13 +2727,13 @@
       "playerId": 4567156,
       "points": 0.0,
       "pos": "WR",
-      "proj": 4.44,
+      "proj": 0.0,
       "slot": "BE"
      }
     ],
     "points": 0.0,
     "pointsLive": 0.0,
-    "projected": 113.85530287,
+    "projected": 113.89833402,
     "teamId": 2
    },
    "week": 17,
