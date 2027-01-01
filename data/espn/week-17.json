@@ -239,7 +239,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Trey McBride",
       "nfl": "ARI",
       "pctOwned": 0,
@@ -364,8 +364,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Deebo Samuel Sr.",
       "nfl": "SF",
       "pctOwned": 0,
@@ -763,7 +763,7 @@
      {
       "acquisitionType": null,
       "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injuryStatus": "ACTIVE",
       "name": "Zach Charbonnet",
       "nfl": "SEA",
       "pctOwned": 0,
@@ -1230,8 +1230,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Mike Washington Jr.",
       "nfl": "LV",
       "pctOwned": 0,
@@ -1906,8 +1906,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Mike Evans",
       "nfl": "SF",
       "pctOwned": 0,
@@ -2068,8 +2068,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "DOUBTFUL",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "Christian McCaffrey",
       "nfl": "SF",
       "pctOwned": 0,
@@ -2536,8 +2536,8 @@
      },
      {
       "acquisitionType": null,
-      "injured": false,
-      "injuryStatus": "QUESTIONABLE",
+      "injured": true,
+      "injuryStatus": "OUT",
       "name": "DeVonta Smith",
       "nfl": "PHI",
       "pctOwned": 0,
@@ -2733,7 +2733,7 @@
     ],
     "points": 0.0,
     "pointsLive": 21.8,
-    "projected": 102.47798817,
+    "projected": 90.98384552,
     "teamId": 2
    },
    "week": 17,

@@ -2754,7 +2754,7 @@
   },
   "16737": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Mike Evans",
    "nfl": "SF",
    "onTeamId": 9,
@@ -2804,7 +2804,7 @@
   },
   "17372": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Chris Boswell",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -2881,7 +2881,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Carson Wentz",
-   "nfl": "FA",
+   "nfl": "NYG",
    "onTeamId": 0,
    "pos": "QB",
    "weeks": {
@@ -2976,7 +2976,7 @@
   },
   "2576925": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Darren Waller",
    "nfl": "CAR",
    "onTeamId": 0,
@@ -3913,7 +3913,7 @@
   },
   "3117251": {
    "adp": 170.0,
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "OUT",
    "name": "Christian McCaffrey",
    "nfl": "SF",
    "onTeamId": 4,
@@ -4138,7 +4138,7 @@
   },
   "3126486": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Deebo Samuel Sr.",
    "nfl": "SF",
    "onTeamId": 11,
@@ -4341,7 +4341,7 @@
    "adp": 170.0,
    "injuryStatus": "ACTIVE",
    "name": "Jauan Jennings",
-   "nfl": "FA",
+   "nfl": "WSH",
    "onTeamId": 0,
    "pos": "WR",
    "weeks": {
@@ -5305,7 +5305,7 @@
   },
   "4040655": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Darnell Mooney",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -5380,7 +5380,7 @@
   },
   "4045305": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Ian Thomas",
    "nfl": "LV",
    "onTeamId": 0,
@@ -5671,7 +5671,7 @@
   },
   "4240631": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "DeeJay Dallas",
    "nfl": "MIN",
    "onTeamId": 0,
@@ -5930,7 +5930,7 @@
   },
   "4241478": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "DeVonta Smith",
    "nfl": "PHI",
    "onTeamId": 2,
@@ -6170,7 +6170,7 @@
   },
   "4242557": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Colby Parkinson",
    "nfl": "LAR",
    "onTeamId": 0,
@@ -7091,7 +7091,7 @@
   },
   "4361307": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Trey McBride",
    "nfl": "ARI",
    "onTeamId": 11,
@@ -7191,7 +7191,7 @@
   },
   "4361411": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Pat Freiermuth",
    "nfl": "PIT",
    "onTeamId": 0,
@@ -7384,7 +7384,7 @@
   },
   "4362018": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Blake Whiteheart",
    "nfl": "CLE",
    "onTeamId": 0,
@@ -8072,7 +8072,7 @@
   },
   "4382466": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "QUESTIONABLE",
    "name": "Jalen Nailor",
    "nfl": "LV",
    "onTeamId": 0,
@@ -8317,7 +8317,7 @@
   },
   "4426385": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Zach Charbonnet",
    "nfl": "SEA",
    "onTeamId": 8,
@@ -8633,7 +8633,7 @@
   },
   "4428512": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Kedon Slovis",
    "nfl": "ARI",
    "onTeamId": 0,
@@ -9077,7 +9077,7 @@
   },
   "4429676": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Tyler Goodson",
    "nfl": "DAL",
    "onTeamId": 0,
@@ -9763,7 +9763,7 @@
   },
   "4431545": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Will Shipley",
    "nfl": "PHI",
    "onTeamId": 0,
@@ -10089,7 +10089,7 @@
   },
   "4433970": {
    "adp": 170.0,
-   "injuryStatus": "OUT",
+   "injuryStatus": "INJURY_RESERVE",
    "name": "J.J. McCarthy",
    "nfl": "NYG",
    "onTeamId": 0,
@@ -11147,7 +11147,7 @@
   },
   "4613202": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kyle Williams",
    "nfl": "NE",
    "onTeamId": 0,
@@ -11887,7 +11887,7 @@
   },
   "4686658": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Mike Washington Jr.",
    "nfl": "LV",
    "onTeamId": 7,
@@ -12429,7 +12429,7 @@
   },
   "4698597": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Barion Brown",
    "nfl": "NO",
    "onTeamId": 0,
