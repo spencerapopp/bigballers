@@ -3738,7 +3738,7 @@
   },
   "3055899": {
    "adp": 170.0,
-   "injuryStatus": "ACTIVE",
+   "injuryStatus": "OUT",
    "name": "Harrison Butker",
    "nfl": "KC",
    "onTeamId": 0,
@@ -4436,7 +4436,7 @@
   },
   "3915416": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "DJ Moore",
    "nfl": "BUF",
    "onTeamId": 1,
@@ -4859,7 +4859,7 @@
   },
   "3930086": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Dawson Knox",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -5740,7 +5740,7 @@
   },
   "4241389": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "DOUBTFUL",
    "name": "CeeDee Lamb",
    "nfl": "DAL",
    "onTeamId": 4,
@@ -6670,7 +6670,7 @@
   },
   "4360248": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Kyle Pitts Sr.",
    "nfl": "ATL",
    "onTeamId": 0,
@@ -8417,7 +8417,7 @@
   },
   "4426502": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Drake London",
    "nfl": "ATL",
    "onTeamId": 7,
@@ -11637,7 +11637,7 @@
   },
   "4685504": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Sam Roush",
    "nfl": "CHI",
    "onTeamId": 0,
@@ -11962,7 +11962,7 @@
   },
   "4688552": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Keleki Latu",
    "nfl": "BUF",
    "onTeamId": 0,
@@ -12866,7 +12866,7 @@
   },
   "4832800": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "name": "Denzel Boston",
    "nfl": "CLE",
    "onTeamId": 8,
@@ -13217,7 +13217,7 @@
   },
   "4871023": {
    "adp": 170.0,
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "name": "Carnell Tate",
    "nfl": "TEN",
    "onTeamId": 5,
